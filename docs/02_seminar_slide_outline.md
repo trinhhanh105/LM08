@@ -107,15 +107,15 @@
 * **Thiết kế dữ liệu (mở rộng theo mô-đun):**
   * *Phạm vi giai đoạn 1:* **TP. Hồ Chí Minh** (khu vực trung tâm giàu dữ liệu OSM & Wikipedia nhất Việt Nam; thiết kế pipeline tổng quát để mở rộng sang Hà Nội / các tỉnh thành khác ở giai đoạn sau).
   * *Nguồn mở:* OpenStreetMap (Overpass API) + Wikipedia/Wikidata tiếng Việt.
-  * *Quy mô dự kiến:* Đồ thị Spatial KG TP.HCM có hình học chuẩn + **200–300 cặp QA tiếng Việt** (chia dev/test, kiểm duyệt chéo 2 thành viên).
-  * *Ví dụ thực tế:* Trình chiếu mẫu JSON nút Spatial KG thật tại TP.HCM (`data/vn_spatial_kg/hcmc_mini_kg.json`) + cặp câu hỏi–đáp án tiếng Việt từ mini-prototype.
+  * *Quy mô thực tế hiện có (`v1.1` đã làm sạch):* Spatial KG TP.HCM gồm **127 thực thể đa hình học** (`95` POI nội thành khớp 100% với `13` Polygon quận + `19` tuyến đường/sông lớn gồm Nguyễn Huệ, Lê Lợi, Đồng Khởi, Sông Sài Gòn, Kênh Nhiêu Lộc...), **1.454 cạnh quan hệ không gian** (`within=95`, `intersects=39`, `near=1.320`) và **232 cặp QA tiếng Việt** (16 nhóm vị từ, chia `dev=57 / test=175`).
+  * *Ví dụ thực tế:* Trình chiếu mẫu nút Spatial KG thật (`data/vn_spatial_kg/hcmc_spatial_kg.json`) + cặp câu hỏi–đáp án kiểm chuẩn từ `vn_hcmc_qa_v1.json`.
 
-#### Slide 11 — Đặc điểm, Tiền xử lý & Thách thức chất lượng dữ liệu
-* **4 thách thức thực tế cần giải quyết (chứng minh tư duy nghiên cứu sâu):**
-  1. **Thiếu/nhiễu thẻ OSM tại Việt Nam:** Nhiều địa điểm thiếu tên chuẩn hoặc không gắn link Wikidata/Wikipedia.
-  2. **Biến thể tên tiếng Việt:** Có dấu/không dấu, tên tắt (*TP.HCM / Sài Gòn*, *BV / Bệnh viện*, *ĐH / Đại học*).
-  3. **Sai khác ranh giới & hệ tọa độ:** Cần chuẩn hóa WGS84 và dùng khoảng cách trắc địa (geodesic) thay vì Euclid phẳng.
-  4. **Kiểm soát chất lượng QA:** Sinh đáp án bằng công thức hình học chuẩn + 2 thành viên kiểm duyệt chéo để tránh mơ hồ câu hỏi.
+#### Slide 11 — Đặc điểm, Tiền xử lý & Thách thức chất lượng dữ liệu *(Bằng chứng thực tế từ quá trình làm sạch TP.HCM)*
+* **4 thách thức thực tế đã trực tiếp phát hiện & xử lý bằng quy tắc minh bạch (`cleaning_rules`):**
+  1. **Nhiễu & bản ghi đóng cửa/sai loại trên Wikidata/OSM:** Đã lọc bỏ **11 thực thể nhiễu** (ví dụ `Roller Coaster`, `Saigon Water Park` đã đóng cửa, `Hanoi International American Hospital`, thẩm mỹ viện tư nhân) và **7 POI ngoài ranh giới 13 quận nội thành** để bảo đảm đồng bộ `within = 95/95`.
+  2. **Sai tọa độ Wikidata & trùng tên đường ngoại thành:** Phát hiện tọa độ `Đại học RMIT Việt Nam` trên Wikidata bị làm tròn lệch sang Quận 8 (`10.750, 106.667`) → hiệu chỉnh về Quận 7 (`10.7294, 106.6939`); dùng bộ lọc `viewbox + bounded=1` trên Nominatim để tránh lấy nhầm đường trùng tên ở khu vực ngoại thành.
+  3. **Biến thể ngôn ngữ & tên tiếng Việt:** Chuẩn hóa **7 tên tiếng Việt** (ví dụ `FV Hospital` → `Bệnh viện FV`, `Bitexco Financial Tower` → `Tháp Tài chính Bitexco`) nhưng giữ nguyên tên tiếng Anh & không dấu trong `aliases` để kiểm thử năng lực Entity Grounding.
+  4. **Kiểm soát chất lượng QA:** Đáp án hình học tính tất định bằng thuật toán chuẩn (Haversine, góc phương vị, Point-in-Polygon) kết hợp kiểm duyệt chéo 2 thành viên.
 
 ---
 

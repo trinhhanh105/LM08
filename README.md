@@ -38,19 +38,21 @@ Nếu bạn mới mở repo này lần đầu, hãy đọc các tài liệu tron
 - [x] Khảo sát trực tiếp repo chính thức `MajidSas/GS-QA` (2.800 câu hỏi, 28 templates, 9 baselines, bảng lỗi SQL) → [docs/03_gsqa_dataset_analysis.md](docs/03_gsqa_dataset_analysis.md).
 - [x] Soạn dàn ý chi tiết **19 slide Seminar** → [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md).
 - [x] Xây dựng engine hình học thuần Python (Point, LineString, Polygon — **không cần cài thư viện ngoài**): [src/data/spatial_geom.py](src/data/spatial_geom.py).
-- [x] Thu thập & xây dựng **Spatial KG đa hình học TP. Hồ Chí Minh** từ Wikidata SPARQL + OSM Nominatim (`polygon_geojson=1`) + Wikipedia tiếng Việt:
-  - **135 thực thể thật:** `112` POI (`29` bệnh viện, `22` đại học, `9` bảo tàng, `16` công viên, `36` địa danh gồm Landmark 81, BV Đa khoa Sài Gòn, Nhà hát TP.HCM, Chợ Bến Thành, Dinh Độc Lập...), `13` Polygon quận nội thành thật (diện tích khớp thực tế), `10` LineString (`4` sông/kênh + `6` trục đường lớn).
-  - **1.610 cạnh quan hệ không gian:** `within = 101`, `intersects = 21`, `near (≤ 1.5 km) = 1.488`.
+- [x] Thu thập, **làm sạch có kiểm chuẩn** & xây dựng **Spatial KG đa hình học TP. Hồ Chí Minh** từ Wikidata SPARQL + OSM Nominatim (`polygon_geojson=1`) + Wikipedia tiếng Việt:
+  - **127 thực thể nội thành sạch:** `95` POI nội thành (`23` bệnh viện, `16` đại học, `8` bảo tàng, `13` công viên, `35` địa danh — đã lọc bỏ 11 thực thể nhiễu/đóng cửa, lọc đồng bộ 7 POI ngoài 13 quận, chuẩn hóa 7 tên tiếng Việt, sửa tọa độ `Đại học RMIT Việt Nam` về đúng Quận 7), `13` Polygon quận nội thành thật (diện tích khớp thực tế), `19` LineString (`5` sông/kênh gồm *Sông Sài Gòn, Kênh Nhiêu Lộc - Thị Nghè, Kênh Tàu Hủ, Kênh Tẻ, Kênh Đôi* + `14` trục đường lớn gồm *Nguyễn Huệ, Lê Lợi, Đồng Khởi, Lê Duẩn, Lý Tự Trọng, Tôn Đức Thắng, Nam Kỳ Khởi Nghĩa, Điện Biên Phủ, Võ Văn Kiệt...*).
+  - **1.454 cạnh quan hệ không gian (đồng bộ 100%):** `within = 95`, `intersects = 39`, `near (≤ 1.5 km) = 1.320`.
   - File dữ liệu: [data/vn_spatial_kg/hcmc_spatial_kg.json](data/vn_spatial_kg/hcmc_spatial_kg.json) và [data/vn_spatial_kg/hcmc_kg_stats.json](data/vn_spatial_kg/hcmc_kg_stats.json).
-- [x] Sinh tập benchmark **`VN-SpatialKGQA v1`** gồm **226 cặp hỏi–đáp tiếng Việt** trên **16 loại vị từ không gian & đa nguồn**, đã chia phân tầng `dev` (57 câu) / `test` (169 câu):
+- [x] Sinh tập benchmark **`VN-SpatialKGQA v1.1`** gồm **232 cặp hỏi–đáp tiếng Việt** trên **16 loại vị từ không gian & đa nguồn**, đã chia phân tầng `dev` (57 câu) / `test` (175 câu):
   - Toàn bộ: [data/vn_spatial_kg/vn_hcmc_qa_v1.json](data/vn_spatial_kg/vn_hcmc_qa_v1.json)
   - Dev / Test: [vn_hcmc_qa_v1_dev.json](data/vn_spatial_kg/vn_hcmc_qa_v1_dev.json) | [vn_hcmc_qa_v1_test.json](data/vn_spatial_kg/vn_hcmc_qa_v1_test.json)
+- [x] Hoàn thiện **bộ 19 slide Seminar PowerPoint (≤ 20 slide)** kèm 4 hình/biểu đồ 300 DPI từ dữ liệu thật và kịch bản thuyết trình:
+  - Slide trình chiếu: [slides/LM08_Seminar_Spatial_KGQA.pptx](slides/LM08_Seminar_Spatial_KGQA.pptx)
+  - Kịch bản nói cho 2 thành viên: [slides/speaker_notes.md](slides/speaker_notes.md)
+  - 4 hình 300 DPI (`slides/figures/`): bản đồ Spatial KG TP.HCM + zoom Quận 1, biểu đồ GS-QA & lỗi SQL, phân bố `VN-SpatialKGQA v1.1`, sơ đồ kiến trúc Neuro-Symbolic.
 
 ### Việc cần 2 thành viên phối hợp tiếp theo
-- [ ] Thống nhất phân chia **Vai A (Dữ liệu, Spatial KG & Đánh giá)** và **Vai B (Mô hình, Pipeline & Phân tích)** (xem chi tiết ở [docs/00_project_plan.md](docs/00_project_plan.md)).
-- [ ] Làm sạch thủ công & kiểm duyệt chéo các câu hỏi nhiễu trong `VN-SpatialKGQA v1`.
-- [ ] Thiết kế bộ **19 slide Seminar** (≤ 20 slide) theo [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md) và tập thuyết trình.
-- [ ] *(Giai đoạn 2 — sau Seminar)* Cài đặt 3 baseline + phương pháp đề xuất trong `src/models/`, đánh giá & phân tích lỗi trong `src/eval/`, viết báo cáo **ACL Short Paper 4 trang tiếng Anh** trong `report/`.
+- [ ] Mở [slides/LM08_Seminar_Spatial_KGQA.pptx](slides/LM08_Seminar_Spatial_KGQA.pptx) kiểm tra trực quan, chốt **Vai A / Vai B** và tổng duyệt thuyết trình Seminar (12–15 phút).
+- [ ] *(Giai đoạn 2 — sau Seminar)* Trích tập con phân tầng GS-QA vào `data/gsqa/`, kiểm duyệt chéo câu hỏi `VN-SpatialKGQA v1.1`, cài đặt 3 baseline + phương pháp đề xuất trong `src/models/`, đánh giá & phân tích lỗi trong `src/eval/`, viết báo cáo **ACL Short Paper 4 trang tiếng Anh** trong `report/`.
 
 ---
 
@@ -69,11 +71,11 @@ LM08/
 ├── data/
 │   ├── gsqa/                              # (Tùy chọn) Clone repo GS-QA về data/gsqa/repo
 │   └── vn_spatial_kg/
-│       ├── hcmc_spatial_kg.json           # Spatial KG TP.HCM (135 thực thể, 1.610 cạnh)
-│       ├── hcmc_kg_stats.json             # Thống kê Spatial KG TP.HCM
-│       ├── vn_hcmc_qa_v1.json             # 226 cặp QA tiếng Việt (16 nhóm vị từ)
+│       ├── hcmc_spatial_kg.json           # Spatial KG TP.HCM sạch (127 thực thể, 1.454 cạnh)
+│       ├── hcmc_kg_stats.json             # Thống kê & báo cáo làm sạch Spatial KG TP.HCM
+│       ├── vn_hcmc_qa_v1.json             # 232 cặp QA tiếng Việt (16 nhóm vị từ)
 │       ├── vn_hcmc_qa_v1_dev.json         # Tập dev (57 câu)
-│       ├── vn_hcmc_qa_v1_test.json        # Tập test (169 câu)
+│       ├── vn_hcmc_qa_v1_test.json        # Tập test (175 câu)
 │       ├── hcmc_mini_kg.json              # Bản prototype mini ban đầu (18 thực thể)
 │       └── hcmc_mini_qa.json              # 5 câu QA mẫu đầu tiên
 ├── src/
@@ -85,7 +87,12 @@ LM08/
 │   ├── models/                            # (Giai đoạn 2) Baselines & Proposed Method
 │   └── eval/                              # (Giai đoạn 2) Metrics & Error Analysis
 ├── notebooks/                             # Notebook khám phá dữ liệu & thực nghiệm
-├── slides/                                # Slide Seminar (≤ 20 slide) & sơ đồ minh họa
+├── slides/
+│   ├── LM08_Seminar_Spatial_KGQA.pptx     # Bộ 19 slide Seminar hoàn chỉnh (16:9, có Notes)
+│   ├── speaker_notes.md                   # Kịch bản thuyết trình cho 2 thành viên
+│   ├── generate_figures.py                # Script sinh 4 hình/biểu đồ 300 DPI từ dữ liệu thật
+│   ├── build_seminar_pptx.py              # Script dựng tự động bộ 19 slide PowerPoint
+│   └── figures/                           # 4 hình/biểu đồ 300 DPI nhúng trong slide
 └── report/                                # Báo cáo cuối kỳ ACL Short Paper (≤ 4 trang)
 ```
 

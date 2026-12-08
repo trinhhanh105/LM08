@@ -3,10 +3,14 @@
     "id": "vn_hcmc_163",
     "type": "area_max+name",
     "answer_type": "name",
-    "question": "Trong các quận Quận Phú Nhuận, Quận Tân Bình, Quận 7, Quận 5, quận nào có diện tích lớn nhất?",
-    "ground_truth": "Quận 7",
+    "question": "Trong các quận Quận 4, Quận Phú Nhuận, Quận Tân Bình, Quận 6, quận nào có diện tích lớn nhất?",
+    "ground_truth": "Quận Tân Bình",
     "supporting_facts": {
       "candidates": [
+        {
+          "name": "Quận 4",
+          "area_km2": 4.181
+        },
         {
           "name": "Quận Phú Nhuận",
           "area_km2": 4.868
@@ -16,12 +20,8 @@
           "area_km2": 22.593
         },
         {
-          "name": "Quận 7",
-          "area_km2": 35.792
-        },
-        {
-          "name": "Quận 5",
-          "area_km2": 4.312
+          "name": "Quận 6",
+          "area_km2": 7.175
         }
       ]
     }
@@ -30,25 +30,25 @@
     "id": "vn_hcmc_164",
     "type": "area_max+name",
     "answer_type": "name",
-    "question": "Trong các quận Quận 6, Quận 8, Quận 4, Quận Gò Vấp, quận nào có diện tích lớn nhất?",
-    "ground_truth": "Quận Gò Vấp",
+    "question": "Trong các quận Quận 10, Quận 7, Quận 3, Quận 1, quận nào có diện tích lớn nhất?",
+    "ground_truth": "Quận 7",
     "supporting_facts": {
       "candidates": [
         {
-          "name": "Quận 6",
-          "area_km2": 7.175
+          "name": "Quận 10",
+          "area_km2": 5.749
         },
         {
-          "name": "Quận 8",
-          "area_km2": 19.845
+          "name": "Quận 7",
+          "area_km2": 35.792
         },
         {
-          "name": "Quận 4",
-          "area_km2": 4.181
+          "name": "Quận 3",
+          "area_km2": 4.96
         },
         {
-          "name": "Quận Gò Vấp",
-          "area_km2": 19.889
+          "name": "Quận 1",
+          "area_km2": 7.748
         }
       ]
     }
@@ -57,25 +57,25 @@
     "id": "vn_hcmc_166",
     "type": "area_max+name",
     "answer_type": "name",
-    "question": "Trong các quận Quận 10, Quận Bình Thạnh, Quận Tân Bình, Quận 3, quận nào có diện tích lớn nhất?",
+    "question": "Trong các quận Quận 3, Quận 11, Quận 5, Quận Tân Bình, quận nào có diện tích lớn nhất?",
     "ground_truth": "Quận Tân Bình",
     "supporting_facts": {
       "candidates": [
         {
-          "name": "Quận 10",
-          "area_km2": 5.749
+          "name": "Quận 3",
+          "area_km2": 4.96
         },
         {
-          "name": "Quận Bình Thạnh",
-          "area_km2": 20.911
+          "name": "Quận 11",
+          "area_km2": 5.168
+        },
+        {
+          "name": "Quận 5",
+          "area_km2": 4.312
         },
         {
           "name": "Quận Tân Bình",
           "area_km2": 22.593
-        },
-        {
-          "name": "Quận 3",
-          "area_km2": 4.96
         }
       ]
     }
@@ -130,21 +130,21 @@
     "id": "vn_hcmc_169",
     "type": "area_total+area",
     "answer_type": "area",
-    "question": "Tổng diện tích của Quận 7, Quận 3, Quận 5 là bao nhiêu km²?",
-    "ground_truth": 45.064,
+    "question": "Tổng diện tích của Quận 6, Quận 4, Quận 10 là bao nhiêu km²?",
+    "ground_truth": 17.105,
     "supporting_facts": {
       "regions": [
         {
-          "name": "Quận 7",
-          "area_km2": 35.792
+          "name": "Quận 6",
+          "area_km2": 7.175
         },
         {
-          "name": "Quận 3",
-          "area_km2": 4.96
+          "name": "Quận 4",
+          "area_km2": 4.181
         },
         {
-          "name": "Quận 5",
-          "area_km2": 4.312
+          "name": "Quận 10",
+          "area_km2": 5.749
         }
       ]
     },
@@ -154,21 +154,21 @@
     "id": "vn_hcmc_167",
     "type": "area_total+area",
     "answer_type": "area",
-    "question": "Tổng diện tích của Quận 3, Quận 11, Quận 5 là bao nhiêu km²?",
-    "ground_truth": 14.44,
+    "question": "Tổng diện tích của Quận 6, Quận 4, Quận 7 là bao nhiêu km²?",
+    "ground_truth": 47.148,
     "supporting_facts": {
       "regions": [
         {
-          "name": "Quận 3",
-          "area_km2": 4.96
+          "name": "Quận 6",
+          "area_km2": 7.175
         },
         {
-          "name": "Quận 11",
-          "area_km2": 5.168
+          "name": "Quận 4",
+          "area_km2": 4.181
         },
         {
-          "name": "Quận 5",
-          "area_km2": 4.312
+          "name": "Quận 7",
+          "area_km2": 35.792
         }
       ]
     },
@@ -178,42 +178,154 @@
     "id": "vn_hcmc_168",
     "type": "area_total+area",
     "answer_type": "area",
-    "question": "Tổng diện tích của Quận 11, Quận 6, Quận 4 là bao nhiêu km²?",
-    "ground_truth": 16.524,
+    "question": "Tổng diện tích của Quận 3, Quận 5, Quận 7 là bao nhiêu km²?",
+    "ground_truth": 45.064,
     "supporting_facts": {
       "regions": [
         {
-          "name": "Quận 11",
-          "area_km2": 5.168
+          "name": "Quận 3",
+          "area_km2": 4.96
         },
         {
-          "name": "Quận 6",
-          "area_km2": 7.175
+          "name": "Quận 5",
+          "area_km2": 4.312
         },
         {
-          "name": "Quận 4",
-          "area_km2": 4.181
+          "name": "Quận 7",
+          "area_km2": 35.792
         }
       ]
     },
     "unit": "km^2"
   },
   {
-    "id": "vn_hcmc_175",
+    "id": "vn_hcmc_181",
     "type": "intersects:length_max+name",
     "answer_type": "name",
-    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 4, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
-    "ground_truth": "Kênh Tẻ",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 8, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Kênh Đôi",
     "supporting_facts": {
-      "region_id": "region:quan_4",
+      "region_id": "region:quan_8",
+      "crossing": [
+        {
+          "name": "Kênh Tàu Hủ",
+          "length_km": 6.404
+        },
+        {
+          "name": "Kênh Đôi",
+          "length_km": 8.334
+        },
+        {
+          "name": "Đường Võ Văn Kiệt",
+          "length_km": 2.874
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_183",
+    "type": "intersects:length_max+name",
+    "answer_type": "name",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 10, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Đường Điện Biên Phủ",
+    "supporting_facts": {
+      "region_id": "region:quan_10",
+      "crossing": [
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_171",
+    "type": "intersects:length_max+name",
+    "answer_type": "name",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 1, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Sông Sài Gòn",
+    "supporting_facts": {
+      "region_id": "region:quan_1",
       "crossing": [
         {
           "name": "Sông Sài Gòn",
-          "length_km": 2.91
+          "length_km": 4.157
+        },
+        {
+          "name": "Đường Nguyễn Huệ",
+          "length_km": 0.834
+        },
+        {
+          "name": "Đường Lê Lợi",
+          "length_km": 0.341
+        },
+        {
+          "name": "Đường Đồng Khởi",
+          "length_km": 0.682
+        },
+        {
+          "name": "Đường Lê Duẩn",
+          "length_km": 0.7
+        },
+        {
+          "name": "Đường Lý Tự Trọng",
+          "length_km": 0.821
+        },
+        {
+          "name": "Đường Tôn Đức Thắng",
+          "length_km": 1.294
+        },
+        {
+          "name": "Đường Nam Kỳ Khởi Nghĩa",
+          "length_km": 2.162
+        },
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Võ Văn Kiệt",
+          "length_km": 2.874
+        },
+        {
+          "name": "Đường Nguyễn Thị Minh Khai",
+          "length_km": 1.474
+        },
+        {
+          "name": "Đường Hai Bà Trưng",
+          "length_km": 1.289
+        },
+        {
+          "name": "Đường Pasteur",
+          "length_km": 0.898
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_177",
+    "type": "intersects:length_max+name",
+    "answer_type": "name",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 5, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Kênh Tàu Hủ",
+    "supporting_facts": {
+      "region_id": "region:quan_5",
+      "crossing": [
+        {
+          "name": "Kênh Tàu Hủ",
+          "length_km": 6.404
         },
         {
           "name": "Kênh Tẻ",
           "length_km": 4.351
+        },
+        {
+          "name": "Đường Võ Văn Kiệt",
+          "length_km": 2.874
         }
       ]
     }
@@ -233,73 +345,267 @@
         },
         {
           "name": "Đường Võ Văn Kiệt",
-          "length_km": 1.665
+          "length_km": 2.874
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_171",
+    "id": "vn_hcmc_187",
     "type": "intersects:length_max+name",
     "answer_type": "name",
-    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 1, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
-    "ground_truth": "Sông Sài Gòn",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận Tân Bình, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Kênh Nhiêu Lộc - Thị Nghè",
     "supporting_facts": {
-      "region_id": "region:quan_1",
+      "region_id": "region:quan_tan_binh",
       "crossing": [
         {
-          "name": "Sông Sài Gòn",
-          "length_km": 2.91
+          "name": "Kênh Nhiêu Lộc - Thị Nghè",
+          "length_km": 2.608
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_173",
+    "type": "intersects:length_max+name",
+    "answer_type": "name",
+    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 3, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
+    "ground_truth": "Kênh Nhiêu Lộc - Thị Nghè",
+    "supporting_facts": {
+      "region_id": "region:quan_3",
+      "crossing": [
+        {
+          "name": "Kênh Nhiêu Lộc - Thị Nghè",
+          "length_km": 2.608
         },
         {
           "name": "Đường Nam Kỳ Khởi Nghĩa",
-          "length_km": 1.255
+          "length_km": 2.162
         },
         {
-          "name": "Đường Võ Văn Kiệt",
-          "length_km": 1.665
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
         },
         {
           "name": "Đường Nguyễn Thị Minh Khai",
-          "length_km": 0.865
+          "length_km": 1.474
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
         },
         {
           "name": "Đường Hai Bà Trưng",
-          "length_km": 0.647
+          "length_km": 1.289
         },
         {
           "name": "Đường Pasteur",
-          "length_km": 0.639
+          "length_km": 0.898
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_181",
-    "type": "intersects:length_max+name",
-    "answer_type": "name",
-    "question": "Trong các tuyến đường và sông/kênh đi qua Quận 8, tuyến nào có chiều dài lớn nhất trong tập dữ liệu?",
-    "ground_truth": "Kênh Đôi",
+    "id": "vn_hcmc_186",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận Bình Thạnh là bao nhiêu km?",
+    "ground_truth": 3.849,
     "supporting_facts": {
-      "region_id": "region:quan_8",
+      "region_id": "region:quan_binh_thanh",
+      "crossing": [
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Phạm Văn Đồng",
+          "length_km": 2.823
+        }
+      ]
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_188",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận Tân Bình là bao nhiêu km?",
+    "ground_truth": 3.425,
+    "supporting_facts": {
+      "region_id": "region:quan_tan_binh",
+      "crossing": [
+        {
+          "name": "Kênh Nhiêu Lộc - Thị Nghè",
+          "length_km": 2.608
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
+        }
+      ]
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_184",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 10 là bao nhiêu km?",
+    "ground_truth": 1.843,
+    "supporting_facts": {
+      "region_id": "region:quan_10",
+      "crossing": [
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
+        }
+      ]
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_174",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 3 là bao nhiêu km?",
+    "ground_truth": 10.274,
+    "supporting_facts": {
+      "region_id": "region:quan_3",
+      "crossing": [
+        {
+          "name": "Kênh Nhiêu Lộc - Thị Nghè",
+          "length_km": 2.608
+        },
+        {
+          "name": "Đường Nam Kỳ Khởi Nghĩa",
+          "length_km": 2.162
+        },
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Nguyễn Thị Minh Khai",
+          "length_km": 1.474
+        },
+        {
+          "name": "Đường Cách Mạng Tháng 8",
+          "length_km": 0.817
+        },
+        {
+          "name": "Đường Hai Bà Trưng",
+          "length_km": 1.289
+        },
+        {
+          "name": "Đường Pasteur",
+          "length_km": 0.898
+        }
+      ]
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_180",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 6 là bao nhiêu km?",
+    "ground_truth": 9.278,
+    "supporting_facts": {
+      "region_id": "region:quan_6",
       "crossing": [
         {
           "name": "Kênh Tàu Hủ",
           "length_km": 6.404
         },
         {
-          "name": "Kênh Đôi",
-          "length_km": 8.334
+          "name": "Đường Võ Văn Kiệt",
+          "length_km": 2.874
         }
       ]
-    }
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_172",
+    "type": "intersects:length_total+length",
+    "answer_type": "length",
+    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 1 là bao nhiêu km?",
+    "ground_truth": 18.552,
+    "supporting_facts": {
+      "region_id": "region:quan_1",
+      "crossing": [
+        {
+          "name": "Sông Sài Gòn",
+          "length_km": 4.157
+        },
+        {
+          "name": "Đường Nguyễn Huệ",
+          "length_km": 0.834
+        },
+        {
+          "name": "Đường Lê Lợi",
+          "length_km": 0.341
+        },
+        {
+          "name": "Đường Đồng Khởi",
+          "length_km": 0.682
+        },
+        {
+          "name": "Đường Lê Duẩn",
+          "length_km": 0.7
+        },
+        {
+          "name": "Đường Lý Tự Trọng",
+          "length_km": 0.821
+        },
+        {
+          "name": "Đường Tôn Đức Thắng",
+          "length_km": 1.294
+        },
+        {
+          "name": "Đường Nam Kỳ Khởi Nghĩa",
+          "length_km": 2.162
+        },
+        {
+          "name": "Đường Điện Biên Phủ",
+          "length_km": 1.026
+        },
+        {
+          "name": "Đường Võ Văn Kiệt",
+          "length_km": 2.874
+        },
+        {
+          "name": "Đường Nguyễn Thị Minh Khai",
+          "length_km": 1.474
+        },
+        {
+          "name": "Đường Hai Bà Trưng",
+          "length_km": 1.289
+        },
+        {
+          "name": "Đường Pasteur",
+          "length_km": 0.898
+        }
+      ]
+    },
+    "unit": "km"
   },
   {
     "id": "vn_hcmc_178",
     "type": "intersects:length_total+length",
     "answer_type": "length",
     "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 5 là bao nhiêu km?",
-    "ground_truth": 12.42,
+    "ground_truth": 13.629,
     "supporting_facts": {
       "region_id": "region:quan_5",
       "crossing": [
@@ -313,102 +619,9 @@
         },
         {
           "name": "Đường Võ Văn Kiệt",
-          "length_km": 1.665
+          "length_km": 2.874
         }
       ]
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_180",
-    "type": "intersects:length_total+length",
-    "answer_type": "length",
-    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 6 là bao nhiêu km?",
-    "ground_truth": 8.069,
-    "supporting_facts": {
-      "region_id": "region:quan_6",
-      "crossing": [
-        {
-          "name": "Kênh Tàu Hủ",
-          "length_km": 6.404
-        },
-        {
-          "name": "Đường Võ Văn Kiệt",
-          "length_km": 1.665
-        }
-      ]
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_182",
-    "type": "intersects:length_total+length",
-    "answer_type": "length",
-    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 8 là bao nhiêu km?",
-    "ground_truth": 14.738,
-    "supporting_facts": {
-      "region_id": "region:quan_8",
-      "crossing": [
-        {
-          "name": "Kênh Tàu Hủ",
-          "length_km": 6.404
-        },
-        {
-          "name": "Kênh Đôi",
-          "length_km": 8.334
-        }
-      ]
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_172",
-    "type": "intersects:length_total+length",
-    "answer_type": "length",
-    "question": "Tổng chiều dài các tuyến đường và sông/kênh trong tập dữ liệu có đi qua Quận 1 là bao nhiêu km?",
-    "ground_truth": 7.981,
-    "supporting_facts": {
-      "region_id": "region:quan_1",
-      "crossing": [
-        {
-          "name": "Sông Sài Gòn",
-          "length_km": 2.91
-        },
-        {
-          "name": "Đường Nam Kỳ Khởi Nghĩa",
-          "length_km": 1.255
-        },
-        {
-          "name": "Đường Võ Văn Kiệt",
-          "length_km": 1.665
-        },
-        {
-          "name": "Đường Nguyễn Thị Minh Khai",
-          "length_km": 0.865
-        },
-        {
-          "name": "Đường Hai Bà Trưng",
-          "length_km": 0.647
-        },
-        {
-          "name": "Đường Pasteur",
-          "length_km": 0.639
-        }
-      ]
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_022",
-    "type": "knn+distance",
-    "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Phạm Ngọc Thạch đến trường đại học gần nhất là bao nhiêu km?",
-    "ground_truth": 0.801,
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_pham_ngoc_thach",
-      "target_category": "university",
-      "nearest_name": "Đại học RMIT Việt Nam",
-      "nearest_id": "poi:dai_hoc_rmit_viet_nam"
     },
     "unit": "km"
   },
@@ -416,52 +629,38 @@
     "id": "vn_hcmc_033",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Bệnh Nhiệt đới đến bệnh viện gần nhất là bao nhiêu km?",
-    "ground_truth": 0.15,
+    "question": "Khoảng cách đường chim bay từ Bệnh viện Thống Nhất đến bệnh viện gần nhất là bao nhiêu km?",
+    "ground_truth": 2.057,
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_benh_nhiet_doi",
+      "anchor_id": "poi:benh_vien_thong_nhat",
       "target_category": "hospital",
-      "nearest_name": "Bệnh viện Chấn thương Chỉnh hình",
-      "nearest_id": "poi:benh_vien_chan_thuong_chinh_hinh"
+      "nearest_name": "Viện Y dược học dân tộc",
+      "nearest_id": "poi:vien_y_duoc_hoc_dan_toc"
     },
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_026",
+    "id": "vn_hcmc_038",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Trường Đại học Tôn Đức Thắng đến trường đại học gần nhất là bao nhiêu km?",
-    "ground_truth": 0.536,
+    "question": "Khoảng cách đường chim bay từ Nhà thờ Hạnh Thông Tây đến trường đại học gần nhất là bao nhiêu km?",
+    "ground_truth": 4.672,
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_ton_duc_thang",
+      "anchor_id": "poi:nha_tho_hanh_thong_tay",
       "target_category": "university",
-      "nearest_name": "PSB College - Trường Cao Đẳng quốc tế PSB",
-      "nearest_id": "poi:psb_college_truong_cao_dang_quoc_te_psb"
+      "nearest_name": "Trường Đại học Văn Hiến",
+      "nearest_id": "poi:truong_dai_hoc_van_hien"
     },
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_040",
+    "id": "vn_hcmc_027",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Đại học RMIT Việt Nam đến công viên gần nhất là bao nhiêu km?",
-    "ground_truth": 2.216,
+    "question": "Khoảng cách đường chim bay từ Bệnh viện Da liễu đến bảo tàng gần nhất là bao nhiêu km?",
+    "ground_truth": 0.47,
     "supporting_facts": {
-      "anchor_id": "poi:dai_hoc_rmit_viet_nam",
-      "target_category": "park",
-      "nearest_name": "No. 1 Lý Thái Tổ Park",
-      "nearest_id": "poi:no_1_ly_thai_to_park"
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_023",
-    "type": "knn+distance",
-    "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Nguyễn Tri Phương đến bảo tàng gần nhất là bao nhiêu km?",
-    "ground_truth": 3.45,
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_nguyen_tri_phuong",
+      "anchor_id": "poi:benh_vien_da_lieu",
       "target_category": "museum",
       "nearest_name": "Bảo tàng Phụ nữ Nam Bộ",
       "nearest_id": "poi:bao_tang_phu_nu_nam_bo"
@@ -469,58 +668,44 @@
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_039",
-    "type": "knn+distance",
-    "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Nhà thờ Đức Bà Sài Gòn đến bảo tàng gần nhất là bao nhiêu km?",
-    "ground_truth": 0.406,
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_duc_ba_sai_gon",
-      "target_category": "museum",
-      "nearest_name": "Bảo tàng Thành phố Hồ Chí Minh",
-      "nearest_id": "poi:bao_tang_thanh_pho_ho_chi_minh"
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_025",
-    "type": "knn+distance",
-    "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Trường Đại học Dân lập Văn Lang đến bệnh viện gần nhất là bao nhiêu km?",
-    "ground_truth": 0.87,
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_dan_lap_van_lang",
-      "target_category": "hospital",
-      "nearest_name": "Bệnh viện thẩm mỹ SIAM Thailand",
-      "nearest_id": "poi:benh_vien_tham_my_siam_thailand"
-    },
-    "unit": "km"
-  },
-  {
     "id": "vn_hcmc_030",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Đa khoa Sài Gòn đến trường đại học gần nhất là bao nhiêu km?",
-    "ground_truth": 0.778,
+    "question": "Khoảng cách đường chim bay từ Bệnh viện An Bình đến trường đại học gần nhất là bao nhiêu km?",
+    "ground_truth": 1.403,
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_khoa_sai_gon",
+      "anchor_id": "poi:benh_vien_an_binh",
       "target_category": "university",
-      "nearest_name": "Trường Đại học Hoa Sen",
-      "nearest_id": "poi:truong_dai_hoc_hoa_sen"
+      "nearest_name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "nearest_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh"
     },
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_028",
+    "id": "vn_hcmc_022",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Cơ Đốc Phục Lâm Sài Gòn đến công viên gần nhất là bao nhiêu km?",
-    "ground_truth": 0.35,
+    "question": "Khoảng cách đường chim bay từ Bệnh viện Chợ Rẫy đến trường đại học gần nhất là bao nhiêu km?",
+    "ground_truth": 1.755,
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_co_doc_phuc_lam_sai_gon",
-      "target_category": "park",
-      "nearest_name": "Công viên Hoàng Văn Thụ",
-      "nearest_id": "poi:cong_vien_hoang_van_thu"
+      "anchor_id": "poi:benh_vien_cho_ray",
+      "target_category": "university",
+      "nearest_name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "nearest_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_"
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_035",
+    "type": "knn+distance",
+    "answer_type": "distance",
+    "question": "Khoảng cách đường chim bay từ Chợ Xóm Củi đến bảo tàng gần nhất là bao nhiêu km?",
+    "ground_truth": 4.874,
+    "supporting_facts": {
+      "anchor_id": "poi:cho_xom_cui",
+      "target_category": "museum",
+      "nearest_name": "Bảo tàng Phụ nữ Nam Bộ",
+      "nearest_id": "poi:bao_tang_phu_nu_nam_bo"
     },
     "unit": "km"
   },
@@ -528,13 +713,55 @@
     "id": "vn_hcmc_024",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh đến công viên gần nhất là bao nhiêu km?",
-    "ground_truth": 0.811,
+    "question": "Khoảng cách đường chim bay từ Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh đến công viên gần nhất là bao nhiêu km?",
+    "ground_truth": 1.589,
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_my_thuat_thanh_pho_ho_chi_minh",
+      "target_category": "park",
+      "nearest_name": "Công viên Lê Văn Tám",
+      "nearest_id": "poi:cong_vien_le_van_tam"
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_023",
+    "type": "knn+distance",
+    "answer_type": "distance",
+    "question": "Khoảng cách đường chim bay từ Bệnh viện Bệnh Nhiệt đới đến bảo tàng gần nhất là bao nhiêu km?",
+    "ground_truth": 2.978,
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_benh_nhiet_doi",
+      "target_category": "museum",
+      "nearest_name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "nearest_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh"
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_025",
+    "type": "knn+distance",
+    "answer_type": "distance",
+    "question": "Khoảng cách đường chim bay từ Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh đến bệnh viện gần nhất là bao nhiêu km?",
+    "ground_truth": 2.428,
     "supporting_facts": {
       "anchor_id": "poi:truong_dai_hoc_giao_thong_van_tai_thanh_pho_ho_c",
-      "target_category": "park",
-      "nearest_name": "Khu du lịch Văn Thánh",
-      "nearest_id": "poi:khu_du_lich_van_thanh"
+      "target_category": "hospital",
+      "nearest_name": "Bệnh viện Nhân dân Gia Định",
+      "nearest_id": "poi:benh_vien_nhan_dan_gia_dinh"
+    },
+    "unit": "km"
+  },
+  {
+    "id": "vn_hcmc_037",
+    "type": "knn+distance",
+    "answer_type": "distance",
+    "question": "Khoảng cách đường chim bay từ Trường Đại học Sư phạm Thành phố Hồ Chí Minh đến bệnh viện gần nhất là bao nhiêu km?",
+    "ground_truth": 0.897,
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "target_category": "hospital",
+      "nearest_name": "Bệnh viện Từ Dũ",
+      "nearest_id": "poi:benh_vien_tu_du"
     },
     "unit": "km"
   },
@@ -553,30 +780,16 @@
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_027",
+    "id": "vn_hcmc_026",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Bệnh viện Nhi đồng 2 đến bảo tàng gần nhất là bao nhiêu km?",
-    "ground_truth": 0.624,
+    "question": "Khoảng cách đường chim bay từ Trường Đại học Mở Thành phố Hồ Chí Minh đến trường đại học gần nhất là bao nhiêu km?",
+    "ground_truth": 0.268,
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_nhi_dong_2",
-      "target_category": "museum",
-      "nearest_name": "Bảo tàng Thành phố Hồ Chí Minh",
-      "nearest_id": "poi:bao_tang_thanh_pho_ho_chi_minh"
-    },
-    "unit": "km"
-  },
-  {
-    "id": "vn_hcmc_038",
-    "type": "knn+distance",
-    "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Chợ Bình Tây đến trường đại học gần nhất là bao nhiêu km?",
-    "ground_truth": 1.704,
-    "supporting_facts": {
-      "anchor_id": "poi:cho_binh_tay",
+      "anchor_id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
       "target_category": "university",
-      "nearest_name": "Đại học RMIT Việt Nam",
-      "nearest_id": "poi:dai_hoc_rmit_viet_nam"
+      "nearest_name": "Trường Đại học Văn Lang",
+      "nearest_id": "poi:truong_dai_hoc_van_lang"
     },
     "unit": "km"
   },
@@ -584,10 +797,10 @@
     "id": "vn_hcmc_021",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Chợ Minh Phụng đến bệnh viện gần nhất là bao nhiêu km?",
-    "ground_truth": 1.761,
+    "question": "Khoảng cách đường chim bay từ Chợ Phú Lâm đến bệnh viện gần nhất là bao nhiêu km?",
+    "ground_truth": 3.104,
     "supporting_facts": {
-      "anchor_id": "poi:cho_minh_phung",
+      "anchor_id": "poi:cho_phu_lam",
       "target_category": "hospital",
       "nearest_name": "Bệnh viện Chợ Rẫy",
       "nearest_id": "poi:benh_vien_cho_ray"
@@ -595,125 +808,191 @@
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_037",
+    "id": "vn_hcmc_029",
     "type": "knn+distance",
     "answer_type": "distance",
-    "question": "Khoảng cách đường chim bay từ Trường Đại học Văn hóa Thành phố Hồ Chí Minh đến bệnh viện gần nhất là bao nhiêu km?",
-    "ground_truth": 2.177,
+    "question": "Khoảng cách đường chim bay từ Chợ Bình Tây đến bệnh viện gần nhất là bao nhiêu km?",
+    "ground_truth": 1.29,
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_van_hoa_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:cho_binh_tay",
       "target_category": "hospital",
-      "nearest_name": "Hanoi International American Hospital",
-      "nearest_id": "poi:hanoi_international_american_hospital"
+      "nearest_name": "Bệnh viện Chợ Rẫy",
+      "nearest_id": "poi:benh_vien_cho_ray"
     },
     "unit": "km"
   },
   {
-    "id": "vn_hcmc_003",
-    "type": "knn+name",
-    "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh nhất?",
-    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "id": "vn_hcmc_039",
+    "type": "knn+distance",
+    "answer_type": "distance",
+    "question": "Khoảng cách đường chim bay từ Nhà hát Bến Thành đến bảo tàng gần nhất là bao nhiêu km?",
+    "ground_truth": 0.197,
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
+      "anchor_id": "poi:nha_hat_ben_thanh",
       "target_category": "museum",
-      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
-      "distance_km": 10.068
-    }
+      "nearest_name": "Bảo tàng Thành phố Hồ Chí Minh",
+      "nearest_id": "poi:bao_tang_thanh_pho_ho_chi_minh"
+    },
+    "unit": "km"
   },
   {
-    "id": "vn_hcmc_005",
+    "id": "vn_hcmc_009",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nhất?",
+    "question": "Bệnh viện nào nằm gần Bến Nhà Rồng nhất?",
     "ground_truth": "Bệnh viện Đa khoa Sài Gòn",
     "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:ben_nha_rong",
       "target_category": "hospital",
       "result_id": "poi:benh_vien_da_khoa_sai_gon",
-      "distance_km": 0.306
+      "distance_km": 0.914
     }
   },
   {
-    "id": "vn_hcmc_010",
+    "id": "vn_hcmc_012",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Trường Đại học Ngân hàng Thành phố Hồ Chí Minh nhất?",
-    "ground_truth": "Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh",
+    "question": "Công viên nào nằm gần Công viên Gia Định nhất?",
+    "ground_truth": "Công viên Hoàng Văn Thụ",
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_ngan_hang_thanh_pho_ho_chi_minh",
-      "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
-      "distance_km": 1.34
+      "anchor_id": "poi:cong_vien_gia_dinh",
+      "target_category": "park",
+      "result_id": "poi:cong_vien_hoang_van_thu",
+      "distance_km": 1.705
     }
   },
   {
-    "id": "vn_hcmc_007",
+    "id": "vn_hcmc_001",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Chợ Hạnh Thông Tây nhất?",
-    "ground_truth": "Vietnam People's Air Force Museum, Ho Chi Minh City",
+    "question": "Bệnh viện nào nằm gần Nhà hát Hòa Bình nhất?",
+    "ground_truth": "Bệnh viện Nhi đồng 1",
     "supporting_facts": {
-      "anchor_id": "poi:cho_hanh_thong_tay",
-      "target_category": "museum",
-      "result_id": "poi:vietnam_people_s_air_force_museum_ho_chi_minh_ci",
-      "distance_km": 3.409
+      "anchor_id": "poi:nha_hat_hoa_binh",
+      "target_category": "hospital",
+      "result_id": "poi:benh_vien_nhi_dong_1",
+      "distance_km": 0.465
     }
   },
   {
     "id": "vn_hcmc_002",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Nhà thờ Chợ Quán nhất?",
+    "question": "Trường đại học nào nằm gần Bệnh viện Đa khoa Sài Gòn nhất?",
+    "ground_truth": "Trường Đại học Hoa Sen",
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_da_khoa_sai_gon",
+      "target_category": "university",
+      "result_id": "poi:truong_dai_hoc_hoa_sen",
+      "distance_km": 0.778
+    }
+  },
+  {
+    "id": "vn_hcmc_019",
+    "type": "knn+name",
+    "answer_type": "name",
+    "question": "Bảo tàng nào nằm gần Công viên Lê Thị Riêng nhất?",
+    "ground_truth": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+    "supporting_facts": {
+      "anchor_id": "poi:cong_vien_le_thi_rieng",
+      "target_category": "museum",
+      "result_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "distance_km": 1.666
+    }
+  },
+  {
+    "id": "vn_hcmc_020",
+    "type": "knn+name",
+    "answer_type": "name",
+    "question": "Công viên nào nằm gần Nhà hát Thành phố Hồ Chí Minh nhất?",
+    "ground_truth": "Công viên Chi Lăng",
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_thanh_pho_ho_chi_minh",
+      "target_category": "park",
+      "result_id": "poi:cong_vien_chi_lang",
+      "distance_km": 0.187
+    }
+  },
+  {
+    "id": "vn_hcmc_006",
+    "type": "knn+name",
+    "answer_type": "name",
+    "question": "Trường đại học nào nằm gần Chợ Hòa Bình nhất?",
     "ground_truth": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:nha_tho_cho_quan",
+      "anchor_id": "poi:cho_hoa_binh",
       "target_category": "university",
       "result_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "distance_km": 0.458
+      "distance_km": 1.277
     }
   },
   {
     "id": "vn_hcmc_016",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Công viên nào nằm gần Trường Đại học Sư phạm Thành phố Hồ Chí Minh nhất?",
-    "ground_truth": "No. 1 Lý Thái Tổ Park",
+    "question": "Công viên nào nằm gần Trung tâm Thương mại Vincom Đồng Khởi nhất?",
+    "ground_truth": "Công viên Chi Lăng",
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
       "target_category": "park",
-      "result_id": "poi:no_1_ly_thai_to_park",
-      "distance_km": 0.475
+      "result_id": "poi:cong_vien_chi_lang",
+      "distance_km": 0.052
     }
   },
   {
-    "id": "vn_hcmc_008",
+    "id": "vn_hcmc_011",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Công viên nào nằm gần Bệnh viện Da liễu nhất?",
-    "ground_truth": "Công viên Tao Đàn",
+    "question": "Bảo tàng nào nằm gần Khu du lịch Văn Thánh nhất?",
+    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_lieu",
-      "target_category": "park",
-      "result_id": "poi:cong_vien_tao_dan",
-      "distance_km": 0.724
+      "anchor_id": "poi:khu_du_lich_van_thanh",
+      "target_category": "museum",
+      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "distance_km": 1.609
     }
   },
   {
-    "id": "vn_hcmc_017",
+    "id": "vn_hcmc_014",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Tòa nhà Saigon Times Square nhất?",
-    "ground_truth": "Bệnh viện Đa khoa Sài Gòn",
+    "question": "Trường đại học nào nằm gần Bệnh viện Nguyễn Trãi nhất?",
+    "ground_truth": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:toa_nha_saigon_times_square",
-      "target_category": "hospital",
-      "result_id": "poi:benh_vien_da_khoa_sai_gon",
-      "distance_km": 0.616
+      "anchor_id": "poi:benh_vien_nguyen_trai",
+      "target_category": "university",
+      "result_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "distance_km": 0.965
     }
   },
   {
-    "id": "vn_hcmc_001",
+    "id": "vn_hcmc_010",
+    "type": "knn+name",
+    "answer_type": "name",
+    "question": "Trường đại học nào nằm gần Đại học Kinh tế Thành phố Hồ Chí Minh nhất?",
+    "ground_truth": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+    "supporting_facts": {
+      "anchor_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+      "target_category": "university",
+      "result_id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+      "distance_km": 0.211
+    }
+  },
+  {
+    "id": "vn_hcmc_003",
+    "type": "knn+name",
+    "answer_type": "name",
+    "question": "Bảo tàng nào nằm gần Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ nhất?",
+    "ground_truth": "Bảo tàng Không quân phía Nam",
+    "supporting_facts": {
+      "anchor_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "target_category": "museum",
+      "result_id": "poi:bao_tang_khong_quan_phia_nam",
+      "distance_km": 0.771
+    }
+  },
+  {
+    "id": "vn_hcmc_013",
     "type": "knn+name",
     "answer_type": "name",
     "question": "Bệnh viện nào nằm gần Landmark 81 nhất?",
@@ -726,160 +1005,138 @@
     }
   },
   {
-    "id": "vn_hcmc_020",
+    "id": "vn_hcmc_004",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Công viên nào nằm gần Bệnh viện An Bình nhất?",
-    "ground_truth": "No. 1 Lý Thái Tổ Park",
+    "question": "Công viên nào nằm gần Bệnh viện Nhân dân Gia Định nhất?",
+    "ground_truth": "Công viên Lê Văn Tám",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_an_binh",
+      "anchor_id": "poi:benh_vien_nhan_dan_gia_dinh",
       "target_category": "park",
-      "result_id": "poi:no_1_ly_thai_to_park",
-      "distance_km": 1.501
-    }
-  },
-  {
-    "id": "vn_hcmc_009",
-    "type": "knn+name",
-    "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Chợ Bến Thành nhất?",
-    "ground_truth": "Bệnh viện Đa khoa Sài Gòn",
-    "supporting_facts": {
-      "anchor_id": "poi:cho_ben_thanh",
-      "target_category": "hospital",
-      "result_id": "poi:benh_vien_da_khoa_sai_gon",
-      "distance_km": 0.16
+      "result_id": "poi:cong_vien_le_van_tam",
+      "distance_km": 1.694
     }
   },
   {
     "id": "vn_hcmc_018",
     "type": "knn+name",
     "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Chợ Dân Sinh nhất?",
-    "ground_truth": "Trường Đại học Dân lập Văn Lang",
+    "question": "Trường đại học nào nằm gần Chợ Bàn Cờ nhất?",
+    "ground_truth": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:cho_dan_sinh",
+      "anchor_id": "poi:cho_ban_co",
       "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_dan_lap_van_lang",
-      "distance_km": 0.645
+      "result_id": "poi:truong_dai_hoc_khoa_hoc_tu_nhien_dai_hoc_quoc_gi",
+      "distance_km": 0.646
     }
   },
   {
-    "id": "vn_hcmc_012",
-    "type": "knn+name",
-    "answer_type": "name",
-    "question": "Công viên nào nằm gần Nhà thờ Hạnh Thông Tây nhất?",
-    "ground_truth": "Công viên Gia Định",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_hanh_thong_tay",
-      "target_category": "park",
-      "result_id": "poi:cong_vien_gia_dinh",
-      "distance_km": 3.264
-    }
-  },
-  {
-    "id": "vn_hcmc_004",
-    "type": "knn+name",
-    "answer_type": "name",
-    "question": "Công viên nào nằm gần Trường Đại học Công nghệ Sài Gòn nhất?",
-    "ground_truth": "No. 1 Lý Thái Tổ Park",
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_cong_nghe_sai_gon",
-      "target_category": "park",
-      "result_id": "poi:no_1_ly_thai_to_park",
-      "distance_km": 2.948
-    }
-  },
-  {
-    "id": "vn_hcmc_013",
-    "type": "knn+name",
-    "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Bệnh viện Hùng Vương nhất?",
-    "ground_truth": "Bệnh viện Chợ Rẫy",
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_hung_vuong",
-      "target_category": "hospital",
-      "result_id": "poi:benh_vien_cho_ray",
-      "distance_km": 0.259
-    }
-  },
-  {
-    "id": "vn_hcmc_216",
+    "id": "vn_hcmc_222",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Trường đại học gần Chợ Thái Bình nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1991",
+    "question": "Trường đại học gần Bệnh viện Nguyễn Trãi nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1976",
     "supporting_facts": {
-      "anchor_id": "poi:cho_thai_binh",
-      "nearest_id": "poi:truong_dai_hoc_hoa_sen",
-      "nearest_name": "Trường Đại học Hoa Sen",
-      "distance_km": 0.573,
-      "wikidata_id": "Q1002930",
-      "inception_year": 1991
+      "anchor_id": "poi:benh_vien_nguyen_trai",
+      "nearest_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "nearest_name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "distance_km": 0.965,
+      "wikidata_id": "Q10489198",
+      "inception_year": 1976
     }
   },
   {
     "id": "vn_hcmc_210",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Công viên gần Bệnh viện Da liễu nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1865",
+    "question": "Trường đại học gần Bệnh viện Đa khoa Sài Gòn nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1991",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_lieu",
-      "nearest_id": "poi:thao_cam_vien_sai_gon",
-      "nearest_name": "Thảo Cầm Viên Sài Gòn",
-      "distance_km": 2.339,
-      "wikidata_id": "Q3162430",
-      "inception_year": 1865
+      "anchor_id": "poi:benh_vien_da_khoa_sai_gon",
+      "nearest_id": "poi:truong_dai_hoc_hoa_sen",
+      "nearest_name": "Trường Đại học Hoa Sen",
+      "distance_km": 0.778,
+      "wikidata_id": "Q1002930",
+      "inception_year": 1991
     }
   },
   {
-    "id": "vn_hcmc_209",
+    "id": "vn_hcmc_217",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Bảo tàng gần Chợ Hạnh Thông Tây nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1988",
+    "question": "Bệnh viện gần Bến Nhà Rồng nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "2003",
     "supporting_facts": {
-      "anchor_id": "poi:cho_hanh_thong_tay",
-      "nearest_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
-      "nearest_name": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-      "distance_km": 4.035,
-      "wikidata_id": "Q18207723",
-      "inception_year": 1988
+      "anchor_id": "poi:ben_nha_rong",
+      "nearest_id": "poi:benh_vien_fv",
+      "nearest_name": "Bệnh viện FV",
+      "distance_km": 4.192,
+      "wikidata_id": "Q5484481",
+      "inception_year": 2003
     }
   },
   {
-    "id": "vn_hcmc_215",
+    "id": "vn_hcmc_218",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Bệnh viện gần Bệnh viện Hùng Vương nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1900",
+    "question": "Trường đại học gần Đại học Kinh tế Thành phố Hồ Chí Minh nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1976",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_hung_vuong",
-      "nearest_id": "poi:benh_vien_cho_ray",
-      "nearest_name": "Bệnh viện Chợ Rẫy",
-      "distance_km": 0.259,
-      "wikidata_id": "Q5103381",
-      "inception_year": 1900
+      "anchor_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+      "nearest_id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+      "nearest_name": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+      "distance_km": 0.211,
+      "wikidata_id": "Q3037890",
+      "inception_year": 1976
     }
   },
   {
-    "id": "vn_hcmc_207",
+    "id": "vn_hcmc_211",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Bệnh viện gần Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "2017",
+    "question": "Bảo tàng gần Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1985",
     "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "nearest_id": "poi:benh_vien_tham_my_siam_thailand",
-      "nearest_name": "Bệnh viện thẩm mỹ SIAM Thailand",
-      "distance_km": 1.859,
-      "wikidata_id": "Q139945910",
-      "inception_year": 2017
+      "anchor_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "nearest_id": "poi:bao_tang_phu_nu_nam_bo",
+      "nearest_name": "Bảo tàng Phụ nữ Nam Bộ",
+      "distance_km": 3.254,
+      "wikidata_id": "Q10743286",
+      "inception_year": 1985
     }
   },
   {
-    "id": "vn_hcmc_206",
+    "id": "vn_hcmc_214",
+    "type": "knn+name+multi_source1",
+    "answer_type": "multi_source_attribute",
+    "question": "Trường đại học gần Chợ Hòa Bình nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1976",
+    "supporting_facts": {
+      "anchor_id": "poi:cho_hoa_binh",
+      "nearest_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "nearest_name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "distance_km": 1.277,
+      "wikidata_id": "Q10489198",
+      "inception_year": 1976
+    }
+  },
+  {
+    "id": "vn_hcmc_219",
+    "type": "knn+name+multi_source1",
+    "answer_type": "multi_source_attribute",
+    "question": "Bảo tàng gần Khu du lịch Văn Thánh nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1929",
+    "supporting_facts": {
+      "anchor_id": "poi:khu_du_lich_van_thanh",
+      "nearest_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "nearest_name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "distance_km": 1.609,
+      "wikidata_id": "Q6941045",
+      "inception_year": 1929
+    }
+  },
+  {
+    "id": "vn_hcmc_216",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
     "question": "Công viên gần Trường Đại học Công nghệ Sài Gòn nhất (có thông tin lịch sử) được thành lập vào năm nào?",
@@ -897,92 +1154,216 @@
     "id": "vn_hcmc_213",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Bảo tàng gần Chợ Thiếc nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1985",
+    "question": "Bệnh viện gần Tháp Tài chính Bitexco nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "2003",
     "supporting_facts": {
-      "anchor_id": "poi:cho_thiec",
-      "nearest_id": "poi:bao_tang_phu_nu_nam_bo",
-      "nearest_name": "Bảo tàng Phụ nữ Nam Bộ",
-      "distance_km": 4.171,
-      "wikidata_id": "Q10743286",
-      "inception_year": 1985
+      "anchor_id": "poi:thap_tai_chinh_bitexco",
+      "nearest_id": "poi:benh_vien_fv",
+      "nearest_name": "Bệnh viện FV",
+      "distance_km": 4.635,
+      "wikidata_id": "Q5484481",
+      "inception_year": 2003
     }
   },
   {
-    "id": "vn_hcmc_203",
+    "id": "vn_hcmc_215",
     "type": "knn+name+multi_source1",
     "answer_type": "multi_source_attribute",
-    "question": "Bệnh viện gần Landmark 81 nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "2007",
+    "question": "Bảo tàng gần Bệnh viện Nhi đồng 2 nhất (có thông tin lịch sử) được thành lập vào năm nào?",
+    "ground_truth": "1890",
     "supporting_facts": {
-      "anchor_id": "poi:landmark_81",
-      "nearest_id": "poi:hanoi_international_american_hospital",
-      "nearest_name": "Hanoi International American Hospital",
-      "distance_km": 3.015,
-      "wikidata_id": "Q5649323",
-      "inception_year": 2007
+      "anchor_id": "poi:benh_vien_nhi_dong_2",
+      "nearest_id": "poi:bao_tang_thanh_pho_ho_chi_minh",
+      "nearest_name": "Bảo tàng Thành phố Hồ Chí Minh",
+      "distance_km": 0.624,
+      "wikidata_id": "Q864767",
+      "inception_year": 1890
     }
   },
   {
-    "id": "vn_hcmc_204",
-    "type": "knn+name+multi_source1",
-    "answer_type": "multi_source_attribute",
-    "question": "Trường đại học gần Nhà thờ Chợ Quán nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1976",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_cho_quan",
-      "nearest_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "nearest_name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-      "distance_km": 0.458,
-      "wikidata_id": "Q10489198",
-      "inception_year": 1976
-    }
-  },
-  {
-    "id": "vn_hcmc_214",
-    "type": "knn+name+multi_source1",
-    "answer_type": "multi_source_attribute",
-    "question": "Công viên gần Nhà thờ Hạnh Thông Tây nhất (có thông tin lịch sử) được thành lập vào năm nào?",
-    "ground_truth": "1983",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_hanh_thong_tay",
-      "nearest_id": "poi:cong_vien_le_thi_rieng",
-      "nearest_name": "Công viên Lê Thị Riêng",
-      "distance_km": 5.802,
-      "wikidata_id": "Q66439765",
-      "inception_year": 1983
-    }
-  },
-  {
-    "id": "vn_hcmc_048",
+    "id": "vn_hcmc_056",
     "type": "knn:direction+name",
     "answer_type": "name",
-    "question": "Công viên nào nằm gần Bệnh viện Da liễu nhất về phía Tây Bắc?",
-    "ground_truth": "Công viên Hoàng Văn Thụ",
+    "question": "Công viên nào nằm gần Trung tâm Thương mại Vincom Đồng Khởi nhất về phía Đông Bắc?",
+    "ground_truth": "Khu du lịch Văn Thánh",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_lieu",
-      "direction_vi": "Tây Bắc",
-      "result_id": "poi:cong_vien_hoang_van_thu",
-      "distance_km": 3.667,
-      "bearing_deg": 318.1
+      "anchor_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
+      "direction_vi": "Đông Bắc",
+      "result_id": "poi:khu_du_lich_van_thanh",
+      "distance_km": 2.568,
+      "bearing_deg": 32.7
     }
   },
   {
-    "id": "vn_hcmc_050",
+    "id": "vn_hcmc_047",
     "type": "knn:direction+name",
     "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Trường Đại học Ngân hàng Thành phố Hồ Chí Minh nhất về phía Đông Nam?",
-    "ground_truth": "Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh",
+    "question": "Bảo tàng nào nằm gần Bệnh viện Nhi đồng 2 nhất về phía Đông Bắc?",
+    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_ngan_hang_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:benh_vien_nhi_dong_2",
+      "direction_vi": "Đông Bắc",
+      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "distance_km": 0.694,
+      "bearing_deg": 51.5
+    }
+  },
+  {
+    "id": "vn_hcmc_054",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Trường đại học nào nằm gần Bệnh viện Nguyễn Trãi nhất về phía Đông?",
+    "ground_truth": "Trường Đại học Mở Thành phố Hồ Chí Minh",
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nguyen_trai",
+      "direction_vi": "Đông",
+      "result_id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
+      "distance_km": 1.954,
+      "bearing_deg": 75.3
+    }
+  },
+  {
+    "id": "vn_hcmc_041",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bệnh viện nào nằm gần Nhà hát Hòa Bình nhất về phía Đông Nam?",
+    "ground_truth": "Bệnh viện FV",
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_hoa_binh",
       "direction_vi": "Đông Nam",
-      "result_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
-      "distance_km": 1.34,
-      "bearing_deg": 134.9
+      "result_id": "poi:benh_vien_fv",
+      "distance_km": 6.629,
+      "bearing_deg": 132.1
+    }
+  },
+  {
+    "id": "vn_hcmc_060",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Công viên nào nằm gần Nhà hát Thành phố Hồ Chí Minh nhất về phía Bắc?",
+    "ground_truth": "Thảo Cầm Viên Sài Gòn",
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_thanh_pho_ho_chi_minh",
+      "direction_vi": "Bắc",
+      "result_id": "poi:thao_cam_vien_sai_gon",
+      "distance_km": 1.314,
+      "bearing_deg": 9.3
     }
   },
   {
     "id": "vn_hcmc_044",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Công viên nào nằm gần Bệnh viện Nhân dân Gia Định nhất về phía Đông Bắc?",
+    "ground_truth": "Làng du lịch Bình Quới",
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nhan_dan_gia_dinh",
+      "direction_vi": "Đông Bắc",
+      "result_id": "poi:lang_du_lich_binh_quoi",
+      "distance_km": 6.138,
+      "bearing_deg": 58.1
+    }
+  },
+  {
+    "id": "vn_hcmc_049",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bệnh viện nào nằm gần Bến Nhà Rồng nhất về phía Bắc?",
+    "ground_truth": "Bệnh viện Nhi đồng 2",
+    "supporting_facts": {
+      "anchor_id": "poi:ben_nha_rong",
+      "direction_vi": "Bắc",
+      "result_id": "poi:benh_vien_nhi_dong_2",
+      "distance_km": 1.486,
+      "bearing_deg": 342.1
+    }
+  },
+  {
+    "id": "vn_hcmc_052",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Công viên nào nằm gần Công viên Gia Định nhất về phía Tây Nam?",
+    "ground_truth": "Công viên Hoàng Văn Thụ",
+    "supporting_facts": {
+      "anchor_id": "poi:cong_vien_gia_dinh",
+      "direction_vi": "Tây Nam",
+      "result_id": "poi:cong_vien_hoang_van_thu",
+      "distance_km": 1.705,
+      "bearing_deg": 223.6
+    }
+  },
+  {
+    "id": "vn_hcmc_051",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bảo tàng nào nằm gần Khu du lịch Văn Thánh nhất về phía Tây?",
+    "ground_truth": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+    "supporting_facts": {
+      "anchor_id": "poi:khu_du_lich_van_thanh",
+      "direction_vi": "Tây",
+      "result_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "distance_km": 5.32,
+      "bearing_deg": 272.9
+    }
+  },
+  {
+    "id": "vn_hcmc_045",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bệnh viện nào nằm gần Tháp Tài chính Bitexco nhất về phía Tây?",
+    "ground_truth": "Bệnh viện Đa khoa Sài Gòn",
+    "supporting_facts": {
+      "anchor_id": "poi:thap_tai_chinh_bitexco",
+      "direction_vi": "Tây",
+      "result_id": "poi:benh_vien_da_khoa_sai_gon",
+      "distance_km": 0.55,
+      "bearing_deg": 275.5
+    }
+  },
+  {
+    "id": "vn_hcmc_053",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bệnh viện nào nằm gần Landmark 81 nhất về phía Tây Nam?",
+    "ground_truth": "Bệnh viện Nhi đồng 2",
+    "supporting_facts": {
+      "anchor_id": "poi:landmark_81",
+      "direction_vi": "Tây Nam",
+      "result_id": "poi:benh_vien_nhi_dong_2",
+      "distance_km": 2.626,
+      "bearing_deg": 233.5
+    }
+  },
+  {
+    "id": "vn_hcmc_055",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Bảo tàng nào nằm gần Tháp Vietcombank nhất về phía Bắc?",
+    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+    "supporting_facts": {
+      "anchor_id": "poi:thap_vietcombank",
+      "direction_vi": "Bắc",
+      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "distance_km": 1.019,
+      "bearing_deg": 13.1
+    }
+  },
+  {
+    "id": "vn_hcmc_046",
+    "type": "knn:direction+name",
+    "answer_type": "name",
+    "question": "Trường đại học nào nằm gần Chợ Hòa Bình nhất về phía Đông Bắc?",
+    "ground_truth": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+    "supporting_facts": {
+      "anchor_id": "poi:cho_hoa_binh",
+      "direction_vi": "Đông Bắc",
+      "result_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
+      "distance_km": 1.277,
+      "bearing_deg": 34.1
+    }
+  },
+  {
+    "id": "vn_hcmc_048",
     "type": "knn:direction+name",
     "answer_type": "name",
     "question": "Công viên nào nằm gần Trường Đại học Công nghệ Sài Gòn nhất về phía Tây Bắc?",
@@ -996,844 +1377,532 @@
     }
   },
   {
-    "id": "vn_hcmc_043",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh nhất về phía Tây Nam?",
-    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
-      "direction_vi": "Tây Nam",
-      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
-      "distance_km": 10.068,
-      "bearing_deg": 224.1
-    }
-  },
-  {
-    "id": "vn_hcmc_042",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Nhà thờ Chợ Quán nhất về phía Tây Bắc?",
-    "ground_truth": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_cho_quan",
-      "direction_vi": "Tây Bắc",
-      "result_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_",
-      "distance_km": 2.998,
-      "bearing_deg": 305.0
-    }
-  },
-  {
-    "id": "vn_hcmc_053",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Bệnh viện Hùng Vương nhất về phía Tây?",
-    "ground_truth": "Bệnh viện quốc tế City",
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_hung_vuong",
-      "direction_vi": "Tây",
-      "result_id": "poi:benh_vien_quoc_te_city",
-      "distance_km": 5.957,
-      "bearing_deg": 254.1
-    }
-  },
-  {
-    "id": "vn_hcmc_055",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Bệnh viện Mắt nhất về phía Đông Nam?",
-    "ground_truth": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_mat",
-      "direction_vi": "Đông Nam",
-      "result_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "distance_km": 1.915,
-      "bearing_deg": 121.9
-    }
-  },
-  {
-    "id": "vn_hcmc_057",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Tòa nhà Saigon Times Square nhất về phía Tây Nam?",
-    "ground_truth": "Bệnh viện thẩm mỹ SIAM Thailand",
-    "supporting_facts": {
-      "anchor_id": "poi:toa_nha_saigon_times_square",
-      "direction_vi": "Tây Nam",
-      "result_id": "poi:benh_vien_tham_my_siam_thailand",
-      "distance_km": 2.568,
-      "bearing_deg": 234.8
-    }
-  },
-  {
-    "id": "vn_hcmc_045",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bệnh viện nào nằm gần Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh nhất về phía Tây Nam?",
-    "ground_truth": "Bệnh viện thẩm mỹ SIAM Thailand",
-    "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "direction_vi": "Tây Nam",
-      "result_id": "poi:benh_vien_tham_my_siam_thailand",
-      "distance_km": 1.859,
-      "bearing_deg": 238.0
-    }
-  },
-  {
-    "id": "vn_hcmc_051",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Chợ Thiếc nhất về phía Bắc?",
-    "ground_truth": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-    "supporting_facts": {
-      "anchor_id": "poi:cho_thiec",
-      "direction_vi": "Bắc",
-      "result_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
-      "distance_km": 4.613,
-      "bearing_deg": 12.7
-    }
-  },
-  {
-    "id": "vn_hcmc_047",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Bảo tàng nào nằm gần Chợ Hạnh Thông Tây nhất về phía Nam?",
-    "ground_truth": "Vietnam People's Air Force Museum, Ho Chi Minh City",
-    "supporting_facts": {
-      "anchor_id": "poi:cho_hanh_thong_tay",
-      "direction_vi": "Nam",
-      "result_id": "poi:vietnam_people_s_air_force_museum_ho_chi_minh_ci",
-      "distance_km": 3.409,
-      "bearing_deg": 175.4
-    }
-  },
-  {
     "id": "vn_hcmc_058",
     "type": "knn:direction+name",
     "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Chợ Dân Sinh nhất về phía Đông?",
-    "ground_truth": "Trường Đại học Luật Thành phố Hồ Chí Minh",
+    "question": "Trường đại học nào nằm gần Chợ Bàn Cờ nhất về phía Tây?",
+    "ground_truth": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:cho_dan_sinh",
-      "direction_vi": "Đông",
-      "result_id": "poi:truong_dai_hoc_luat_thanh_pho_ho_chi_minh",
-      "distance_km": 0.843,
-      "bearing_deg": 81.0
+      "anchor_id": "poi:cho_ban_co",
+      "direction_vi": "Tây",
+      "result_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_",
+      "distance_km": 2.375,
+      "bearing_deg": 282.0
     }
   },
   {
-    "id": "vn_hcmc_060",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Công viên nào nằm gần Bệnh viện An Bình nhất về phía Bắc?",
-    "ground_truth": "Công viên Lê Thị Riêng",
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_an_binh",
-      "direction_vi": "Bắc",
-      "result_id": "poi:cong_vien_le_thi_rieng",
-      "distance_km": 3.52,
-      "bearing_deg": 346.9
-    }
-  },
-  {
-    "id": "vn_hcmc_046",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Trường đại học nào nằm gần Nhà thờ Tân Định nhất về phía Đông Bắc?",
-    "ground_truth": "Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_tan_dinh",
-      "direction_vi": "Đông Bắc",
-      "result_id": "poi:truong_dai_hoc_giao_thong_van_tai_thanh_pho_ho_c",
-      "distance_km": 3.344,
-      "bearing_deg": 57.4
-    }
-  },
-  {
-    "id": "vn_hcmc_052",
-    "type": "knn:direction+name",
-    "answer_type": "name",
-    "question": "Công viên nào nằm gần Nhà thờ Hạnh Thông Tây nhất về phía Đông?",
-    "ground_truth": "Công Viên Nước Sài Gòn",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_hanh_thong_tay",
-      "direction_vi": "Đông",
-      "result_id": "poi:cong_vien_nuoc_sai_gon",
-      "distance_km": 8.856,
-      "bearing_deg": 89.2
-    }
-  },
-  {
-    "id": "vn_hcmc_076",
+    "id": "vn_hcmc_073",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Chợ Dân Sinh hướng về Landmark 81, công viên nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Công viên Bách Tùng Diệp",
-    "supporting_facts": {
-      "anchor_id": "poi:cho_dan_sinh",
-      "destination_id": "poi:landmark_81",
-      "target_category": "park",
-      "result_id": "poi:cong_vien_bach_tung_diep",
-      "distance_km": 1.097,
-      "target_bearing_deg": 39.4,
-      "result_bearing_deg": 6.0
-    }
-  },
-  {
-    "id": "vn_hcmc_069",
-    "type": "knn:towards+name",
-    "answer_type": "name",
-    "question": "Khi di chuyển từ Chợ Bến Thành hướng về Bệnh viện Nhi đồng 1, bệnh viện nào nằm gần điểm xuất phát nhất?",
+    "question": "Khi di chuyển từ Trung tâm Thương mại Vincom Đồng Khởi hướng về Viện Tim, bệnh viện nào nằm gần điểm xuất phát nhất?",
     "ground_truth": "Bệnh viện Da liễu",
     "supporting_facts": {
-      "anchor_id": "poi:cho_ben_thanh",
-      "destination_id": "poi:benh_vien_nhi_dong_1",
+      "anchor_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
+      "destination_id": "poi:vien_tim",
       "target_category": "hospital",
       "result_id": "poi:benh_vien_da_lieu",
-      "distance_km": 1.317,
-      "target_bearing_deg": 262.9,
-      "result_bearing_deg": 290.5
-    }
-  },
-  {
-    "id": "vn_hcmc_078",
-    "type": "knn:towards+name",
-    "answer_type": "name",
-    "question": "Khi di chuyển từ Bệnh viện An Bình hướng về Chợ Bà Chiểu, trường đại học nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_an_binh",
-      "destination_id": "poi:cho_ba_chieu",
-      "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "distance_km": 1.403,
-      "target_bearing_deg": 29.5,
-      "result_bearing_deg": 54.6
-    }
-  },
-  {
-    "id": "vn_hcmc_072",
-    "type": "knn:towards+name",
-    "answer_type": "name",
-    "question": "Khi di chuyển từ Nhà thờ Hạnh Thông Tây hướng về Viện Y dược học dân tộc, công viên nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Công viên Gia Định",
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_hanh_thong_tay",
-      "destination_id": "poi:vien_y_duoc_hoc_dan_toc",
-      "target_category": "park",
-      "result_id": "poi:cong_vien_gia_dinh",
-      "distance_km": 3.264,
-      "target_bearing_deg": 162.9,
-      "result_bearing_deg": 147.3
+      "distance_km": 1.671,
+      "target_bearing_deg": 262.2,
+      "result_bearing_deg": 264.5
     }
   },
   {
     "id": "vn_hcmc_066",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Nhà thờ Tân Định hướng về Chợ Tân Bình, trường đại học nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "question": "Khi di chuyển từ Bến Nhà Rồng hướng về Bệnh viện Từ Dũ, trường đại học nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Trường Đại học Hoa Sen",
     "supporting_facts": {
-      "anchor_id": "poi:nha_tho_tan_dinh",
-      "destination_id": "poi:cho_tan_binh",
+      "anchor_id": "poi:ben_nha_rong",
+      "destination_id": "poi:benh_vien_tu_du",
       "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_",
-      "distance_km": 3.846,
-      "target_bearing_deg": 266.1,
-      "result_bearing_deg": 243.5
+      "result_id": "poi:truong_dai_hoc_hoa_sen",
+      "distance_km": 1.579,
+      "target_bearing_deg": 271.8,
+      "result_bearing_deg": 279.0
     }
   },
   {
-    "id": "vn_hcmc_070",
+    "id": "vn_hcmc_074",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Trường Đại học Ngân hàng Thành phố Hồ Chí Minh hướng về Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh, trường đại học nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Trường Đại học Văn hóa Thành phố Hồ Chí Minh",
+    "question": "Khi di chuyển từ Chợ An Đông hướng về Bệnh viện Bình Dân, trường đại học nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_ngan_hang_thanh_pho_ho_chi_minh",
-      "destination_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_",
+      "anchor_id": "poi:cho_an_dong",
+      "destination_id": "poi:benh_vien_binh_dan",
       "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_van_hoa_thanh_pho_ho_chi_minh",
-      "distance_km": 6.813,
-      "target_bearing_deg": 230.1,
-      "result_bearing_deg": 210.9
+      "result_id": "poi:truong_dai_hoc_khoa_hoc_tu_nhien_dai_hoc_quoc_gi",
+      "distance_km": 1.133,
+      "target_bearing_deg": 29.3,
+      "result_bearing_deg": 62.7
     }
   },
   {
     "id": "vn_hcmc_064",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Trường Đại học Công nghệ Sài Gòn hướng về Chợ Đa Kao, công viên nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "No. 1 Lý Thái Tổ Park",
+    "question": "Khi di chuyển từ Chợ Hòa Bình hướng về Chợ Kim Biên, công viên nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Công viên Văn hoá Đầm Sen",
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_cong_nghe_sai_gon",
-      "destination_id": "poi:cho_da_kao",
+      "anchor_id": "poi:cho_hoa_binh",
+      "destination_id": "poi:cho_kim_bien",
       "target_category": "park",
-      "result_id": "poi:no_1_ly_thai_to_park",
-      "distance_km": 2.948,
-      "target_bearing_deg": 19.7,
-      "result_bearing_deg": 6.0
+      "result_id": "poi:cong_vien_van_hoa_dam_sen",
+      "distance_km": 4.421,
+      "target_bearing_deg": 263.1,
+      "result_bearing_deg": 290.7
     }
   },
   {
-    "id": "vn_hcmc_077",
+    "id": "vn_hcmc_072",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Viện Y dược học dân tộc hướng về Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh, bệnh viện nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Prima Medical Center Saigon",
+    "question": "Khi di chuyển từ Tháp Vietcombank hướng về Bệnh viện Trung ương Quân đội 175, công viên nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Công viên Chi Lăng",
     "supporting_facts": {
-      "anchor_id": "poi:vien_y_duoc_hoc_dan_toc",
-      "destination_id": "poi:truong_dai_hoc_khoa_hoc_tu_nhien_dai_hoc_quoc_gi",
-      "target_category": "hospital",
-      "result_id": "poi:prima_medical_center_saigon",
-      "distance_km": 2.103,
-      "target_bearing_deg": 164.0,
-      "result_bearing_deg": 148.1
+      "anchor_id": "poi:thap_vietcombank",
+      "destination_id": "poi:benh_vien_trung_uong_quan_doi_175",
+      "target_category": "park",
+      "result_id": "poi:cong_vien_chi_lang",
+      "distance_km": 0.457,
+      "target_bearing_deg": 329.9,
+      "result_bearing_deg": 295.7
     }
   },
   {
     "id": "vn_hcmc_065",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh hướng về Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh, bệnh viện nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Bệnh viện Nhi đồng 2",
+    "question": "Khi di chuyển từ Trường Đại học Công nghệ Sài Gòn hướng về Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ, bệnh viện nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Bệnh viện Bệnh Nhiệt đới",
     "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "destination_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
+      "anchor_id": "poi:truong_dai_hoc_cong_nghe_sai_gon",
+      "destination_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
       "target_category": "hospital",
-      "result_id": "poi:benh_vien_nhi_dong_2",
-      "distance_km": 1.311,
-      "target_bearing_deg": 41.2,
-      "result_bearing_deg": 12.6
+      "result_id": "poi:benh_vien_benh_nhiet_doi",
+      "distance_km": 1.584,
+      "target_bearing_deg": 350.0,
+      "result_bearing_deg": 5.9
     }
   },
   {
-    "id": "vn_hcmc_067",
+    "id": "vn_hcmc_063",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Chợ Hạnh Thông Tây hướng về Bệnh viện Từ Dũ, bảo tàng nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Vietnam People's Air Force Museum, Ho Chi Minh City",
+    "question": "Khi di chuyển từ Bệnh viện Nhân dân Gia Định hướng về Bảo tàng Thành phố Hồ Chí Minh, bảo tàng nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
     "supporting_facts": {
-      "anchor_id": "poi:cho_hanh_thong_tay",
-      "destination_id": "poi:benh_vien_tu_du",
+      "anchor_id": "poi:benh_vien_nhan_dan_gia_dinh",
+      "destination_id": "poi:bao_tang_thanh_pho_ho_chi_minh",
       "target_category": "museum",
-      "result_id": "poi:vietnam_people_s_air_force_museum_ho_chi_minh_ci",
-      "distance_km": 3.409,
-      "target_bearing_deg": 158.2,
-      "result_bearing_deg": 175.4
-    }
-  },
-  {
-    "id": "vn_hcmc_080",
-    "type": "knn:towards+name",
-    "answer_type": "name",
-    "question": "Khi di chuyển từ Chợ Bàn Cờ hướng về Chợ Bình Tây, công viên nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Công viên Văn hoá Đầm Sen",
-    "supporting_facts": {
-      "anchor_id": "poi:cho_ban_co",
-      "destination_id": "poi:cho_binh_tay",
-      "target_category": "park",
-      "result_id": "poi:cong_vien_van_hoa_dam_sen",
-      "distance_km": 4.669,
-      "target_bearing_deg": 236.4,
-      "result_bearing_deg": 266.7
-    }
-  },
-  {
-    "id": "vn_hcmc_079",
-    "type": "knn:towards+name",
-    "answer_type": "name",
-    "question": "Khi di chuyển từ Bitexco Financial Tower hướng về Bệnh viện Phạm Ngọc Thạch, bảo tàng nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-    "supporting_facts": {
-      "anchor_id": "poi:bitexco_financial_tower",
-      "destination_id": "poi:benh_vien_pham_ngoc_thach",
-      "target_category": "museum",
-      "result_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "distance_km": 0.545,
-      "target_bearing_deg": 249.3,
-      "result_bearing_deg": 243.0
+      "result_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "distance_km": 2.564,
+      "target_bearing_deg": 169.1,
+      "result_bearing_deg": 145.5
     }
   },
   {
     "id": "vn_hcmc_068",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Bệnh viện Da liễu hướng về Nhà thờ Chợ Quán, công viên nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "No. 1 Lý Thái Tổ Park",
+    "question": "Khi di chuyển từ Khu du lịch Văn Thánh hướng về Công viên Hoàng Văn Thụ, công viên nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Công viên Lê Văn Tám",
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_lieu",
-      "destination_id": "poi:nha_tho_cho_quan",
+      "anchor_id": "poi:khu_du_lich_van_thanh",
+      "destination_id": "poi:cong_vien_hoang_van_thu",
       "target_category": "park",
-      "result_id": "poi:no_1_ly_thai_to_park",
-      "distance_km": 1.484,
-      "target_bearing_deg": 194.5,
-      "result_bearing_deg": 210.5
+      "result_id": "poi:cong_vien_le_van_tam",
+      "distance_km": 2.492,
+      "target_bearing_deg": 274.2,
+      "result_bearing_deg": 246.5
     }
   },
   {
-    "id": "vn_hcmc_062",
+    "id": "vn_hcmc_078",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Nhà thờ Chợ Quán hướng về Bệnh viện Nhân dân Gia Định, trường đại học nào nằm gần điểm xuất phát nhất?",
-    "ground_truth": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+    "question": "Khi di chuyển từ Chợ Minh Phụng hướng về Bệnh viện Đa khoa Sài Gòn, trường đại học nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "supporting_facts": {
+      "anchor_id": "poi:cho_minh_phung",
+      "destination_id": "poi:benh_vien_da_khoa_sai_gon",
+      "target_category": "university",
+      "result_id": "poi:truong_dai_hoc_bach_khoa_dai_hoc_quoc_gia_thanh_",
+      "distance_km": 2.228,
+      "target_bearing_deg": 77.2,
+      "result_bearing_deg": 48.6
+    }
+  },
+  {
+    "id": "vn_hcmc_077",
+    "type": "knn:towards+name",
+    "answer_type": "name",
+    "question": "Khi di chuyển từ Công viên 23 tháng 9 hướng về Chợ Minh Phụng, bệnh viện nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Bệnh viện Từ Dũ",
+    "supporting_facts": {
+      "anchor_id": "poi:cong_vien_23_thang_9",
+      "destination_id": "poi:cho_minh_phung",
+      "target_category": "hospital",
+      "result_id": "poi:benh_vien_tu_du",
+      "distance_km": 0.887,
+      "target_bearing_deg": 258.8,
+      "result_bearing_deg": 266.3
+    }
+  },
+  {
+    "id": "vn_hcmc_076",
+    "type": "knn:towards+name",
+    "answer_type": "name",
+    "question": "Khi di chuyển từ Nhà hát Thành phố Hồ Chí Minh hướng về Chợ Tân Định, công viên nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Công viên 30/4",
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_thanh_pho_ho_chi_minh",
+      "destination_id": "poi:cho_tan_dinh",
+      "target_category": "park",
+      "result_id": "poi:cong_vien_30_4",
+      "distance_km": 0.667,
+      "target_bearing_deg": 317.1,
+      "result_bearing_deg": 291.6
+    }
+  },
+  {
+    "id": "vn_hcmc_080",
+    "type": "knn:towards+name",
+    "answer_type": "name",
+    "question": "Khi di chuyển từ Nhà thờ Chợ Quán hướng về Đại học Kinh tế Thành phố Hồ Chí Minh, công viên nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Công viên 23 tháng 9",
     "supporting_facts": {
       "anchor_id": "poi:nha_tho_cho_quan",
-      "destination_id": "poi:benh_vien_nhan_dan_gia_dinh",
-      "target_category": "university",
-      "result_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "distance_km": 0.458,
-      "target_bearing_deg": 15.0,
-      "result_bearing_deg": 7.2
+      "destination_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+      "target_category": "park",
+      "result_id": "poi:cong_vien_23_thang_9",
+      "distance_km": 1.873,
+      "target_bearing_deg": 24.6,
+      "result_bearing_deg": 45.0
     }
   },
   {
     "id": "vn_hcmc_071",
     "type": "knn:towards+name",
     "answer_type": "name",
-    "question": "Khi di chuyển từ Chợ Thiếc hướng về Bệnh viện Nhi đồng 2, bảo tàng nào nằm gần điểm xuất phát nhất?",
+    "question": "Khi di chuyển từ Bệnh viện Nguyễn Trãi hướng về Saigon Trade Center, bảo tàng nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Bảo tàng Phụ nữ Nam Bộ",
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nguyen_trai",
+      "destination_id": "poi:saigon_trade_center",
+      "target_category": "museum",
+      "result_id": "poi:bao_tang_phu_nu_nam_bo",
+      "distance_km": 3.038,
+      "target_bearing_deg": 62.2,
+      "result_bearing_deg": 28.7
+    }
+  },
+  {
+    "id": "vn_hcmc_079",
+    "type": "knn:towards+name",
+    "answer_type": "name",
+    "question": "Khi di chuyển từ Chợ Thiếc hướng về Landmark 81, bảo tàng nào nằm gần điểm xuất phát nhất?",
     "ground_truth": "Bảo tàng Phụ nữ Nam Bộ",
     "supporting_facts": {
       "anchor_id": "poi:cho_thiec",
-      "destination_id": "poi:benh_vien_nhi_dong_2",
+      "destination_id": "poi:landmark_81",
       "target_category": "museum",
       "result_id": "poi:bao_tang_phu_nu_nam_bo",
       "distance_km": 4.171,
-      "target_bearing_deg": 64.6,
+      "target_bearing_deg": 61.0,
       "result_bearing_deg": 55.8
     }
   },
   {
-    "id": "vn_hcmc_195",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Chợ Thái Bình di chuyển theo hướng nào để đến Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh?",
-    "ground_truth": {
-      "direction_vi": "Tây Nam",
-      "direction_en": "southwest",
-      "bearing_deg": 244.6
-    },
+    "id": "vn_hcmc_067",
+    "type": "knn:towards+name",
+    "answer_type": "name",
+    "question": "Khi di chuyển từ Đại học Kinh tế Thành phố Hồ Chí Minh hướng về Bệnh viện Phạm Ngọc Thạch, bảo tàng nào nằm gần điểm xuất phát nhất?",
+    "ground_truth": "Bảo tàng Chứng tích Chiến tranh",
     "supporting_facts": {
-      "source_id": "poi:cho_thai_binh",
-      "target_id": "poi:benh_vien_dai_hoc_y_duoc_thanh_pho_ho_chi_minh",
-      "distance_km": 2.96
+      "anchor_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+      "destination_id": "poi:benh_vien_pham_ngoc_thach",
+      "target_category": "museum",
+      "result_id": "poi:bao_tang_chung_tich_chien_tranh",
+      "distance_km": 0.546,
+      "target_bearing_deg": 226.5,
+      "result_bearing_deg": 203.6
     }
   },
   {
-    "id": "vn_hcmc_183",
+    "id": "vn_hcmc_208",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Landmark 81 di chuyển theo hướng nào để đến Bitexco Financial Tower?",
+    "question": "Từ Chợ Minh Phụng di chuyển theo hướng nào để đến Nhà thờ Thánh Jeanne d'Arc?",
     "ground_truth": {
-      "direction_vi": "Tây Nam",
-      "direction_en": "southwest",
-      "bearing_deg": 216.4
+      "direction_vi": "Đông",
+      "direction_en": "east",
+      "bearing_deg": 96.9
     },
     "supporting_facts": {
-      "source_id": "poi:landmark_81",
-      "target_id": "poi:bitexco_financial_tower",
-      "distance_km": 3.223
-    }
-  },
-  {
-    "id": "vn_hcmc_202",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Bitexco Financial Tower di chuyển theo hướng nào để đến Bệnh viện An Bình?",
-    "ground_truth": {
-      "direction_vi": "Tây Nam",
-      "direction_en": "southwest",
-      "bearing_deg": 241.6
-    },
-    "supporting_facts": {
-      "source_id": "poi:bitexco_financial_tower",
-      "target_id": "poi:benh_vien_an_binh",
-      "distance_km": 4.064
-    }
-  },
-  {
-    "id": "vn_hcmc_199",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Chợ Dân Sinh di chuyển theo hướng nào để đến Chợ Kim Biên?",
-    "ground_truth": {
-      "direction_vi": "Tây",
-      "direction_en": "west",
-      "bearing_deg": 248.1
-    },
-    "supporting_facts": {
-      "source_id": "poi:cho_dan_sinh",
-      "target_id": "poi:cho_kim_bien",
-      "distance_km": 4.971
-    }
-  },
-  {
-    "id": "vn_hcmc_185",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh di chuyển theo hướng nào để đến Đại học Kinh tế Thành phố Hồ Chí Minh?",
-    "ground_truth": {
-      "direction_vi": "Tây Nam",
-      "direction_en": "southwest",
-      "bearing_deg": 229.2
-    },
-    "supporting_facts": {
-      "source_id": "poi:truong_dai_hoc_su_pham_ky_thuat_thanh_pho_ho_chi",
-      "target_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
-      "distance_km": 11.212
-    }
-  },
-  {
-    "id": "vn_hcmc_186",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Trường Đại học Công nghệ Sài Gòn di chuyển theo hướng nào để đến Chợ Bàn Cờ?",
-    "ground_truth": {
-      "direction_vi": "Bắc",
-      "direction_en": "north",
-      "bearing_deg": 6.5
-    },
-    "supporting_facts": {
-      "source_id": "poi:truong_dai_hoc_cong_nghe_sai_gon",
-      "target_id": "poi:cho_ban_co",
-      "distance_km": 3.326
-    }
-  },
-  {
-    "id": "vn_hcmc_188",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Nhà thờ Tân Định di chuyển theo hướng nào để đến Nhà thờ Chợ Quán?",
-    "ground_truth": {
-      "direction_vi": "Nam",
-      "direction_en": "south",
-      "bearing_deg": 196.0
-    },
-    "supporting_facts": {
-      "source_id": "poi:nha_tho_tan_dinh",
-      "target_id": "poi:nha_tho_cho_quan",
-      "distance_km": 3.576
-    }
-  },
-  {
-    "id": "vn_hcmc_189",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Chợ Hạnh Thông Tây di chuyển theo hướng nào để đến Chợ Gò Vấp?",
-    "ground_truth": {
-      "direction_vi": "Đông Nam",
-      "direction_en": "southeast",
-      "bearing_deg": 113.1
-    },
-    "supporting_facts": {
-      "source_id": "poi:cho_hanh_thong_tay",
-      "target_id": "poi:cho_go_vap",
-      "distance_km": 3.375
+      "source_id": "poi:cho_minh_phung",
+      "target_id": "poi:nha_tho_thanh_jeanne_d_arc",
+      "distance_km": 2.565
     }
   },
   {
     "id": "vn_hcmc_192",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Trường Đại học Ngân hàng Thành phố Hồ Chí Minh di chuyển theo hướng nào để đến Bảo tàng Lịch sử Thành phố Hồ Chí Minh?",
+    "question": "Từ Tháp Tài chính Bitexco di chuyển theo hướng nào để đến Bệnh viện Chấn thương Chỉnh hình?",
     "ground_truth": {
       "direction_vi": "Tây Nam",
       "direction_en": "southwest",
-      "bearing_deg": 216.5
+      "bearing_deg": 236.0
     },
     "supporting_facts": {
-      "source_id": "poi:truong_dai_hoc_ngan_hang_thanh_pho_ho_chi_minh",
-      "target_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
-      "distance_km": 10.175
+      "source_id": "poi:thap_tai_chinh_bitexco",
+      "target_id": "poi:benh_vien_chan_thuong_chinh_hinh",
+      "distance_km": 3.449
     }
   },
   {
-    "id": "vn_hcmc_197",
+    "id": "vn_hcmc_198",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Trường Đại học Sư phạm Thành phố Hồ Chí Minh di chuyển theo hướng nào để đến Bến Nhà Rồng?",
-    "ground_truth": {
-      "direction_vi": "Đông",
-      "direction_en": "east",
-      "bearing_deg": 74.6
-    },
-    "supporting_facts": {
-      "source_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "target_id": "poi:ben_nha_rong",
-      "distance_km": 2.788
-    }
-  },
-  {
-    "id": "vn_hcmc_196",
-    "type": "pair+angle",
-    "answer_type": "angle",
-    "question": "Từ Bệnh viện Mắt di chuyển theo hướng nào để đến Chợ Bình Tây?",
+    "question": "Từ Khu du lịch Văn Thánh di chuyển theo hướng nào để đến Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh?",
     "ground_truth": {
       "direction_vi": "Tây Nam",
       "direction_en": "southwest",
-      "bearing_deg": 228.9
+      "bearing_deg": 227.5
     },
     "supporting_facts": {
-      "source_id": "poi:benh_vien_mat",
-      "target_id": "poi:cho_binh_tay",
-      "distance_km": 4.934
+      "source_id": "poi:khu_du_lich_van_thanh",
+      "target_id": "poi:truong_dai_hoc_khoa_hoc_xa_hoi_va_nhan_van_dai_h",
+      "distance_km": 1.601
     }
   },
   {
-    "id": "vn_hcmc_191",
+    "id": "vn_hcmc_203",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Chợ Bến Thành di chuyển theo hướng nào để đến Bệnh viện Thống Nhất?",
+    "question": "Từ Trung tâm Thương mại Vincom Đồng Khởi di chuyển theo hướng nào để đến Chợ Gò Vấp?",
     "ground_truth": {
-      "direction_vi": "Tây Bắc",
-      "direction_en": "northwest",
-      "bearing_deg": 293.5
+      "direction_vi": "Bắc",
+      "direction_en": "north",
+      "bearing_deg": 342.2
     },
     "supporting_facts": {
-      "source_id": "poi:cho_ben_thanh",
-      "target_id": "poi:benh_vien_thong_nhat",
-      "distance_km": 5.306
+      "source_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
+      "target_id": "poi:cho_go_vap",
+      "distance_km": 5.32
+    }
+  },
+  {
+    "id": "vn_hcmc_195",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Trường Đại học Công nghệ Sài Gòn di chuyển theo hướng nào để đến Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh?",
+    "ground_truth": {
+      "direction_vi": "Bắc",
+      "direction_en": "north",
+      "bearing_deg": 10.2
+    },
+    "supporting_facts": {
+      "source_id": "poi:truong_dai_hoc_cong_nghe_sai_gon",
+      "target_id": "poi:truong_dai_hoc_khoa_hoc_tu_nhien_dai_hoc_quoc_gi",
+      "distance_km": 2.709
     }
   },
   {
     "id": "vn_hcmc_201",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Bệnh viện An Bình di chuyển theo hướng nào để đến Trường Đại học Kiến trúc Thành phố Hồ Chí Minh?",
+    "question": "Từ Bệnh viện Nguyễn Trãi di chuyển theo hướng nào để đến Chợ Thái Bình?",
     "ground_truth": {
       "direction_vi": "Đông Bắc",
       "direction_en": "northeast",
-      "bearing_deg": 38.2
+      "bearing_deg": 53.6
     },
     "supporting_facts": {
-      "source_id": "poi:benh_vien_an_binh",
-      "target_id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
-      "distance_km": 3.936
+      "source_id": "poi:benh_vien_nguyen_trai",
+      "target_id": "poi:cho_thai_binh",
+      "distance_km": 1.893
     }
   },
   {
-    "id": "vn_hcmc_200",
+    "id": "vn_hcmc_199",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Viện Y dược học dân tộc di chuyển theo hướng nào để đến Bảo tàng Thành phố Hồ Chí Minh?",
+    "question": "Từ Công viên Gia Định di chuyển theo hướng nào để đến Khu du lịch Văn Thánh?",
     "ground_truth": {
-      "direction_vi": "Đông Nam",
-      "direction_en": "southeast",
-      "bearing_deg": 127.3
+      "direction_vi": "Đông",
+      "direction_en": "east",
+      "bearing_deg": 110.8
     },
     "supporting_facts": {
-      "source_id": "poi:vien_y_duoc_hoc_dan_toc",
-      "target_id": "poi:bao_tang_thanh_pho_ho_chi_minh",
-      "distance_km": 3.899
+      "source_id": "poi:cong_vien_gia_dinh",
+      "target_id": "poi:khu_du_lich_van_thanh",
+      "distance_km": 4.623
+    }
+  },
+  {
+    "id": "vn_hcmc_207",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Công viên 23 tháng 9 di chuyển theo hướng nào để đến Bảo tàng Phụ nữ Nam Bộ?",
+    "ground_truth": {
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest",
+      "bearing_deg": 334.2
+    },
+    "supporting_facts": {
+      "source_id": "poi:cong_vien_23_thang_9",
+      "target_id": "poi:bao_tang_phu_nu_nam_bo",
+      "distance_km": 1.383
+    }
+  },
+  {
+    "id": "vn_hcmc_206",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Công viên Lê Thị Riêng di chuyển theo hướng nào để đến Nhà thờ Đức Bà Sài Gòn?",
+    "ground_truth": {
+      "direction_vi": "Đông",
+      "direction_en": "east",
+      "bearing_deg": 98.9
+    },
+    "supporting_facts": {
+      "source_id": "poi:cong_vien_le_thi_rieng",
+      "target_id": "poi:nha_tho_duc_ba_sai_gon",
+      "distance_km": 3.844
+    }
+  },
+  {
+    "id": "vn_hcmc_202",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Tháp Vietcombank di chuyển theo hướng nào để đến Landmark 81?",
+    "ground_truth": {
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast",
+      "bearing_deg": 40.3
+    },
+    "supporting_facts": {
+      "source_id": "poi:thap_vietcombank",
+      "target_id": "poi:landmark_81",
+      "distance_km": 2.782
     }
   },
   {
     "id": "vn_hcmc_190",
     "type": "pair+angle",
     "answer_type": "angle",
-    "question": "Từ Bệnh viện Da liễu di chuyển theo hướng nào để đến Bệnh viện Bệnh Nhiệt đới?",
+    "question": "Từ Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ di chuyển theo hướng nào để đến Bảo tàng Phụ nữ Nam Bộ?",
     "ground_truth": {
-      "direction_vi": "Nam",
-      "direction_en": "south",
-      "bearing_deg": 198.8
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast",
+      "bearing_deg": 131.5
     },
     "supporting_facts": {
-      "source_id": "poi:benh_vien_da_lieu",
-      "target_id": "poi:benh_vien_benh_nhiet_doi",
-      "distance_km": 2.783
+      "source_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "target_id": "poi:bao_tang_phu_nu_nam_bo",
+      "distance_km": 3.254
     }
   },
   {
-    "id": "vn_hcmc_106",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Bệnh viện Cơ Đốc Phục Lâm Sài Gòn?",
-    "ground_truth": 1,
+    "id": "vn_hcmc_191",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Bệnh viện Nhân dân Gia Định di chuyển theo hướng nào để đến Nhà thờ Thánh Jeanne d'Arc?",
+    "ground_truth": {
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest",
+      "bearing_deg": 209.6
+    },
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_co_doc_phuc_lam_sai_gon",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Trường Đại học Văn Hiến"
-      ]
+      "source_id": "poi:benh_vien_nhan_dan_gia_dinh",
+      "target_id": "poi:nha_tho_thanh_jeanne_d_arc",
+      "distance_km": 5.995
     }
   },
   {
-    "id": "vn_hcmc_107",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Chợ Tân Định?",
-    "ground_truth": 6,
+    "id": "vn_hcmc_204",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Chợ An Đông di chuyển theo hướng nào để đến Chợ Đa Kao?",
+    "ground_truth": {
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast",
+      "bearing_deg": 34.9
+    },
     "supporting_facts": {
-      "anchor_id": "poi:cho_tan_dinh",
-      "radius_km": 3.0,
-      "matched_names": [
-        "Bảo tàng Phụ nữ Nam Bộ",
-        "Bảo tàng Thành phố Hồ Chí Minh",
-        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-        "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-        "Bảo tàng Chứng tích chiến tranh"
-      ]
+      "source_id": "poi:cho_an_dong",
+      "target_id": "poi:cho_da_kao",
+      "distance_km": 4.655
     }
   },
   {
-    "id": "vn_hcmc_120",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu công viên nằm trong bán kính 2.0 km tính từ Chợ Thủ Đức?",
-    "ground_truth": 1,
+    "id": "vn_hcmc_205",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Chợ Bàn Cờ di chuyển theo hướng nào để đến Bệnh viện Nguyễn Trãi?",
+    "ground_truth": {
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest",
+      "bearing_deg": 204.6
+    },
     "supporting_facts": {
-      "anchor_id": "poi:cho_thu_duc",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Saigon Water Park"
-      ]
+      "source_id": "poi:cho_ban_co",
+      "target_id": "poi:benh_vien_nguyen_trai",
+      "distance_km": 1.452
+    }
+  },
+  {
+    "id": "vn_hcmc_193",
+    "type": "pair+angle",
+    "answer_type": "angle",
+    "question": "Từ Chợ Hòa Bình di chuyển theo hướng nào để đến Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ?",
+    "ground_truth": {
+      "direction_vi": "Bắc",
+      "direction_en": "north",
+      "bearing_deg": 348.8
+    },
+    "supporting_facts": {
+      "source_id": "poi:cho_hoa_binh",
+      "target_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "distance_km": 5.432
     }
   },
   {
     "id": "vn_hcmc_117",
     "type": "range+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Chợ Kim Biên?",
-    "ground_truth": 6,
+    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Bệnh viện Chấn thương Chỉnh hình?",
+    "ground_truth": 9,
     "supporting_facts": {
-      "anchor_id": "poi:cho_kim_bien",
+      "anchor_id": "poi:benh_vien_chan_thuong_chinh_hinh",
       "radius_km": 2.0,
       "matched_names": [
         "Bệnh viện Nguyễn Tri Phương",
+        "Bệnh viện Bệnh Nhiệt đới",
         "Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh",
+        "Bệnh viện Từ Dũ",
         "Bệnh viện An Bình",
         "Bệnh viện Phạm Ngọc Thạch",
-        "Bệnh viện Chợ Rẫy",
-        "Bệnh viện Hùng Vương"
+        "Bệnh viện Nhi đồng 1",
+        "Bệnh viện Hùng Vương",
+        "Bệnh viện Nguyễn Trãi"
       ]
     }
   },
   {
-    "id": "vn_hcmc_102",
+    "id": "vn_hcmc_110",
     "type": "range+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Bệnh viện Phạm Ngọc Thạch?",
-    "ground_truth": 4,
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_pham_ngoc_thach",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Đại học RMIT Việt Nam",
-        "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-        "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
-        "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_111",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Chợ Tân Bình?",
-    "ground_truth": 2,
+    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Chợ Tân Bình?",
+    "ground_truth": 1,
     "supporting_facts": {
       "anchor_id": "poi:cho_tan_binh",
-      "radius_km": 3.0,
-      "matched_names": [
-        "Vietnam People's Air Force Museum, Ho Chi Minh City",
-        "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_101",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Chợ Minh Phụng?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "anchor_id": "poi:cho_minh_phung",
       "radius_km": 2.0,
       "matched_names": [
-        "Bệnh viện Chợ Rẫy",
-        "Bệnh viện Hùng Vương"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_116",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu công viên nằm trong bán kính 2.0 km tính từ Nhà hát Hòa Bình?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "anchor_id": "poi:nha_hat_hoa_binh",
-      "radius_km": 2.0,
-      "matched_names": [
-        "No. 1 Lý Thái Tổ Park",
-        "Công viên Lê Thị Riêng"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_105",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Bệnh viện Nhi đồng 2?",
-    "ground_truth": 3,
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_nhi_dong_2",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Bệnh viện Đa khoa Sài Gòn",
-        "Bệnh viện Mắt",
-        "Bệnh viện Da liễu"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_109",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Tháp Vietcombank?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "anchor_id": "poi:thap_vietcombank",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Bệnh viện Đa khoa Sài Gòn",
-        "Bệnh viện Nhi đồng 2"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_115",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Nhà thờ Đức Bà Sài Gòn?",
-    "ground_truth": 6,
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_duc_ba_sai_gon",
-      "radius_km": 3.0,
-      "matched_names": [
-        "Bảo tàng Phụ nữ Nam Bộ",
-        "Bảo tàng Thành phố Hồ Chí Minh",
-        "Bến Nhà Rồng",
-        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-        "Bảo tàng Chứng tích chiến tranh"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_118",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Chợ An Đông?",
-    "ground_truth": 3,
-    "supporting_facts": {
-      "anchor_id": "poi:cho_an_dong",
-      "radius_km": 2.0,
-      "matched_names": [
-        "Đại học RMIT Việt Nam",
-        "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-        "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
+        "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
       ]
     }
   },
@@ -1841,16 +1910,94 @@
     "id": "vn_hcmc_113",
     "type": "range+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Trường Đại học Văn Hiến?",
-    "ground_truth": 4,
+    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Nhà hát Bến Thành?",
+    "ground_truth": 5,
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_van_hien",
+      "anchor_id": "poi:nha_hat_ben_thanh",
       "radius_km": 2.0,
       "matched_names": [
-        "Bệnh viện Nhân dân Gia Định",
-        "Viện Y dược học dân tộc",
-        "Bệnh viện Cơ Đốc Phục Lâm Sài Gòn",
-        "Bệnh viện Trung ương Quân đội 175"
+        "Bệnh viện Từ Dũ",
+        "Bệnh viện Đa khoa Sài Gòn",
+        "Bệnh viện Mắt",
+        "Bệnh viện Nhi đồng 2",
+        "Bệnh viện Da liễu"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_119",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Bảo tàng Chứng tích Chiến tranh?",
+    "ground_truth": 5,
+    "supporting_facts": {
+      "anchor_id": "poi:bao_tang_chung_tich_chien_tranh",
+      "radius_km": 3.0,
+      "matched_names": [
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Thành phố Hồ Chí Minh",
+        "Bến Nhà Rồng",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_115",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Thảo Cầm Viên Sài Gòn?",
+    "ground_truth": 6,
+    "supporting_facts": {
+      "anchor_id": "poi:thao_cam_vien_sai_gon",
+      "radius_km": 3.0,
+      "matched_names": [
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Thành phố Hồ Chí Minh",
+        "Bến Nhà Rồng",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_101",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Bệnh viện Chợ Rẫy?",
+    "ground_truth": 8,
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_cho_ray",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Bệnh viện Nguyễn Tri Phương",
+        "Viện Tim",
+        "Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh",
+        "Bệnh viện An Bình",
+        "Bệnh viện Phạm Ngọc Thạch",
+        "Bệnh viện Nhi đồng 1",
+        "Bệnh viện Hùng Vương",
+        "Bệnh viện Nguyễn Trãi"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_108",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu công viên nằm trong bán kính 2.0 km tính từ Saigon Trade Center?",
+    "ground_truth": 6,
+    "supporting_facts": {
+      "anchor_id": "poi:saigon_trade_center",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Công viên Tao Đàn",
+        "Công viên 23 tháng 9",
+        "Công viên 30/4",
+        "Thảo Cầm Viên Sài Gòn",
+        "Công viên Chi Lăng",
+        "Công viên Bách Tùng Diệp"
       ]
     }
   },
@@ -1858,104 +2005,190 @@
     "id": "vn_hcmc_103",
     "type": "range+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh?",
+    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh?",
+    "ground_truth": 3,
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_my_thuat_thanh_pho_ho_chi_minh",
+      "radius_km": 3.0,
+      "matched_names": [
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_107",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Bệnh viện Mắt?",
+    "ground_truth": 6,
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_mat",
+      "radius_km": 3.0,
+      "matched_names": [
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Thành phố Hồ Chí Minh",
+        "Bến Nhà Rồng",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_105",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Trường Đại học Mở Thành phố Hồ Chí Minh?",
+    "ground_truth": 7,
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Bệnh viện Chấn thương Chỉnh hình",
+        "Bệnh viện Bệnh Nhiệt đới",
+        "Bệnh viện Từ Dũ",
+        "Bệnh viện Đa khoa Sài Gòn",
+        "Bệnh viện Da liễu",
+        "Bệnh viện Nguyễn Trãi",
+        "Bệnh viện Bình Dân"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_120",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu công viên nằm trong bán kính 2.0 km tính từ Chợ Tân Định?",
+    "ground_truth": 6,
+    "supporting_facts": {
+      "anchor_id": "poi:cho_tan_dinh",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Công viên Tao Đàn",
+        "Công viên 30/4",
+        "Thảo Cầm Viên Sài Gòn",
+        "Công viên Chi Lăng",
+        "Công viên Lê Văn Tám",
+        "Công viên Bách Tùng Diệp"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_111",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm trong bán kính 3.0 km tính từ Trường Đại học Văn Lang?",
+    "ground_truth": 6,
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_van_lang",
+      "radius_km": 3.0,
+      "matched_names": [
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Thành phố Hồ Chí Minh",
+        "Bến Nhà Rồng",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+        "Bảo tàng Chứng tích Chiến tranh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_109",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bệnh viện nằm trong bán kính 2.0 km tính từ Công viên Chi Lăng?",
+    "ground_truth": 4,
+    "supporting_facts": {
+      "anchor_id": "poi:cong_vien_chi_lang",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Bệnh viện Đa khoa Sài Gòn",
+        "Bệnh viện Mắt",
+        "Bệnh viện Nhi đồng 2",
+        "Bệnh viện Da liễu"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_118",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Bệnh viện Trung ương Quân đội 175?",
+    "ground_truth": 1,
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_trung_uong_quan_doi_175",
+      "radius_km": 2.0,
+      "matched_names": [
+        "Trường Đại học Văn Hiến"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_104",
+    "type": "range+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu công viên nằm trong bán kính 2.0 km tính từ Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh?",
     "ground_truth": 1,
     "supporting_facts": {
       "anchor_id": "poi:truong_dai_hoc_giao_thong_van_tai_thanh_pho_ho_c",
-      "radius_km": 3.0,
-      "matched_names": [
-        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_114",
-    "type": "range+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm trong bán kính 2.0 km tính từ Trường Đại học Văn hóa Thành phố Hồ Chí Minh?",
-    "ground_truth": 1,
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_van_hoa_thanh_pho_ho_chi_minh",
       "radius_km": 2.0,
       "matched_names": [
-        "Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh"
+        "Khu du lịch Văn Thánh"
       ]
     }
   },
   {
-    "id": "vn_hcmc_221",
+    "id": "vn_hcmc_229",
     "type": "range+multi_source_filter",
     "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Trường Đại học Dân lập Văn Lang được thành lập hoặc xây dựng trước năm 1975?",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Chợ Bình Tây được thành lập hoặc xây dựng trước năm 1975?",
     "ground_truth": [
-      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-      "Dinh Độc Lập",
-      "Bảo tàng Thành phố Hồ Chí Minh",
-      "Nhà hát Sài Gòn",
-      "Nhà thờ Đức Bà Sài Gòn"
+      "Bệnh viện Chợ Rẫy"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_dan_lap_van_lang",
+      "anchor_id": "poi:cho_binh_tay",
       "radius_km": 2.5,
       "year_before": 1975,
       "matched": [
         {
-          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.27,
-          "inception_year": 1942
-        },
-        {
-          "name": "Dinh Độc Lập",
-          "distance_km": 1.54,
-          "inception_year": 1955
-        },
-        {
-          "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 1.593,
-          "inception_year": 1890
-        },
-        {
-          "name": "Nhà hát Sài Gòn",
-          "distance_km": 1.797,
+          "name": "Bệnh viện Chợ Rẫy",
+          "distance_km": 1.29,
           "inception_year": 1900
-        },
-        {
-          "name": "Nhà thờ Đức Bà Sài Gòn",
-          "distance_km": 1.936,
-          "inception_year": 1880
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_218",
+    "id": "vn_hcmc_230",
     "type": "range+multi_source_filter",
     "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Phạm Ngọc Thạch được thành lập hoặc xây dựng trước năm 1950?",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện An Bình được thành lập hoặc xây dựng trước năm 1950?",
     "ground_truth": [
       "Bệnh viện Chợ Rẫy",
-      "Chợ Bình Tây",
-      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
+      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "Chợ Bình Tây"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_pham_ngoc_thach",
+      "anchor_id": "poi:benh_vien_an_binh",
       "radius_km": 2.5,
       "year_before": 1950,
       "matched": [
         {
           "name": "Bệnh viện Chợ Rẫy",
-          "distance_km": 0.574,
+          "distance_km": 1.343,
           "inception_year": 1900
         },
         {
-          "name": "Chợ Bình Tây",
-          "distance_km": 1.747,
-          "inception_year": 1928
+          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.417,
+          "inception_year": 1942
         },
         {
-          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.896,
-          "inception_year": 1942
+          "name": "Chợ Bình Tây",
+          "distance_km": 2.32,
+          "inception_year": 1928
         }
       ]
     }
@@ -1964,18 +2197,90 @@
     "id": "vn_hcmc_226",
     "type": "range+multi_source_filter",
     "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Trường Đại học Văn Hiến được thành lập hoặc xây dựng trước năm 1950?",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh được thành lập hoặc xây dựng trước năm 1950?",
     "ground_truth": [
-      "Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh"
+      "Thảo Cầm Viên Sài Gòn",
+      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_van_hien",
+      "anchor_id": "poi:truong_dai_hoc_my_thuat_thanh_pho_ho_chi_minh",
       "radius_km": 2.5,
       "year_before": 1950,
       "matched": [
         {
+          "name": "Thảo Cầm Viên Sài Gòn",
+          "distance_km": 2.024,
+          "inception_year": 1865
+        },
+        {
+          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+          "distance_km": 2.497,
+          "inception_year": 1929
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_232",
+    "type": "range+multi_source_filter",
+    "answer_type": "name",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Chợ Xóm Củi được thành lập hoặc xây dựng trước năm 1950?",
+    "ground_truth": [
+      "Chợ Bình Tây",
+      "Bệnh viện Chợ Rẫy"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:cho_xom_cui",
+      "radius_km": 2.5,
+      "year_before": 1950,
+      "matched": [
+        {
+          "name": "Chợ Bình Tây",
+          "distance_km": 1.099,
+          "inception_year": 1928
+        },
+        {
+          "name": "Bệnh viện Chợ Rẫy",
+          "distance_km": 1.223,
+          "inception_year": 1900
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_227",
+    "type": "range+multi_source_filter",
+    "answer_type": "name",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh được thành lập hoặc xây dựng trước năm 1975?",
+    "ground_truth": [
+      "Thảo Cầm Viên Sài Gòn",
+      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_giao_thong_van_tai_thanh_pho_ho_c",
+      "radius_km": 2.5,
+      "year_before": 1975,
+      "matched": [
+        {
+          "name": "Thảo Cầm Viên Sài Gòn",
+          "distance_km": 2.245,
+          "inception_year": 1865
+        },
+        {
+          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 2.324,
+          "inception_year": 1955
+        },
+        {
+          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+          "distance_km": 2.403,
+          "inception_year": 1929
+        },
+        {
           "name": "Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh",
-          "distance_km": 0.987,
+          "distance_km": 2.465,
           "inception_year": 1913
         }
       ]
@@ -1985,113 +2290,14 @@
     "id": "vn_hcmc_223",
     "type": "range+multi_source_filter",
     "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Cơ Đốc Phục Lâm Sài Gòn được thành lập hoặc xây dựng trước năm 1975?",
-    "ground_truth": [
-      "Bệnh viện Thống Nhất"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_co_doc_phuc_lam_sai_gon",
-      "radius_km": 2.5,
-      "year_before": 1975,
-      "matched": [
-        {
-          "name": "Bệnh viện Thống Nhất",
-          "distance_km": 1.768,
-          "inception_year": 1972
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_222",
-    "type": "range+multi_source_filter",
-    "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Nhi đồng 2 được thành lập hoặc xây dựng trước năm 1950?",
-    "ground_truth": [
-      "Nhà thờ Đức Bà Sài Gòn",
-      "Nhà hát Sài Gòn",
-      "Bảo tàng Thành phố Hồ Chí Minh",
-      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-      "Thảo Cầm Viên Sài Gòn"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_nhi_dong_2",
-      "radius_km": 2.5,
-      "year_before": 1950,
-      "matched": [
-        {
-          "name": "Nhà thờ Đức Bà Sài Gòn",
-          "distance_km": 0.401,
-          "inception_year": 1880
-        },
-        {
-          "name": "Nhà hát Sài Gòn",
-          "distance_km": 0.508,
-          "inception_year": 1900
-        },
-        {
-          "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 0.624,
-          "inception_year": 1890
-        },
-        {
-          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-          "distance_km": 0.694,
-          "inception_year": 1929
-        },
-        {
-          "name": "Thảo Cầm Viên Sài Gòn",
-          "distance_km": 0.822,
-          "inception_year": 1865
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_217",
-    "type": "range+multi_source_filter",
-    "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Chợ Minh Phụng được thành lập hoặc xây dựng trước năm 1975?",
-    "ground_truth": [
-      "Chợ Bình Tây",
-      "Bệnh viện Chợ Rẫy",
-      "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:cho_minh_phung",
-      "radius_km": 2.5,
-      "year_before": 1975,
-      "matched": [
-        {
-          "name": "Chợ Bình Tây",
-          "distance_km": 1.393,
-          "inception_year": 1928
-        },
-        {
-          "name": "Bệnh viện Chợ Rẫy",
-          "distance_km": 1.761,
-          "inception_year": 1900
-        },
-        {
-          "name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 2.228,
-          "inception_year": 1957
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_224",
-    "type": "range+multi_source_filter",
-    "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Chợ Phú Lâm được thành lập hoặc xây dựng trước năm 1950?",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Chợ Phú Lâm được thành lập hoặc xây dựng trước năm 1975?",
     "ground_truth": [
       "Chợ Bình Tây"
     ],
     "supporting_facts": {
       "anchor_id": "poi:cho_phu_lam",
       "radius_km": 2.5,
-      "year_before": 1950,
+      "year_before": 1975,
       "matched": [
         {
           "name": "Chợ Bình Tây",
@@ -2102,416 +2308,87 @@
     }
   },
   {
-    "id": "vn_hcmc_219",
+    "id": "vn_hcmc_231",
     "type": "range+multi_source_filter",
     "answer_type": "name",
-    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Nguyễn Tri Phương được thành lập hoặc xây dựng trước năm 1975?",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Thống Nhất được thành lập hoặc xây dựng trước năm 1975?",
     "ground_truth": [
-      "Bệnh viện Chợ Rẫy",
-      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-      "Chợ Bình Tây",
       "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_nguyen_tri_phuong",
+      "anchor_id": "poi:benh_vien_thong_nhat",
       "radius_km": 2.5,
       "year_before": 1975,
       "matched": [
         {
-          "name": "Bệnh viện Chợ Rẫy",
-          "distance_km": 1.159,
-          "inception_year": 1900
-        },
-        {
-          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.486,
-          "inception_year": 1942
-        },
-        {
-          "name": "Chợ Bình Tây",
-          "distance_km": 2.187,
-          "inception_year": 1928
-        },
-        {
           "name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 2.318,
+          "distance_km": 2.155,
           "inception_year": 1957
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_098",
+    "id": "vn_hcmc_225",
+    "type": "range+multi_source_filter",
+    "answer_type": "name",
+    "question": "Những địa điểm nào trong bán kính 2.5 km từ Bệnh viện Bệnh Nhiệt đới được thành lập hoặc xây dựng trước năm 1975?",
+    "ground_truth": [
+      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "Bệnh viện Chợ Rẫy"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_benh_nhiet_doi",
+      "radius_km": 2.5,
+      "year_before": 1975,
+      "matched": [
+        {
+          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.135,
+          "inception_year": 1942
+        },
+        {
+          "name": "Bệnh viện Chợ Rẫy",
+          "distance_km": 2.096,
+          "inception_year": 1900
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_094",
     "type": "range+name",
     "answer_type": "name",
-    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Bệnh viện Chấn thương Chỉnh hình.",
+    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Nhà thờ Chợ Quán.",
     "ground_truth": [
       "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
       "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-      "Đại học RMIT Việt Nam"
+      "Trường Đại học Mở Thành phố Hồ Chí Minh",
+      "Trường Đại học Văn Lang"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:benh_vien_chan_thuong_chinh_hinh",
+      "anchor_id": "poi:nha_tho_cho_quan",
       "radius_km": 1.5,
       "matched": [
         {
           "id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
           "name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-          "distance_km": 0.915
+          "distance_km": 0.458
         },
         {
           "id": "poi:truong_dai_hoc_khoa_hoc_tu_nhien_dai_hoc_quoc_gi",
           "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.002
+          "distance_km": 0.588
         },
         {
-          "id": "poi:dai_hoc_rmit_viet_nam",
-          "name": "Đại học RMIT Việt Nam",
-          "distance_km": 1.356
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_091",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Viện Y dược học dân tộc.",
-    "ground_truth": [
-      "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-      "Vietnam People's Air Force Museum, Ho Chi Minh City"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:vien_y_duoc_hoc_dan_toc",
-      "radius_km": 2.0,
-      "matched": [
-        {
-          "id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
-          "name": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
-          "distance_km": 0.652
+          "id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Mở Thành phố Hồ Chí Minh",
+          "distance_km": 1.221
         },
         {
-          "id": "poi:vietnam_people_s_air_force_museum_ho_chi_minh_ci",
-          "name": "Vietnam People's Air Force Museum, Ho Chi Minh City",
-          "distance_km": 1.402
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_088",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Bệnh viện Mắt.",
-    "ground_truth": [
-      "Công viên Tao Đàn",
-      "Công viên 30/4",
-      "Công viên 23 tháng 9",
-      "Công viên Lê Văn Tám"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_mat",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:cong_vien_tao_dan",
-          "name": "Công viên Tao Đàn",
-          "distance_km": 0.966
-        },
-        {
-          "id": "poi:cong_vien_30_4",
-          "name": "Công viên 30/4",
-          "distance_km": 1.309
-        },
-        {
-          "id": "poi:cong_vien_23_thang_9",
-          "name": "Công viên 23 tháng 9",
-          "distance_km": 1.39
-        },
-        {
-          "id": "poi:cong_vien_le_van_tam",
-          "name": "Công viên Lê Văn Tám",
-          "distance_km": 1.462
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_086",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Bệnh viện Hùng Vương.",
-    "ground_truth": [
-      "Đại học RMIT Việt Nam"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_hung_vuong",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:dai_hoc_rmit_viet_nam",
-          "name": "Đại học RMIT Việt Nam",
-          "distance_km": 0.845
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_100",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Trường Đại học Luật Thành phố Hồ Chí Minh.",
-    "ground_truth": [
-      "Công viên Bách Tùng Diệp",
-      "Công viên Chi Lăng",
-      "Công viên 23 tháng 9"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_luat_thanh_pho_ho_chi_minh",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:cong_vien_bach_tung_diep",
-          "name": "Công viên Bách Tùng Diệp",
-          "distance_km": 1.199
-        },
-        {
-          "id": "poi:cong_vien_chi_lang",
-          "name": "Công viên Chi Lăng",
-          "distance_km": 1.207
-        },
-        {
-          "id": "poi:cong_vien_23_thang_9",
-          "name": "Công viên 23 tháng 9",
-          "distance_km": 1.313
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_081",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh.",
-    "ground_truth": [
-      "Bệnh viện Đa khoa Sài Gòn",
-      "Bệnh viện Nhi đồng 2"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:benh_vien_da_khoa_sai_gon",
-          "name": "Bệnh viện Đa khoa Sài Gòn",
-          "distance_km": 0.306
-        },
-        {
-          "id": "poi:benh_vien_nhi_dong_2",
-          "name": "Bệnh viện Nhi đồng 2",
-          "distance_km": 1.311
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_095",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Vincom Center Dong Khoi.",
-    "ground_truth": [
-      "Bảo tàng Thành phố Hồ Chí Minh",
-      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-      "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-      "Bảo tàng Chứng tích chiến tranh",
-      "Bến Nhà Rồng",
-      "Bảo tàng Phụ nữ Nam Bộ"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:vincom_center_dong_khoi",
-      "radius_km": 2.0,
-      "matched": [
-        {
-          "id": "poi:bao_tang_thanh_pho_ho_chi_minh",
-          "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 0.329
-        },
-        {
-          "id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
-          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-          "distance_km": 0.97
-        },
-        {
-          "id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-          "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-          "distance_km": 0.986
-        },
-        {
-          "id": "poi:bao_tang_chung_tich_chien_tranh",
-          "name": "Bảo tàng Chứng tích chiến tranh",
-          "distance_km": 1.098
-        },
-        {
-          "id": "poi:ben_nha_rong",
-          "name": "Bến Nhà Rồng",
-          "distance_km": 1.218
-        },
-        {
-          "id": "poi:bao_tang_phu_nu_nam_bo",
-          "name": "Bảo tàng Phụ nữ Nam Bộ",
-          "distance_km": 1.517
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_089",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Tòa nhà Saigon Times Square.",
-    "ground_truth": [
-      "Bệnh viện Đa khoa Sài Gòn",
-      "Bệnh viện Nhi đồng 2"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:toa_nha_saigon_times_square",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:benh_vien_da_khoa_sai_gon",
-          "name": "Bệnh viện Đa khoa Sài Gòn",
-          "distance_km": 0.616
-        },
-        {
-          "id": "poi:benh_vien_nhi_dong_2",
-          "name": "Bệnh viện Nhi đồng 2",
-          "distance_km": 0.818
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_083",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Bệnh viện Da liễu.",
-    "ground_truth": [
-      "Bảo tàng Phụ nữ Nam Bộ",
-      "Bảo tàng Chứng tích chiến tranh",
-      "Bảo tàng Thành phố Hồ Chí Minh",
-      "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_da_lieu",
-      "radius_km": 2.0,
-      "matched": [
-        {
-          "id": "poi:bao_tang_phu_nu_nam_bo",
-          "name": "Bảo tàng Phụ nữ Nam Bộ",
-          "distance_km": 0.47
-        },
-        {
-          "id": "poi:bao_tang_chung_tich_chien_tranh",
-          "name": "Bảo tàng Chứng tích chiến tranh",
-          "distance_km": 0.657
-        },
-        {
-          "id": "poi:bao_tang_thanh_pho_ho_chi_minh",
-          "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 1.421
-        },
-        {
-          "id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
-          "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-          "distance_km": 1.657
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_093",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Đại học Kinh tế Thành phố Hồ Chí Minh.",
-    "ground_truth": [
-      "Bệnh viện Nhi đồng 2",
-      "Bệnh viện Da liễu",
-      "Bệnh viện Mắt",
-      "Prima Medical Center Saigon",
-      "Bệnh viện Đa khoa Sài Gòn"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:benh_vien_nhi_dong_2",
-          "name": "Bệnh viện Nhi đồng 2",
-          "distance_km": 1.0
-        },
-        {
-          "id": "poi:benh_vien_da_lieu",
-          "name": "Bệnh viện Da liễu",
-          "distance_km": 1.139
-        },
-        {
-          "id": "poi:benh_vien_mat",
-          "name": "Bệnh viện Mắt",
-          "distance_km": 1.144
-        },
-        {
-          "id": "poi:prima_medical_center_saigon",
-          "name": "Prima Medical Center Saigon",
-          "distance_km": 1.398
-        },
-        {
-          "id": "poi:benh_vien_da_khoa_sai_gon",
-          "name": "Bệnh viện Đa khoa Sài Gòn",
-          "distance_km": 1.446
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_092",
-    "type": "range+name",
-    "answer_type": "name",
-    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Bitexco Financial Tower.",
-    "ground_truth": [
-      "Công viên Chi Lăng",
-      "Công viên Bách Tùng Diệp",
-      "Công viên 30/4",
-      "Công viên 23 tháng 9",
-      "Công viên Tao Đàn"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:bitexco_financial_tower",
-      "radius_km": 1.5,
-      "matched": [
-        {
-          "id": "poi:cong_vien_chi_lang",
-          "name": "Công viên Chi Lăng",
-          "distance_km": 0.735
-        },
-        {
-          "id": "poi:cong_vien_bach_tung_diep",
-          "name": "Công viên Bách Tùng Diệp",
-          "distance_km": 0.771
-        },
-        {
-          "id": "poi:cong_vien_30_4",
-          "name": "Công viên 30/4",
-          "distance_km": 1.113
-        },
-        {
-          "id": "poi:cong_vien_23_thang_9",
-          "name": "Công viên 23 tháng 9",
-          "distance_km": 1.19
-        },
-        {
-          "id": "poi:cong_vien_tao_dan",
-          "name": "Công viên Tao Đàn",
-          "distance_km": 1.29
+          "id": "poi:truong_dai_hoc_van_lang",
+          "name": "Trường Đại học Văn Lang",
+          "distance_km": 1.401
         }
       ]
     }
@@ -2520,80 +2397,196 @@
     "id": "vn_hcmc_085",
     "type": "range+name",
     "answer_type": "name",
-    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Chợ Thiếc.",
+    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Bệnh viện Nhi đồng 2.",
     "ground_truth": [
-      "Bệnh viện Chợ Rẫy",
-      "Bệnh viện Hùng Vương",
-      "Bệnh viện Phạm Ngọc Thạch",
-      "Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh"
+      "Bệnh viện Đa khoa Sài Gòn"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:cho_thiec",
+      "anchor_id": "poi:benh_vien_nhi_dong_2",
       "radius_km": 1.5,
       "matched": [
         {
-          "id": "poi:benh_vien_cho_ray",
-          "name": "Bệnh viện Chợ Rẫy",
-          "distance_km": 0.425
-        },
-        {
-          "id": "poi:benh_vien_hung_vuong",
-          "name": "Bệnh viện Hùng Vương",
-          "distance_km": 0.685
-        },
-        {
-          "id": "poi:benh_vien_pham_ngoc_thach",
-          "name": "Bệnh viện Phạm Ngọc Thạch",
-          "distance_km": 0.952
-        },
-        {
-          "id": "poi:benh_vien_dai_hoc_y_duoc_thanh_pho_ho_chi_minh",
-          "name": "Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh",
-          "distance_km": 0.96
+          "id": "poi:benh_vien_da_khoa_sai_gon",
+          "name": "Bệnh viện Đa khoa Sài Gòn",
+          "distance_km": 1.04
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_087",
+    "id": "vn_hcmc_093",
     "type": "range+name",
     "answer_type": "name",
-    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Chợ Thái Bình.",
+    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Công viên 23 tháng 9.",
+    "ground_truth": [
+      "Bệnh viện Đa khoa Sài Gòn",
+      "Bệnh viện Từ Dũ",
+      "Bệnh viện Da liễu",
+      "Bệnh viện Mắt",
+      "Bệnh viện Bình Dân"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:cong_vien_23_thang_9",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:benh_vien_da_khoa_sai_gon",
+          "name": "Bệnh viện Đa khoa Sài Gòn",
+          "distance_km": 0.686
+        },
+        {
+          "id": "poi:benh_vien_tu_du",
+          "name": "Bệnh viện Từ Dũ",
+          "distance_km": 0.887
+        },
+        {
+          "id": "poi:benh_vien_da_lieu",
+          "name": "Bệnh viện Da liễu",
+          "distance_km": 1.118
+        },
+        {
+          "id": "poi:benh_vien_mat",
+          "name": "Bệnh viện Mắt",
+          "distance_km": 1.39
+        },
+        {
+          "id": "poi:benh_vien_binh_dan",
+          "name": "Bệnh viện Bình Dân",
+          "distance_km": 1.455
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_100",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh.",
+    "ground_truth": [
+      "Công viên 23 tháng 9",
+      "Công viên Bách Tùng Diệp",
+      "Công viên Chi Lăng",
+      "Công viên Tao Đàn",
+      "Công viên 30/4"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:cong_vien_23_thang_9",
+          "name": "Công viên 23 tháng 9",
+          "distance_km": 0.677
+        },
+        {
+          "id": "poi:cong_vien_bach_tung_diep",
+          "name": "Công viên Bách Tùng Diệp",
+          "distance_km": 0.758
+        },
+        {
+          "id": "poi:cong_vien_chi_lang",
+          "name": "Công viên Chi Lăng",
+          "distance_km": 0.937
+        },
+        {
+          "id": "poi:cong_vien_tao_dan",
+          "name": "Công viên Tao Đàn",
+          "distance_km": 0.959
+        },
+        {
+          "id": "poi:cong_vien_30_4",
+          "name": "Công viên 30/4",
+          "distance_km": 1.066
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_096",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Bệnh viện Nhân dân 115.",
+    "ground_truth": [
+      "Công viên Lê Thị Riêng"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nhan_dan_115",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:cong_vien_le_thi_rieng",
+          "name": "Công viên Lê Thị Riêng",
+          "distance_km": 1.19
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_089",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Tháp Vietcombank.",
+    "ground_truth": [
+      "Bệnh viện Nhi đồng 2",
+      "Bệnh viện Đa khoa Sài Gòn"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:thap_vietcombank",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:benh_vien_nhi_dong_2",
+          "name": "Bệnh viện Nhi đồng 2",
+          "distance_km": 0.641
+        },
+        {
+          "id": "poi:benh_vien_da_khoa_sai_gon",
+          "name": "Bệnh viện Đa khoa Sài Gòn",
+          "distance_km": 0.782
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_095",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Trường Đại học Hoa Sen.",
     "ground_truth": [
       "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-      "Bảo tàng Chứng tích chiến tranh",
-      "Bảo tàng Phụ nữ Nam Bộ",
       "Bảo tàng Thành phố Hồ Chí Minh",
+      "Bảo tàng Chứng tích Chiến tranh",
+      "Bảo tàng Phụ nữ Nam Bộ",
       "Bến Nhà Rồng"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:cho_thai_binh",
+      "anchor_id": "poi:truong_dai_hoc_hoa_sen",
       "radius_km": 2.0,
       "matched": [
         {
           "id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
           "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
-          "distance_km": 1.252
-        },
-        {
-          "id": "poi:bao_tang_chung_tich_chien_tranh",
-          "name": "Bảo tàng Chứng tích chiến tranh",
-          "distance_km": 1.458
-        },
-        {
-          "id": "poi:bao_tang_phu_nu_nam_bo",
-          "name": "Bảo tàng Phụ nữ Nam Bộ",
-          "distance_km": 1.541
+          "distance_km": 0.825
         },
         {
           "id": "poi:bao_tang_thanh_pho_ho_chi_minh",
           "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 1.578
+          "distance_km": 1.007
+        },
+        {
+          "id": "poi:bao_tang_chung_tich_chien_tranh",
+          "name": "Bảo tàng Chứng tích Chiến tranh",
+          "distance_km": 1.007
+        },
+        {
+          "id": "poi:bao_tang_phu_nu_nam_bo",
+          "name": "Bảo tàng Phụ nữ Nam Bộ",
+          "distance_km": 1.219
         },
         {
           "id": "poi:ben_nha_rong",
           "name": "Bến Nhà Rồng",
-          "distance_km": 1.966
+          "distance_km": 1.579
         }
       ]
     }
@@ -2602,18 +2595,234 @@
     "id": "vn_hcmc_097",
     "type": "range+name",
     "answer_type": "name",
-    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Bảo tàng Lịch sử Thành phố Hồ Chí Minh.",
+    "question": "Liệt kê các bệnh viện nằm trong bán kính 1.5 km tính từ Trường Đại học Luật Thành phố Hồ Chí Minh.",
     "ground_truth": [
-      "Bệnh viện Nhi đồng 2"
+      "Bệnh viện Đa khoa Sài Gòn"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:truong_dai_hoc_luat_thanh_pho_ho_chi_minh",
       "radius_km": 1.5,
       "matched": [
         {
-          "id": "poi:benh_vien_nhi_dong_2",
-          "name": "Bệnh viện Nhi đồng 2",
-          "distance_km": 0.694
+          "id": "poi:benh_vien_da_khoa_sai_gon",
+          "name": "Bệnh viện Đa khoa Sài Gòn",
+          "distance_km": 0.85
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_092",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Nhà hát Thành phố Hồ Chí Minh.",
+    "ground_truth": [
+      "Công viên Chi Lăng",
+      "Công viên Bách Tùng Diệp",
+      "Công viên 30/4",
+      "Công viên Tao Đàn",
+      "Công viên 23 tháng 9",
+      "Thảo Cầm Viên Sài Gòn"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_thanh_pho_ho_chi_minh",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:cong_vien_chi_lang",
+          "name": "Công viên Chi Lăng",
+          "distance_km": 0.187
+        },
+        {
+          "id": "poi:cong_vien_bach_tung_diep",
+          "name": "Công viên Bách Tùng Diệp",
+          "distance_km": 0.403
+        },
+        {
+          "id": "poi:cong_vien_30_4",
+          "name": "Công viên 30/4",
+          "distance_km": 0.667
+        },
+        {
+          "id": "poi:cong_vien_tao_dan",
+          "name": "Công viên Tao Đàn",
+          "distance_km": 1.078
+        },
+        {
+          "id": "poi:cong_vien_23_thang_9",
+          "name": "Công viên 23 tháng 9",
+          "distance_km": 1.252
+        },
+        {
+          "id": "poi:thao_cam_vien_sai_gon",
+          "name": "Thảo Cầm Viên Sài Gòn",
+          "distance_km": 1.314
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_098",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Nhà thờ Tân Định.",
+    "ground_truth": [
+      "Đại học Kinh tế Thành phố Hồ Chí Minh",
+      "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:nha_tho_tan_dinh",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+          "name": "Đại học Kinh tế Thành phố Hồ Chí Minh",
+          "distance_km": 0.61
+        },
+        {
+          "id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+          "distance_km": 0.79
+        },
+        {
+          "id": "poi:truong_dai_hoc_khoa_hoc_xa_hoi_va_nhan_van_dai_h",
+          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.437
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_083",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ.",
+    "ground_truth": [
+      "Bảo tàng Không quân phía Nam"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:bao_tang_luc_luong_vu_trang_mien_dong_nam_bo",
+      "radius_km": 2.0,
+      "matched": [
+        {
+          "id": "poi:bao_tang_khong_quan_phia_nam",
+          "name": "Bảo tàng Không quân phía Nam",
+          "distance_km": 0.771
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_099",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các bảo tàng nằm trong bán kính 2.0 km tính từ Trường Đại học Kiến trúc Thành phố Hồ Chí Minh.",
+    "ground_truth": [
+      "Bảo tàng Chứng tích Chiến tranh",
+      "Bảo tàng Phụ nữ Nam Bộ",
+      "Bảo tàng Thành phố Hồ Chí Minh",
+      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+      "radius_km": 2.0,
+      "matched": [
+        {
+          "id": "poi:bao_tang_chung_tich_chien_tranh",
+          "name": "Bảo tàng Chứng tích Chiến tranh",
+          "distance_km": 0.362
+        },
+        {
+          "id": "poi:bao_tang_phu_nu_nam_bo",
+          "name": "Bảo tàng Phụ nữ Nam Bộ",
+          "distance_km": 0.645
+        },
+        {
+          "id": "poi:bao_tang_thanh_pho_ho_chi_minh",
+          "name": "Bảo tàng Thành phố Hồ Chí Minh",
+          "distance_km": 0.913
+        },
+        {
+          "id": "poi:bao_tang_lich_su_thanh_pho_ho_chi_minh",
+          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+          "distance_km": 1.515
+        },
+        {
+          "id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
+          "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+          "distance_km": 1.552
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_082",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Bệnh viện Đa khoa Sài Gòn.",
+    "ground_truth": [
+      "Trường Đại học Hoa Sen",
+      "Trường Đại học Luật Thành phố Hồ Chí Minh",
+      "Trường Đại học Văn Lang",
+      "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+      "Đại học Kinh tế Thành phố Hồ Chí Minh",
+      "Trường Đại học Mở Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_da_khoa_sai_gon",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:truong_dai_hoc_hoa_sen",
+          "name": "Trường Đại học Hoa Sen",
+          "distance_km": 0.778
+        },
+        {
+          "id": "poi:truong_dai_hoc_luat_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Luật Thành phố Hồ Chí Minh",
+          "distance_km": 0.85
+        },
+        {
+          "id": "poi:truong_dai_hoc_van_lang",
+          "name": "Trường Đại học Văn Lang",
+          "distance_km": 1.199
+        },
+        {
+          "id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+          "distance_km": 1.257
+        },
+        {
+          "id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+          "name": "Đại học Kinh tế Thành phố Hồ Chí Minh",
+          "distance_km": 1.446
+        },
+        {
+          "id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Mở Thành phố Hồ Chí Minh",
+          "distance_km": 1.457
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_088",
+    "type": "range+name",
+    "answer_type": "name",
+    "question": "Liệt kê các công viên nằm trong bán kính 1.5 km tính từ Landmark 81.",
+    "ground_truth": [
+      "Khu du lịch Văn Thánh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:landmark_81",
+      "radius_km": 1.5,
+      "matched": [
+        {
+          "id": "poi:khu_du_lich_van_thanh",
+          "name": "Khu du lịch Văn Thánh",
+          "distance_km": 0.847
         }
       ]
     }
@@ -2622,327 +2831,42 @@
     "id": "vn_hcmc_090",
     "type": "range+name",
     "answer_type": "name",
-    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Chợ Dân Sinh.",
+    "question": "Liệt kê các trường đại học nằm trong bán kính 1.5 km tính từ Trung tâm Thương mại Vincom Đồng Khởi.",
     "ground_truth": [
-      "Trường Đại học Dân lập Văn Lang",
-      "Trường Đại học Hoa Sen",
+      "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+      "Đại học Kinh tế Thành phố Hồ Chí Minh",
+      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
       "Trường Đại học Luật Thành phố Hồ Chí Minh",
-      "Trường Đại học Mở Thành phố Hồ Chí Minh"
+      "Trường Đại học Hoa Sen"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:cho_dan_sinh",
+      "anchor_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
       "radius_km": 1.5,
       "matched": [
         {
-          "id": "poi:truong_dai_hoc_dan_lap_van_lang",
-          "name": "Trường Đại học Dân lập Văn Lang",
-          "distance_km": 0.645
+          "id": "poi:truong_dai_hoc_kien_truc_thanh_pho_ho_chi_minh",
+          "name": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh",
+          "distance_km": 0.976
         },
         {
-          "id": "poi:truong_dai_hoc_hoa_sen",
-          "name": "Trường Đại học Hoa Sen",
-          "distance_km": 0.755
+          "id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+          "name": "Đại học Kinh tế Thành phố Hồ Chí Minh",
+          "distance_km": 1.088
+        },
+        {
+          "id": "poi:truong_dai_hoc_khoa_hoc_xa_hoi_va_nhan_van_dai_h",
+          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.099
         },
         {
           "id": "poi:truong_dai_hoc_luat_thanh_pho_ho_chi_minh",
           "name": "Trường Đại học Luật Thành phố Hồ Chí Minh",
-          "distance_km": 0.843
+          "distance_km": 1.24
         },
         {
-          "id": "poi:truong_dai_hoc_mo_thanh_pho_ho_chi_minh",
-          "name": "Trường Đại học Mở Thành phố Hồ Chí Minh",
-          "distance_km": 0.866
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_125",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Đông Nam của Chợ Hạnh Thông Tây?",
-    "ground_truth": [
-      "Bệnh viện Trung ương Quân đội 175"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:cho_hanh_thong_tay",
-      "radius_km": 3.0,
-      "direction_vi": "Đông Nam",
-      "matched": [
-        {
-          "name": "Bệnh viện Trung ương Quân đội 175",
-          "distance_km": 2.995,
-          "bearing_deg": 128.4
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_132",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Đông Bắc của Bệnh viện Mắt?",
-    "ground_truth": [
-      "Thảo Cầm Viên Sài Gòn",
-      "Công viên Lê Văn Tám"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_mat",
-      "radius_km": 3.0,
-      "direction_vi": "Đông Bắc",
-      "matched": [
-        {
-          "name": "Thảo Cầm Viên Sài Gòn",
-          "distance_km": 2.389,
-          "bearing_deg": 63.7
-        },
-        {
-          "name": "Công viên Lê Văn Tám",
-          "distance_km": 1.462,
-          "bearing_deg": 40.0
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_130",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Bệnh viện Hùng Vương?",
-    "ground_truth": [
-      "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_hung_vuong",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.923,
-          "bearing_deg": 351.6
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_140",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Đông của Chợ Bàn Cờ?",
-    "ground_truth": [
-      "Công viên 23 tháng 9"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:cho_ban_co",
-      "radius_km": 3.0,
-      "direction_vi": "Đông",
-      "matched": [
-        {
-          "name": "Công viên 23 tháng 9",
-          "distance_km": 1.462,
-          "bearing_deg": 86.1
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_131",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những bảo tàng nào nằm trong bán kính 3.0 km về phía Bắc của Chợ Thái Bình?",
-    "ground_truth": [
-      "Bảo tàng Phụ nữ Nam Bộ",
-      "Bảo tàng Chứng tích chiến tranh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:cho_thai_binh",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Bảo tàng Phụ nữ Nam Bộ",
-          "distance_km": 1.541,
-          "bearing_deg": 357.7
-        },
-        {
-          "name": "Bảo tàng Chứng tích chiến tranh",
-          "distance_km": 1.458,
-          "bearing_deg": 13.6
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_137",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Bệnh viện An Bình?",
-    "ground_truth": [
-      "Viện Tim",
-      "Bệnh viện Nhân dân 115",
-      "Bệnh viện Nhi đồng 1"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:benh_vien_an_binh",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Viện Tim",
-          "distance_km": 2.19,
-          "bearing_deg": 345.9
-        },
-        {
-          "name": "Bệnh viện Nhân dân 115",
-          "distance_km": 2.331,
-          "bearing_deg": 347.8
-        },
-        {
-          "name": "Bệnh viện Nhi đồng 1",
-          "distance_km": 1.659,
-          "bearing_deg": 356.2
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_129",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Đông Bắc của Chợ Thiếc?",
-    "ground_truth": [
-      "Viện Tim",
-      "Bệnh viện Nhân dân 115",
-      "Bệnh viện Nhi đồng 1"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:cho_thiec",
-      "radius_km": 3.0,
-      "direction_vi": "Đông Bắc",
-      "matched": [
-        {
-          "name": "Viện Tim",
-          "distance_km": 1.895,
-          "bearing_deg": 35.7
-        },
-        {
-          "name": "Bệnh viện Nhân dân 115",
-          "distance_km": 2.046,
-          "bearing_deg": 34.1
-        },
-        {
-          "name": "Bệnh viện Nhi đồng 1",
-          "distance_km": 1.867,
-          "bearing_deg": 55.0
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_133",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Trường Đại học Sư phạm Thành phố Hồ Chí Minh?",
-    "ground_truth": [
-      "Prima Medical Center Saigon",
-      "Bệnh viện Mắt",
-      "Bệnh viện Da liễu",
-      "Bệnh viện Bình Dân"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_su_pham_thanh_pho_ho_chi_minh",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Prima Medical Center Saigon",
-          "distance_km": 2.194,
-          "bearing_deg": 358.0
-        },
-        {
-          "name": "Bệnh viện Mắt",
-          "distance_km": 1.913,
-          "bearing_deg": 9.6
-        },
-        {
-          "name": "Bệnh viện Da liễu",
-          "distance_km": 1.748,
-          "bearing_deg": 16.5
-        },
-        {
-          "name": "Bệnh viện Bình Dân",
-          "distance_km": 1.423,
-          "bearing_deg": 356.8
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_122",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Nhà thờ Chợ Quán?",
-    "ground_truth": [
-      "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-      "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:nha_tho_cho_quan",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-          "distance_km": 0.458,
-          "bearing_deg": 7.2
-        },
-        {
-          "name": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 0.588,
-          "bearing_deg": 357.0
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_134",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Tòa nhà Saigon Times Square?",
-    "ground_truth": [
-      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:toa_nha_saigon_times_square",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.549,
-          "bearing_deg": 356.2
-        }
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_136",
-    "type": "range:direction+name",
-    "answer_type": "name",
-    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Bắc của Viện Y dược học dân tộc?",
-    "ground_truth": [
-      "Công viên Gia Định"
-    ],
-    "supporting_facts": {
-      "anchor_id": "poi:vien_y_duoc_hoc_dan_toc",
-      "radius_km": 3.0,
-      "direction_vi": "Bắc",
-      "matched": [
-        {
-          "name": "Công viên Gia Định",
-          "distance_km": 1.711,
-          "bearing_deg": 13.8
+          "id": "poi:truong_dai_hoc_hoa_sen",
+          "name": "Trường Đại học Hoa Sen",
+          "distance_km": 1.336
         }
       ]
     }
@@ -2951,40 +2875,40 @@
     "id": "vn_hcmc_138",
     "type": "range:direction+name",
     "answer_type": "name",
-    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Bitexco Financial Tower?",
+    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Tây Nam của Công viên Lê Thị Riêng?",
     "ground_truth": [
-      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh"
+      "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:bitexco_financial_tower",
+      "anchor_id": "poi:cong_vien_le_thi_rieng",
       "radius_km": 3.0,
-      "direction_vi": "Bắc",
+      "direction_vi": "Tây Nam",
       "matched": [
         {
-          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
-          "distance_km": 1.796,
-          "bearing_deg": 357.9
+          "name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.464,
+          "bearing_deg": 202.9
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_123",
+    "id": "vn_hcmc_125",
     "type": "range:direction+name",
     "answer_type": "name",
-    "question": "Những bảo tàng nào nằm trong bán kính 3.0 km về phía Bắc của Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh?",
+    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Tháp Tài chính Bitexco?",
     "ground_truth": [
-      "Bảo tàng Thành phố Hồ Chí Minh"
+      "Bệnh viện Nhi đồng 2"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:bao_tang_my_thuat_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:thap_tai_chinh_bitexco",
       "radius_km": 3.0,
       "direction_vi": "Bắc",
       "matched": [
         {
-          "name": "Bảo tàng Thành phố Hồ Chí Minh",
-          "distance_km": 0.742,
-          "bearing_deg": 357.7
+          "name": "Bệnh viện Nhi đồng 2",
+          "distance_km": 1.052,
+          "bearing_deg": 349.0
         }
       ]
     }
@@ -2993,128 +2917,299 @@
     "id": "vn_hcmc_139",
     "type": "range:direction+name",
     "answer_type": "name",
-    "question": "Những bảo tàng nào nằm trong bán kính 3.0 km về phía Đông của Đại học Kinh tế Thành phố Hồ Chí Minh?",
+    "question": "Những bảo tàng nào nằm trong bán kính 3.0 km về phía Đông Bắc của Nhà hát Thành phố Hồ Chí Minh?",
     "ground_truth": [
       "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
     ],
     "supporting_facts": {
+      "anchor_id": "poi:nha_hat_thanh_pho_ho_chi_minh",
+      "radius_km": 3.0,
+      "direction_vi": "Đông Bắc",
+      "matched": [
+        {
+          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+          "distance_km": 1.077,
+          "bearing_deg": 29.2
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_129",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Đại học Kinh tế Thành phố Hồ Chí Minh?",
+    "ground_truth": [
+      "Bệnh viện Nhân dân Gia Định"
+    ],
+    "supporting_facts": {
       "anchor_id": "poi:dai_hoc_kinh_te_thanh_pho_ho_chi_minh",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Bệnh viện Nhân dân Gia Định",
+          "distance_km": 2.206,
+          "bearing_deg": 0.8
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_121",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Nhà hát Hòa Bình?",
+    "ground_truth": [
+      "Viện Y dược học dân tộc"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:nha_hat_hoa_binh",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Viện Y dược học dân tộc",
+          "distance_km": 2.794,
+          "bearing_deg": 355.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_126",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Nam của Chợ Hòa Bình?",
+    "ground_truth": [
+      "Trường Đại học Công nghệ Sài Gòn"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:cho_hoa_binh",
+      "radius_km": 3.0,
+      "direction_vi": "Nam",
+      "matched": [
+        {
+          "name": "Trường Đại học Công nghệ Sài Gòn",
+          "distance_km": 1.483,
+          "bearing_deg": 174.3
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_136",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Đông Bắc của Chợ An Đông?",
+    "ground_truth": [
+      "Công viên Tao Đàn",
+      "Công viên 23 tháng 9"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:cho_an_dong",
+      "radius_km": 3.0,
+      "direction_vi": "Đông Bắc",
+      "matched": [
+        {
+          "name": "Công viên Tao Đàn",
+          "distance_km": 2.935,
+          "bearing_deg": 51.0
+        },
+        {
+          "name": "Công viên 23 tháng 9",
+          "distance_km": 2.675,
+          "bearing_deg": 62.0
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_134",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Tháp Vietcombank?",
+    "ground_truth": [
+      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:thap_vietcombank",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.334,
+          "bearing_deg": 352.3
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_124",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Đông của Bệnh viện Nhân dân Gia Định?",
+    "ground_truth": [
+      "Khu du lịch Văn Thánh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nhan_dan_gia_dinh",
       "radius_km": 3.0,
       "direction_vi": "Đông",
       "matched": [
         {
-          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
-          "distance_km": 1.487,
-          "bearing_deg": 86.4
+          "name": "Khu du lịch Văn Thánh",
+          "distance_km": 2.331,
+          "bearing_deg": 107.5
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_128",
+    "id": "vn_hcmc_122",
     "type": "range:direction+name",
     "answer_type": "name",
-    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Tây Nam của Trường Đại học Ngân hàng Thành phố Hồ Chí Minh?",
+    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Bệnh viện Đa khoa Sài Gòn?",
     "ground_truth": [
-      "Saigon Water Park"
+      "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh"
     ],
     "supporting_facts": {
-      "anchor_id": "poi:truong_dai_hoc_ngan_hang_thanh_pho_ho_chi_minh",
+      "anchor_id": "poi:benh_vien_da_khoa_sai_gon",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
+          "distance_km": 1.808,
+          "bearing_deg": 15.5
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_137",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Chợ Bàn Cờ?",
+    "ground_truth": [
+      "Bệnh viện Bình Dân"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:cho_ban_co",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Bệnh viện Bình Dân",
+          "distance_km": 0.659,
+          "bearing_deg": 9.7
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_135",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những bảo tàng nào nằm trong bán kính 3.0 km về phía Đông Bắc của Trung tâm Thương mại Vincom Đồng Khởi?",
+    "ground_truth": [
+      "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:trung_tam_thuong_mai_vincom_dong_khoi",
+      "radius_km": 3.0,
+      "direction_vi": "Đông Bắc",
+      "matched": [
+        {
+          "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+          "distance_km": 0.97,
+          "bearing_deg": 39.4
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_132",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những công viên nào nằm trong bán kính 3.0 km về phía Tây Nam của Landmark 81?",
+    "ground_truth": [
+      "Công viên Chi Lăng"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:landmark_81",
       "radius_km": 3.0,
       "direction_vi": "Tây Nam",
       "matched": [
         {
-          "name": "Saigon Water Park",
-          "distance_km": 2.78,
-          "bearing_deg": 224.7
+          "name": "Công viên Chi Lăng",
+          "distance_km": 2.931,
+          "bearing_deg": 229.0
         }
       ]
     }
   },
   {
-    "id": "vn_hcmc_158",
+    "id": "vn_hcmc_133",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những bệnh viện nào nằm trong bán kính 3.0 km về phía Bắc của Bệnh viện Nguyễn Trãi?",
+    "ground_truth": [
+      "Bệnh viện Nhi đồng 1",
+      "Bệnh viện Bình Dân"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:benh_vien_nguyen_trai",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Bệnh viện Nhi đồng 1",
+          "distance_km": 1.466,
+          "bearing_deg": 341.7
+        },
+        {
+          "name": "Bệnh viện Bình Dân",
+          "distance_km": 2.096,
+          "bearing_deg": 19.9
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_130",
+    "type": "range:direction+name",
+    "answer_type": "name",
+    "question": "Những trường đại học nào nằm trong bán kính 3.0 km về phía Bắc của Khu du lịch Văn Thánh?",
+    "ground_truth": [
+      "Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh"
+    ],
+    "supporting_facts": {
+      "anchor_id": "poi:khu_du_lich_van_thanh",
+      "radius_km": 3.0,
+      "direction_vi": "Bắc",
+      "matched": [
+        {
+          "name": "Trường Đại học Giao thông vận tải Thành phố Hồ Chí Minh",
+          "distance_km": 0.811,
+          "bearing_deg": 14.5
+        }
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_153",
     "type": "within+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 8?",
+    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 5?",
     "ground_truth": 2,
     "supporting_facts": {
-      "region_id": "region:quan_8",
+      "region_id": "region:quan_5",
       "category": "university",
       "matched_names": [
-        "Đại học RMIT Việt Nam",
-        "Trường Đại học Công nghệ Sài Gòn"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_145",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 1?",
-    "ground_truth": 13,
-    "supporting_facts": {
-      "region_id": "region:quan_1",
-      "category": "landmark",
-      "matched_names": [
-        "Vincom Center Dong Khoi",
-        "Nhà hát Sài Gòn",
-        "Tháp Vietcombank",
-        "Dinh Độc Lập",
-        "Chợ Thái Bình",
-        "Bitexco Financial Tower",
-        "Chợ Bến Thành",
-        "Chợ Tân Định",
-        "Nhà hát Bến Thành",
-        "Tòa nhà Saigon Times Square",
-        "Nhà thờ Đức Bà Sài Gòn",
-        "Chợ Đa Kao",
-        "Chợ Dân Sinh"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_159",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 8?",
-    "ground_truth": 1,
-    "supporting_facts": {
-      "region_id": "region:quan_8",
-      "category": "landmark",
-      "matched_names": [
-        "Chợ Xóm Củi"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_149",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 3?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "region_id": "region:quan_3",
-      "category": "landmark",
-      "matched_names": [
-        "Chợ Bàn Cờ",
-        "Nhà thờ Tân Định"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_141",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm bên trong địa phận Quận 1?",
-    "ground_truth": 4,
-    "supporting_facts": {
-      "region_id": "region:quan_1",
-      "category": "hospital",
-      "matched_names": [
-        "Bệnh viện Từ Dũ",
-        "Bệnh viện Đa khoa Sài Gòn",
-        "Bệnh viện thẩm mỹ SIAM Thailand",
-        "Bệnh viện Nhi đồng 2"
+        "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+        "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
       ]
     }
   },
@@ -3123,12 +3218,11 @@
     "type": "within+count",
     "answer_type": "count",
     "question": "Có bao nhiêu bệnh viện nằm bên trong địa phận Quận 3?",
-    "ground_truth": 4,
+    "ground_truth": 3,
     "supporting_facts": {
       "region_id": "region:quan_3",
       "category": "hospital",
       "matched_names": [
-        "Prima Medical Center Saigon",
         "Bệnh viện Mắt",
         "Bệnh viện Da liễu",
         "Bệnh viện Bình Dân"
@@ -3145,7 +3239,22 @@
       "region_id": "region:quan_7",
       "category": "hospital",
       "matched_names": [
-        "FV Hospital"
+        "Bệnh viện FV"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_155",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 6?",
+    "ground_truth": 2,
+    "supporting_facts": {
+      "region_id": "region:quan_6",
+      "category": "landmark",
+      "matched_names": [
+        "Chợ Bình Tây",
+        "Chợ Phú Lâm"
       ]
     }
   },
@@ -3165,6 +3274,64 @@
         "Chợ Hòa Bình",
         "Nhà thờ Thánh Jeanne d'Arc",
         "Chợ Kim Biên"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_160",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bệnh viện nằm bên trong địa phận Quận 10?",
+    "ground_truth": 3,
+    "supporting_facts": {
+      "region_id": "region:quan_10",
+      "category": "hospital",
+      "matched_names": [
+        "Viện Tim",
+        "Bệnh viện Nhân dân 115",
+        "Bệnh viện Nhi đồng 1"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_157",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 7?",
+    "ground_truth": 2,
+    "supporting_facts": {
+      "region_id": "region:quan_7",
+      "category": "university",
+      "matched_names": [
+        "Đại học RMIT Việt Nam",
+        "Trường Đại học Tôn Đức Thắng"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_145",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 1?",
+    "ground_truth": 14,
+    "supporting_facts": {
+      "region_id": "region:quan_1",
+      "category": "landmark",
+      "matched_names": [
+        "Trung tâm Thương mại Vincom Đồng Khởi",
+        "Nhà hát Thành phố Hồ Chí Minh",
+        "Tháp Vietcombank",
+        "Dinh Độc Lập",
+        "Chợ Thái Bình",
+        "Tháp Tài chính Bitexco",
+        "Chợ Bến Thành",
+        "Chợ Tân Định",
+        "Saigon Trade Center",
+        "Nhà hát Bến Thành",
+        "Tòa nhà Saigon Times Square",
+        "Nhà thờ Đức Bà Sài Gòn",
+        "Chợ Đa Kao",
+        "Chợ Dân Sinh"
       ]
     }
   },
@@ -3189,6 +3356,49 @@
     }
   },
   {
+    "id": "vn_hcmc_149",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 3?",
+    "ground_truth": 2,
+    "supporting_facts": {
+      "region_id": "region:quan_3",
+      "category": "landmark",
+      "matched_names": [
+        "Chợ Bàn Cờ",
+        "Nhà thờ Tân Định"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_159",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 8?",
+    "ground_truth": 1,
+    "supporting_facts": {
+      "region_id": "region:quan_8",
+      "category": "landmark",
+      "matched_names": [
+        "Chợ Xóm Củi"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_151",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm bên trong địa phận Quận 4?",
+    "ground_truth": 1,
+    "supporting_facts": {
+      "region_id": "region:quan_4",
+      "category": "museum",
+      "matched_names": [
+        "Bến Nhà Rồng"
+      ]
+    }
+  },
+  {
     "id": "vn_hcmc_142",
     "type": "within+count",
     "answer_type": "count",
@@ -3199,90 +3409,40 @@
       "category": "university",
       "matched_names": [
         "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Thành phố Hồ Chí Minh",
-        "Trường Đại học Dân lập Văn Lang",
+        "Trường Đại học Văn Lang",
         "Trường Đại học Mở Thành phố Hồ Chí Minh",
         "Trường Đại học Hoa Sen"
       ]
     }
   },
   {
-    "id": "vn_hcmc_157",
+    "id": "vn_hcmc_143",
     "type": "within+count",
     "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 7?",
+    "question": "Có bao nhiêu bảo tàng nằm bên trong địa phận Quận 1?",
+    "ground_truth": 3,
+    "supporting_facts": {
+      "region_id": "region:quan_1",
+      "category": "museum",
+      "matched_names": [
+        "Bảo tàng Thành phố Hồ Chí Minh",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
+      ]
+    }
+  },
+  {
+    "id": "vn_hcmc_148",
+    "type": "within+count",
+    "answer_type": "count",
+    "question": "Có bao nhiêu bảo tàng nằm bên trong địa phận Quận 3?",
     "ground_truth": 2,
     "supporting_facts": {
-      "region_id": "region:quan_7",
-      "category": "university",
+      "region_id": "region:quan_3",
+      "category": "museum",
       "matched_names": [
-        "Trường Đại học Tôn Đức Thắng",
-        "PSB College - Trường Cao Đẳng quốc tế PSB"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_155",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu địa danh nổi bật nằm bên trong địa phận Quận 6?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "region_id": "region:quan_6",
-      "category": "landmark",
-      "matched_names": [
-        "Chợ Bình Tây",
-        "Chợ Phú Lâm"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_152",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu bệnh viện nằm bên trong địa phận Quận 5?",
-    "ground_truth": 9,
-    "supporting_facts": {
-      "region_id": "region:quan_5",
-      "category": "hospital",
-      "matched_names": [
-        "Bệnh viện Chấn thương Chỉnh hình",
-        "Bệnh viện Nguyễn Tri Phương",
-        "Bệnh viện Bệnh Nhiệt đới",
-        "Bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh",
-        "Bệnh viện An Bình",
-        "Bệnh viện Phạm Ngọc Thạch",
-        "Bệnh viện Chợ Rẫy",
-        "Bệnh viện Hùng Vương",
-        "Bệnh viện Nguyễn Trãi"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_153",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 5?",
-    "ground_truth": 2,
-    "supporting_facts": {
-      "region_id": "region:quan_5",
-      "category": "university",
-      "matched_names": [
-        "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
-        "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh"
-      ]
-    }
-  },
-  {
-    "id": "vn_hcmc_150",
-    "type": "within+count",
-    "answer_type": "count",
-    "question": "Có bao nhiêu trường đại học nằm bên trong địa phận Quận 4?",
-    "ground_truth": 1,
-    "supporting_facts": {
-      "region_id": "region:quan_4",
-      "category": "university",
-      "matched_names": [
-        "Trường Đại học Luật Thành phố Hồ Chí Minh"
+        "Bảo tàng Phụ nữ Nam Bộ",
+        "Bảo tàng Chứng tích Chiến tranh"
       ]
     }
   }

@@ -66,28 +66,60 @@ REGION_CONFIGS: dict[str, dict[str, Any]] = {
             "Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Vietnam",
         ],
         "waterways": [
-            ("Sông Sài Gòn", "Sông Sài Gòn, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Kênh Nhiêu Lộc - Thị Nghè", "Kênh Nhiêu Lộc - Thị Nghè, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Kênh Tàu Hủ", "Kênh Tàu Hủ, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Kênh Tẻ", "Kênh Tẻ, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Kênh Đôi", "Kênh Đôi, Thành phố Hồ Chí Minh, Vietnam"),
+            ("Sông Sài Gòn", {"q": "Sông Sài Gòn, Thành phố Hồ Chí Minh, Vietnam"}),
+            ("Kênh Nhiêu Lộc - Thị Nghè", {"q": "Kênh Nhiêu Lộc, Thành phố Hồ Chí Minh, Vietnam"}),
+            ("Kênh Tàu Hủ", {"q": "Kênh Tàu Hủ, Thành phố Hồ Chí Minh, Vietnam"}),
+            ("Kênh Tẻ", {"q": "Kênh Tẻ, Thành phố Hồ Chí Minh, Vietnam"}),
+            ("Kênh Đôi", {"q": "Kênh Đôi, Thành phố Hồ Chí Minh, Vietnam"}),
         ],
         "roads": [
-            ("Đường Nguyễn Huệ", "Đường Nguyễn Huệ, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Lê Lợi", "Đường Lê Lợi, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Đồng Khởi", "Đường Đồng Khởi, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Nam Kỳ Khởi Nghĩa", "Đường Nam Kỳ Khởi Nghĩa, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Điện Biên Phủ", "Đường Điện Biên Phủ, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Võ Văn Kiệt", "Đường Võ Văn Kiệt, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Nguyễn Thị Minh Khai", "Đường Nguyễn Thị Minh Khai, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Cách Mạng Tháng 8", "Đường Cách Mạng Tháng 8, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Hai Bà Trưng", "Đường Hai Bà Trưng, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Pasteur", "Đường Pasteur, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Lý Tự Trọng", "Đường Lý Tự Trọng, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Phạm Văn Đồng", "Đường Phạm Văn Đồng, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Lê Duẩn", "Đường Lê Duẩn, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
-            ("Đường Tôn Đức Thắng", "Đường Tôn Đức Thắng, Quận 1, Thành phố Hồ Chí Minh, Vietnam"),
+            ("Đường Nguyễn Huệ", {"street": "Nguyễn Huệ", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Lê Lợi", {"street": "Lê Lợi", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Đồng Khởi", {"street": "Đồng Khởi", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Lê Duẩn", {"street": "Lê Duẩn", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Lý Tự Trọng", {"street": "Lý Tự Trọng", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Tôn Đức Thắng", {"street": "Tôn Đức Thắng", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Nam Kỳ Khởi Nghĩa", {"street": "Nam Kỳ Khởi Nghĩa", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Điện Biên Phủ", {"street": "Điện Biên Phủ", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Võ Văn Kiệt", {"street": "Võ Văn Kiệt", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Nguyễn Thị Minh Khai", {"street": "Nguyễn Thị Minh Khai", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Cách Mạng Tháng 8", {"street": "Cách Mạng Tháng 8", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Hai Bà Trưng", {"street": "Hai Bà Trưng", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Pasteur", {"street": "Pasteur", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
+            ("Đường Phạm Văn Đồng", {"street": "Phạm Văn Đồng", "city": "Thành phố Hồ Chí Minh", "country": "Vietnam"}),
         ],
+        # Viewbox noi thanh TP.HCM (left/west, top/north, right/east, bottom/south) de loc trung ten ngoai thanh
+        "urban_viewbox": "106.625,10.840,106.750,10.720",
+        # Quy tac lam sach du lieu minh bach (tai hien duoc & trinh bay trong muc Data Quality)
+        "cleaning_rules": {
+            "exclude_qids": [
+                "Q5649323",    # Hanoi International American Hospital (ten gay nham lan / ngoai 13 quan)
+                "Q7361013",    # Roller Coaster (tro choi trong cong vien, khong phai dia danh)
+                "Q139945910",  # Benh vien tham my SIAM Thailand (tham my vien tu nhan)
+                "Q7400069",    # Benh vien Co Doc Phuc Lam Sai Gon (lich su / khong con hoat dong)
+                "Q7400088",    # Saigon Water Park (da dong cua tu 2006)
+                "Q32176022",   # Cong Vien Nuoc Sai Gon (trung lap Q7400088)
+                "Q5065626",    # PSB College (cao dang, khong phai dai hoc)
+                "Q123717217",  # Prima Medical Center Saigon (phong kham mat tu nhan, ten tieng Anh)
+                "Q140089350",  # Quang San Art Museum (ngoai 13 quan noi thanh)
+                "Q141254344",  # No. 1 Ly Thai To Park (ten tieng Anh, muc nho)
+                "Q943759",     # Dai hoc Quoc gia TP.HCM (toa do Wikidata tro vao van phong Q3, de nham truong thanh vien)
+            ],
+            "rename_vi_by_qid": {
+                "Q5484481": "Bệnh viện FV",
+                "Q7928535": "Bảo tàng Không quân phía Nam",
+                "Q13447090": "Trung tâm Thương mại Vincom Đồng Khởi",
+                "Q638512": "Tháp Tài chính Bitexco",
+                "Q1949129": "Nhà hát Thành phố Hồ Chí Minh",
+                "Q703871": "Bảo tàng Chứng tích Chiến tranh",
+                "Q7913477": "Trường Đại học Văn Lang",
+            },
+            # Sua toa do Wikidata bi lam tron sai (RMIT Sai Gon thuc te o 702 Nguyen Van Linh, Quan 7)
+            "coord_overrides_by_qid": {
+                "Q7277005": (10.72941, 106.69390),
+            },
+            "require_within_regions": True,
+        },
         # Bo sung chac chan cac dia danh quan trong (ke ca cac entity thieu tag o mini-prototype)
         "guaranteed_pois": [
             ("Landmark 81", "landmark", "Q20856862", "Landmark 81, Bình Thạnh, Thành phố Hồ Chí Minh, Vietnam", ["Landmark 81", "Vincom Landmark 81"]),
@@ -139,18 +171,30 @@ def cached_json(cache_name: str, fetcher) -> Any:
     return data
 
 
-def nominatim_search(query: str, cache_key: str, limit: int = 3) -> list[dict[str, Any]]:
+def nominatim_search(
+    query: str | dict[str, str],
+    cache_key: str,
+    limit: int = 3,
+    viewbox: str | None = None,
+    bounded: bool = False,
+) -> list[dict[str, Any]]:
     def _fetch():
-        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
-            {
-                "q": query,
-                "format": "jsonv2",
-                "polygon_geojson": 1,
-                "limit": limit,
-                "accept-language": "vi",
-                "countrycodes": "vn",
-            }
-        )
+        params: dict[str, Any] = {
+            "format": "jsonv2",
+            "polygon_geojson": 1,
+            "limit": limit,
+            "accept-language": "vi",
+            "countrycodes": "vn",
+        }
+        if isinstance(query, dict):
+            params.update(query)
+        else:
+            params["q"] = query
+        if viewbox:
+            params["viewbox"] = viewbox
+            if bounded:
+                params["bounded"] = 1
+        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(params)
         time.sleep(1.05)  # Tuan thu chinh sach 1 req/s cua OSM Nominatim
         return http_get_json(url, timeout=20)
 
@@ -308,23 +352,61 @@ def fetch_wikidata_pois(cfg: dict[str, Any]) -> list[dict[str, Any]]:
             )
             print(f"[Guaranteed POI] Added via Nominatim: {name_vi} ({qid})", flush=True)
 
-    # Deduplicate by id / close proximity
+    # Deduplicate by id / very close proximity (< 40m de khong gop nham Buu dien & Nha tho Duc Ba)
+    rules = cfg.get("cleaning_rules", {})
+    exclude_qids = set(rules.get("exclude_qids", []))
+    rename_map = rules.get("rename_vi_by_qid", {})
+    coord_overrides = rules.get("coord_overrides_by_qid", {})
+
     deduped: list[dict[str, Any]] = []
     used_ids: set[str] = set()
+    used_qids: set[str] = set()
+    removed_noise = 0
+    renamed_count = 0
+    coord_fixed_count = 0
+
     for p in all_pois:
+        qid = p.get("wikidata_id", "")
+        if qid and qid in exclude_qids:
+            removed_noise += 1
+            continue
+        if qid and qid in used_qids:
+            continue
+        if qid in rename_map:
+            old_name = p["name"]
+            new_name = rename_map[qid]
+            if old_name != new_name:
+                p["name"] = new_name
+                p["id"] = f"poi:{norm_key(new_name)}"
+                p["aliases"] = list(dict.fromkeys([new_name, strip_accents(new_name), old_name] + p["aliases"]))
+                renamed_count += 1
+        if qid in coord_overrides:
+            lat_fix, lon_fix = coord_overrides[qid]
+            p["geometry"]["lat"] = round(lat_fix, 6)
+            p["geometry"]["lon"] = round(lon_fix, 6)
+            p["geometry"]["wkt"] = f"POINT ({lon_fix:.6f} {lat_fix:.6f})"
+            coord_fixed_count += 1
+
         if p["id"] in used_ids:
             continue
         dup = False
         for prev in deduped:
             if prev["category"] == p["category"] and haversine_km(
                 p["geometry"]["lat"], p["geometry"]["lon"], prev["geometry"]["lat"], prev["geometry"]["lon"]
-            ) < 0.08:
+            ) < 0.04:
                 dup = True
                 break
         if dup:
             continue
         used_ids.add(p["id"])
+        if qid:
+            used_qids.add(qid)
         deduped.append(p)
+
+    print(
+        f"[POIs Cleaning] removed_noise={removed_noise}, renamed_vi={renamed_count}, coord_fixed={coord_fixed_count}, kept={len(deduped)}",
+        flush=True,
+    )
 
     # Enrich guaranteed POIs missing inception/height from Wikidata API in one batch
     need_wd = [p for p in deduped if p.get("wikidata_id") and p["semantic_attributes"].get("inception_year") is None]
@@ -443,18 +525,31 @@ def fetch_regions_nominatim(cfg: dict[str, Any]) -> list[dict[str, Any]]:
 
 def fetch_linear_nominatim(cfg: dict[str, Any]) -> list[dict[str, Any]]:
     features: list[dict[str, Any]] = []
+    viewbox = cfg.get("urban_viewbox")
     items = [(name, q, "waterway") for name, q in cfg["waterways"]] + [(name, q, "road") for name, q in cfg["roads"]]
 
     for name, q, cat in items:
-        res = nominatim_search(q, f"line_{cat}_{norm_key(name)}", limit=5)
+        # Dung cache_key v2 co viewbox bounded=1 cho tuyen duong & kenh noi thanh
+        res = nominatim_search(
+            q,
+            f"line_v2_{cat}_{norm_key(name)}",
+            limit=8,
+            viewbox=viewbox,
+            bounded=True,
+        )
         all_lines: list[list[list[float]]] = []
         osm_ids: list[Any] = []
+        seen_oid: set[Any] = set()
         for r in res:
+            oid = r.get("osm_id")
+            if oid in seen_oid:
+                continue
             g = r.get("geojson", {})
             lns = extract_lines(g)
             if lns:
+                seen_oid.add(oid)
                 all_lines.extend([simplify_coords(ln, max_points=40) for ln in lns])
-                osm_ids.append(r.get("osm_id"))
+                osm_ids.append(oid)
         if not all_lines:
             print(f"  [Line MISS] {cat:8s} | {name}", flush=True)
             continue
@@ -471,7 +566,7 @@ def fetch_linear_nominatim(cfg: dict[str, Any]) -> list[dict[str, Any]]:
                 "aliases": list(dict.fromkeys([name, strip_accents(name), name.replace("Đường ", "")])),
                 "category": cat,
                 "osm_type": "way_group",
-                "osm_ids": list(dict.fromkeys(osm_ids)),
+                "osm_ids": osm_ids,
                 "geometry": {
                     "type": "MultiLineString",
                     "mid_lat": round(mid_pt[1], 6),
@@ -572,11 +667,25 @@ def build_region_kg(region_key: str = "vn_hcmc") -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"=== Building Expanded Multi-Geometry Spatial KG: {cfg['region_name_vi']} ===", flush=True)
-    pois = fetch_wikidata_pois(cfg)
+    pois_raw = fetch_wikidata_pois(cfg)
     regions = fetch_regions_nominatim(cfg)
     lines = fetch_linear_nominatim(cfg)
 
-    enrich_vi_wikipedia(pois, max_calls=50)
+    # Loc dong bo: chi giu POI nam ben trong 13 polygon quan noi thanh (tranh lech between within vs range)
+    outside_removed = 0
+    if cfg.get("cleaning_rules", {}).get("require_within_regions", False):
+        pois = []
+        for p in pois_raw:
+            lon, lat = p["geometry"]["lon"], p["geometry"]["lat"]
+            if any(point_in_multipolygon(lon, lat, r["geometry"]["rings"]) for r in regions):
+                pois.append(p)
+            else:
+                outside_removed += 1
+        print(f"[Spatial Consistency Filter] Removed {outside_removed} outer-district POIs; kept {len(pois)} inner-city POIs", flush=True)
+    else:
+        pois = pois_raw
+
+    enrich_vi_wikipedia(pois, max_calls=55)
     edges = compute_spatial_edges(pois, regions, lines, near_km=1.5)
 
     poi_by_cat: dict[str, int] = {}
@@ -603,6 +712,12 @@ def build_region_kg(region_key: str = "vn_hcmc") -> None:
         "edges_by_relation": {
             rel: sum(1 for ed in edges if ed["relation"] == rel)
             for rel in ("within", "intersects", "near")
+        },
+        "cleaning_summary": {
+            "excluded_noise_qids": len(cfg.get("cleaning_rules", {}).get("exclude_qids", [])),
+            "renamed_to_vi": len(cfg.get("cleaning_rules", {}).get("rename_vi_by_qid", {})),
+            "coord_fixes": len(cfg.get("cleaning_rules", {}).get("coord_overrides_by_qid", {})),
+            "removed_outside_13_districts": outside_removed,
         },
     }
 
