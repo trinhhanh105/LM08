@@ -22,6 +22,7 @@ Nếu bạn mới mở repo này lần đầu, hãy đọc các tài liệu tron
 | **1** | [docs/01_literature_and_scope.md](docs/01_literature_and_scope.md) | **Phạm vi bài toán & Tổng hợp tài liệu:** Mô tả bài toán độc lập (Input/Output/Scope/Ví dụ), phân tích GS-QA, SPARTQA, WorldKG/YAGO2geo/GeoQA2, bảng so sánh 3 hướng và 3 phương án phương pháp dự kiến. |
 | **2** | [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md) | **Dàn ý chi tiết 19 slide Seminar** (≤ 20 slide theo đúng quy định), khớp 1–1 với 9 mục yêu cầu, gợi ý sơ đồ từng slide & 5 câu hỏi phản biện dự phòng. |
 | **3** | [docs/03_gsqa_dataset_analysis.md](docs/03_gsqa_dataset_analysis.md) | **Phân tích dữ liệu & số liệu thật của GS-QA:** Toàn bộ 28 templates (`T1`–`T28`), công thức độ đo, bảng điểm 9 baseline gốc và bảng phân tích lỗi SQL (`sql_error_summary.csv`). |
+| **4** | [docs/04_seminar_qa_defense.md](docs/04_seminar_qa_defense.md) | **Bộ 16 câu hỏi phản biện Seminar & trả lời chi tiết:** Bao phủ 9 mục yêu cầu Mục II, có cả bản trả lời ngắn 30–45s và giải thích kỹ thuật chi tiết (mẫu JSON `T7`/`T8`, độ đo, xử lý lỗi dữ liệu TP.HCM). |
 
 ---
 
@@ -67,7 +68,8 @@ LM08/
 │   ├── 00_project_plan.md                 # Kế hoạch tổng thể 2 giai đoạn & phân vai
 │   ├── 01_literature_and_scope.md         # Mô tả bài toán, phạm vi & tổng hợp tài liệu
 │   ├── 02_seminar_slide_outline.md        # Dàn ý chi tiết 19 slide Seminar + Q&A
-│   └── 03_gsqa_dataset_analysis.md        # Phân tích thật 28 templates & 9 baselines GS-QA
+│   ├── 03_gsqa_dataset_analysis.md        # Phân tích thật 28 templates & 9 baselines GS-QA
+│   └── 04_seminar_qa_defense.md           # 16 câu hỏi phản biện Seminar & trả lời chi tiết
 ├── data/
 │   ├── gsqa/                              # (Tùy chọn) Clone repo GS-QA về data/gsqa/repo
 │   └── vn_spatial_kg/
