@@ -1,0 +1,11 @@
+Code: LM08
+
+Topic: Research on Question Answering Methods over Spatial Knowledge Graphs
+
+Note: 
+https://arxiv.org/pdf/2605.22811v1
+https://aclanthology.org/2021.naacl-main.364/
+
+Thành viên:
+- Trịnh Hạnh - MSSV: 21127040
+- Nguyễn Thanh Nguyên - MSSV: 24127468

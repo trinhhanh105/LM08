@@ -1,0 +1,107 @@
+# LM08 — Research on Question Answering Methods over Spatial Knowledge Graphs
+
+Đồ án cuối kỳ môn **Xử lý Ngôn ngữ Tự nhiên (NLP)** — Mã đề tài **LM08**.
+
+- **Thành viên nhóm:**
+  - Trịnh Hạnh — MSSV: `21127040`
+  - Nguyễn Thanh Nguyên — MSSV: `24127468`
+- **Tài liệu yêu cầu từ giảng viên:** [LM-code_requirements.pdf](LM-code_requirements.pdf)
+- **Tài liệu tham khảo khởi đầu:**
+  - [GS-QA: A Benchmark for Geospatial Question Answering (arXiv:2605.22811v1, 2026)](https://arxiv.org/pdf/2605.22811v1) — Repo gốc: https://github.com/MajidSas/GS-QA
+  - [SPARTQA: A Textual Question Answering Benchmark for Spatial Reasoning (NAACL 2021)](https://aclanthology.org/2021.naacl-main.364/)
+
+---
+
+## 1. Hướng dẫn đọc nhanh cho thành viên cùng nhóm
+
+Nếu bạn mới mở repo này lần đầu, hãy đọc các tài liệu trong thư mục `docs/` theo đúng thứ tự **0 → 3** để nắm toàn bộ bức tranh đồ án trong ~15 phút:
+
+| Thứ tự | Tài liệu | Nội dung chính |
+| :---: | :--- | :--- |
+| **0** | [docs/00_project_plan.md](docs/00_project_plan.md) | **Kế hoạch tổng thể 2 giai đoạn** (Seminar 1–2 tuần & Báo cáo ACL Short Paper 4 trang), so sánh 3 hướng tiếp cận, stack 100% miễn phí, phân vai 2 thành viên & quản trị rủi ro. |
+| **1** | [docs/01_literature_and_scope.md](docs/01_literature_and_scope.md) | **Phạm vi bài toán & Tổng hợp tài liệu:** Mô tả bài toán độc lập (Input/Output/Scope/Ví dụ), phân tích GS-QA, SPARTQA, WorldKG/YAGO2geo/GeoQA2, bảng so sánh 3 hướng và 3 phương án phương pháp dự kiến. |
+| **2** | [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md) | **Dàn ý chi tiết 19 slide Seminar** (≤ 20 slide theo đúng quy định), khớp 1–1 với 9 mục yêu cầu, gợi ý sơ đồ từng slide & 5 câu hỏi phản biện dự phòng. |
+| **3** | [docs/03_gsqa_dataset_analysis.md](docs/03_gsqa_dataset_analysis.md) | **Phân tích dữ liệu & số liệu thật của GS-QA:** Toàn bộ 28 templates (`T1`–`T28`), công thức độ đo, bảng điểm 9 baseline gốc và bảng phân tích lỗi SQL (`sql_error_summary.csv`). |
+
+---
+
+## 2. Tóm tắt các quyết định đã chốt & Tiến độ hiện tại
+
+### Các quyết định chính
+1. **Hướng bài toán chính (Đã chốt):** **Hướng 1 — Geospatial Knowledge Graph QA (Geospatial KGQA)** trên 100% tài nguyên miễn phí.
+   - *Lưu ý:* **Hướng 2 (SPARTQA)** và **Hướng 3 (GeoSPARQL / YAGO2geo)** vẫn được bảo lưu đầy đủ trong tài liệu để so sánh trong *Related Work* và dự phòng chuyển hướng sau Seminar nếu cần.
+2. **Phương pháp cụ thể trong Hướng 1 (Chưa khóa cứng — trạng thái *Dự kiến*):** Ưu tiên #1 là **Neuro-Symbolic Spatial KGQA** (LLM phân rã kế hoạch JSON + Entity Grounding tiếng Việt + bộ tính toán hình học Python tất định), giữ dự phòng *Agentic Tool-Calling* và *Hybrid Text-to-SQL + Self-Correction*.
+3. **Dữ liệu mở rộng lấy điểm cộng Việt Nam / Tiếng Việt (`VN-SpatialKGQA`):** Triển khai **TP. Hồ Chí Minh trước**, thiết kế mô-đun theo `REGION_CONFIGS` để mở rộng sang Hà Nội và các tỉnh/thành khác sau.
+
+### Những gì đã hoàn thành
+- [x] Phân tích toàn bộ yêu cầu từ [LM-code_requirements.pdf](LM-code_requirements.pdf) và lập kế hoạch 2 giai đoạn ([docs/00_project_plan.md](docs/00_project_plan.md)).
+- [x] Khảo sát trực tiếp repo chính thức `MajidSas/GS-QA` (2.800 câu hỏi, 28 templates, 9 baselines, bảng lỗi SQL) → [docs/03_gsqa_dataset_analysis.md](docs/03_gsqa_dataset_analysis.md).
+- [x] Soạn dàn ý chi tiết **19 slide Seminar** → [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md).
+- [x] Xây dựng engine hình học thuần Python (Point, LineString, Polygon — **không cần cài thư viện ngoài**): [src/data/spatial_geom.py](src/data/spatial_geom.py).
+- [x] Thu thập & xây dựng **Spatial KG đa hình học TP. Hồ Chí Minh** từ Wikidata SPARQL + OSM Nominatim (`polygon_geojson=1`) + Wikipedia tiếng Việt:
+  - **135 thực thể thật:** `112` POI (`29` bệnh viện, `22` đại học, `9` bảo tàng, `16` công viên, `36` địa danh gồm Landmark 81, BV Đa khoa Sài Gòn, Nhà hát TP.HCM, Chợ Bến Thành, Dinh Độc Lập...), `13` Polygon quận nội thành thật (diện tích khớp thực tế), `10` LineString (`4` sông/kênh + `6` trục đường lớn).
+  - **1.610 cạnh quan hệ không gian:** `within = 101`, `intersects = 21`, `near (≤ 1.5 km) = 1.488`.
+  - File dữ liệu: [data/vn_spatial_kg/hcmc_spatial_kg.json](data/vn_spatial_kg/hcmc_spatial_kg.json) và [data/vn_spatial_kg/hcmc_kg_stats.json](data/vn_spatial_kg/hcmc_kg_stats.json).
+- [x] Sinh tập benchmark **`VN-SpatialKGQA v1`** gồm **226 cặp hỏi–đáp tiếng Việt** trên **16 loại vị từ không gian & đa nguồn**, đã chia phân tầng `dev` (57 câu) / `test` (169 câu):
+  - Toàn bộ: [data/vn_spatial_kg/vn_hcmc_qa_v1.json](data/vn_spatial_kg/vn_hcmc_qa_v1.json)
+  - Dev / Test: [vn_hcmc_qa_v1_dev.json](data/vn_spatial_kg/vn_hcmc_qa_v1_dev.json) | [vn_hcmc_qa_v1_test.json](data/vn_spatial_kg/vn_hcmc_qa_v1_test.json)
+
+### Việc cần 2 thành viên phối hợp tiếp theo
+- [ ] Thống nhất phân chia **Vai A (Dữ liệu, Spatial KG & Đánh giá)** và **Vai B (Mô hình, Pipeline & Phân tích)** (xem chi tiết ở [docs/00_project_plan.md](docs/00_project_plan.md)).
+- [ ] Làm sạch thủ công & kiểm duyệt chéo các câu hỏi nhiễu trong `VN-SpatialKGQA v1`.
+- [ ] Thiết kế bộ **19 slide Seminar** (≤ 20 slide) theo [docs/02_seminar_slide_outline.md](docs/02_seminar_slide_outline.md) và tập thuyết trình.
+- [ ] *(Giai đoạn 2 — sau Seminar)* Cài đặt 3 baseline + phương pháp đề xuất trong `src/models/`, đánh giá & phân tích lỗi trong `src/eval/`, viết báo cáo **ACL Short Paper 4 trang tiếng Anh** trong `report/`.
+
+---
+
+## 3. Cấu trúc thư mục
+
+```text
+LM08/
+├── README.md                              # Trang tổng quan & hướng dẫn đọc repo
+├── info.txt                               # Thông tin đề tài & 2 thành viên
+├── LM-code_requirements.pdf               # Yêu cầu chính thức từ giảng viên
+├── docs/
+│   ├── 00_project_plan.md                 # Kế hoạch tổng thể 2 giai đoạn & phân vai
+│   ├── 01_literature_and_scope.md         # Mô tả bài toán, phạm vi & tổng hợp tài liệu
+│   ├── 02_seminar_slide_outline.md        # Dàn ý chi tiết 19 slide Seminar + Q&A
+│   └── 03_gsqa_dataset_analysis.md        # Phân tích thật 28 templates & 9 baselines GS-QA
+├── data/
+│   ├── gsqa/                              # (Tùy chọn) Clone repo GS-QA về data/gsqa/repo
+│   └── vn_spatial_kg/
+│       ├── hcmc_spatial_kg.json           # Spatial KG TP.HCM (135 thực thể, 1.610 cạnh)
+│       ├── hcmc_kg_stats.json             # Thống kê Spatial KG TP.HCM
+│       ├── vn_hcmc_qa_v1.json             # 226 cặp QA tiếng Việt (16 nhóm vị từ)
+│       ├── vn_hcmc_qa_v1_dev.json         # Tập dev (57 câu)
+│       ├── vn_hcmc_qa_v1_test.json        # Tập test (169 câu)
+│       ├── hcmc_mini_kg.json              # Bản prototype mini ban đầu (18 thực thể)
+│       └── hcmc_mini_qa.json              # 5 câu QA mẫu đầu tiên
+├── src/
+│   ├── data/
+│   │   ├── spatial_geom.py                # Engine hình học thuần Python (Point/Line/Polygon)
+│   │   ├── build_hcmc_spatial_kg.py       # Crawler Wikidata + OSM Nominatim + Wikipedia VI
+│   │   ├── generate_vn_qa.py              # Bộ sinh câu hỏi VN-SpatialKGQA v1 (dev/test)
+│   │   └── build_hcmc_mini_kg.py          # Script prototype mini ban đầu (Overpass API)
+│   ├── models/                            # (Giai đoạn 2) Baselines & Proposed Method
+│   └── eval/                              # (Giai đoạn 2) Metrics & Error Analysis
+├── notebooks/                             # Notebook khám phá dữ liệu & thực nghiệm
+├── slides/                                # Slide Seminar (≤ 20 slide) & sơ đồ minh họa
+└── report/                                # Báo cáo cuối kỳ ACL Short Paper (≤ 4 trang)
+```
+
+---
+
+## 4. Hướng dẫn chạy lại trên máy cục bộ
+
+Các script dữ liệu hiện tại chỉ dùng **Python 3.10+ chuẩn** (chưa cần cài thêm package ngoài):
+
+```bash
+# 1. Tái sinh lại tập VN-SpatialKGQA v1 (dev/test) từ Spatial KG có sẵn (< 1 giây)
+python src/data/generate_vn_qa.py
+
+# 2. (Tùy chọn) Thu thập lại Spatial KG TP.HCM từ Wikidata + OSM Nominatim + Wikipedia VI (~2 phút, tự lưu cache)
+python src/data/build_hcmc_spatial_kg.py
+
+# 3. (Tùy chọn) Clone benchmark gốc GS-QA để đối chiếu cục bộ (đã đưa vào .gitignore)
+git clone --depth 1 https://github.com/MajidSas/GS-QA.git data/gsqa/repo
+```

@@ -1,0 +1,1941 @@
+{
+  "metadata": {
+    "region_id": "vn_hcmc",
+    "region_name_vi": "Thành phố Hồ Chí Minh",
+    "region_name_en": "Ho Chi Minh City",
+    "bbox": [
+      10.745,
+      106.65,
+      10.81,
+      106.725
+    ],
+    "num_nodes": 18,
+    "num_edges": 150,
+    "near_threshold_km": 1.5,
+    "sources": [
+      "OpenStreetMap (Overpass API)",
+      "Wikidata API",
+      "Wikipedia tiếng Việt REST API"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "hcmc:ben_thanh",
+      "name": "Chợ Bến Thành",
+      "name_en": "Ben Thanh Market",
+      "aliases": [
+        "Chợ Bến Thành",
+        "Ben Thanh Market"
+      ],
+      "category": "landmark",
+      "osm_type": "way",
+      "osm_id": 39514795,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.772571,
+        "lon": 106.698017,
+        "wkt": "POINT (106.698017 10.772571)"
+      },
+      "osm_tags": {
+        "amenity": "marketplace",
+        "tourism": "attraction",
+        "building": "retail",
+        "addr:street": "Công trường Quách Thị Trang",
+        "website": "https://benthanhmarket.vn/"
+      },
+      "wikidata_id": "Q3232879",
+      "wikipedia_tag": "en:Bến Thành Market",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "chợ tại Thành phố Hồ Chí Minh",
+        "wikipedia_vi_title": "Chợ Bến Thành",
+        "wikipedia_summary_vi": "Chợ Bến Thành là một ngôi chợ nằm tại phường Bến Thành, Thành phố Hồ Chí Minh. Chợ được khởi công xây dựng từ năm 1912, hình ảnh đồng hồ ở cửa nam của ngôi chợ này được xem là biểu tượng không chính thức của Thành phố Hồ Chí Minh."
+      }
+    },
+    {
+      "id": "hcmc:dinh_doc_lap",
+      "name": "Dinh Độc Lập",
+      "name_en": "Independence Palace",
+      "aliases": [
+        "Dinh Độc Lập",
+        "Hội trường Thống Nhất",
+        "Independence Palace"
+      ],
+      "category": "landmark",
+      "osm_type": "way",
+      "osm_id": 39598493,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.777017,
+        "lon": 106.695403,
+        "wkt": "POINT (106.695403 10.777017)"
+      },
+      "osm_tags": {
+        "tourism": "attraction",
+        "historic": "building",
+        "building": "palace",
+        "addr:street": "Nam Kỳ Khởi Nghĩa",
+        "addr:district": "Bến Thành"
+      },
+      "wikidata_id": "Q933384",
+      "wikipedia_tag": "vi:Dinh Độc Lập",
+      "semantic_attributes": {
+        "inception_year": 1955,
+        "wikidata_description_vi": "di tích lịch sử tại Việt Nam, từng là nơi ở của Tổng thống Việt Nam Cộng hòa",
+        "wikipedia_vi_title": "Dinh Độc Lập",
+        "wikipedia_summary_vi": "Dinh Độc Lập là một tòa dinh thự tại Thành phố Hồ Chí Minh, từng là nơi ở và làm việc của Tổng thống Việt Nam Cộng hòa trước Sự kiện 30 tháng 4 năm 1975. Hiện nay, Dinh Độc Lập đã được Chính phủ Việt Nam xếp hạng là di tích quốc gia đặc biệt. Cơ quan quản lý di tích văn hóa Dinh Độc Lập có tên là Hội trường Thống Nhất thuộc Văn phòng Chính phủ."
+      }
+    },
+    {
+      "id": "hcmc:nha_tho_duc_ba",
+      "name": "Nhà thờ Đức Bà Sài Gòn",
+      "name_en": "Saigon Notre Dame Cathedral",
+      "aliases": [
+        "Nhà thờ Đức Bà",
+        "Nhà thờ Đức Bà Sài Gòn"
+      ],
+      "category": "landmark",
+      "osm_type": "way",
+      "osm_id": 801950766,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.779735,
+        "lon": 106.699054,
+        "wkt": "POINT (106.699054 10.779735)"
+      },
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "historic": "heritage",
+        "building": "church",
+        "addr:street": "Công trường Công xã Paris",
+        "addr:district": "Quận 1"
+      },
+      "wikidata_id": "Q428129",
+      "wikipedia_tag": "vi:Nhà thờ chính tòa Đức Bà Sài Gòn",
+      "semantic_attributes": {
+        "inception_year": 1880,
+        "wikidata_description_vi": "Nhà thờ Chính tòa của Tổng giáo phận Thành phố Hồ Chí Minh (Sài Gòn)",
+        "wikipedia_vi_title": "Nhà thờ chính tòa Đức Bà Sài Gòn",
+        "wikipedia_summary_vi": "Nhà thờ Chánh tòa Đức Bà Sài Gòn, thường được gọi tắt là Nhà thờ Đức Bà, là nhà thờ chính tòa của Tổng giáo phận Sài Gòn."
+      }
+    },
+    {
+      "id": "hcmc:buu_dien_trung_tam",
+      "name": "Bưu điện Trung tâm Sài Gòn",
+      "name_en": "Saigon Central Post Office",
+      "aliases": [
+        "Bưu điện Trung tâm Sài Gòn",
+        "Bưu điện TP.HCM"
+      ],
+      "category": "landmark",
+      "osm_type": "way",
+      "osm_id": 39514793,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.779981,
+        "lon": 106.700021,
+        "wkt": "POINT (106.700021 10.779981)"
+      },
+      "osm_tags": {
+        "amenity": "post_office",
+        "tourism": "attraction",
+        "historic": "heritage",
+        "building": "yes",
+        "addr:street": "Công trường Công xã Paris"
+      },
+      "wikidata_id": "Q2227270",
+      "wikipedia_tag": "en:Saigon Central Post Office",
+      "semantic_attributes": {
+        "inception_year": 1891,
+        "wikidata_description_vi": "",
+        "wikipedia_vi_title": "Bưu điện Sài Gòn",
+        "wikipedia_summary_vi": "Bưu điện Trung tâm Sài Gòn, còn gọi là Tòa nhà Bưu điện Thành phố Hồ Chí Minh, là một trong những công trình kiến trúc tiêu biểu tại Thành phố Hồ Chí Minh, tọa lạc tại số 2, Công trường Công xã Paris, phường Sài Gòn. Đây là tòa nhà được người Pháp xây dựng trong khoảng năm 1886–1891 với phong cách chiết trung theo đồ án thiết kế của kiến trúc sư Marie-Alfred"
+      }
+    },
+    {
+      "id": "hcmc:bao_tang_chung_tich",
+      "name": "Bảo tàng Chứng tích Chiến tranh",
+      "name_en": "War Remnants Museum",
+      "aliases": [
+        "Bảo tàng Chứng tích Chiến tranh"
+      ],
+      "category": "museum",
+      "osm_type": "way",
+      "osm_id": 186249226,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.779379,
+        "lon": 106.692192,
+        "wkt": "POINT (106.692192 10.779379)"
+      },
+      "osm_tags": {
+        "tourism": "museum",
+        "addr:street": "Võ Văn Tần",
+        "website": "https://www.baotangchungtichchientranh.vn/contact.html"
+      },
+      "wikidata_id": "Q703871",
+      "wikipedia_tag": "en:War Remnants Museum",
+      "semantic_attributes": {
+        "inception_year": 1975,
+        "wikidata_description_vi": "bảo tàng chiến tranh ở Thành phố Hồ Chí Minh, Việt Nam",
+        "wikipedia_vi_title": "Bảo tàng Chứng tích chiến tranh",
+        "wikipedia_summary_vi": "Bảo tàng Chứng tích Chiến tranh là một bảo tàng vì hòa bình ở số 28 đường Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh. Bảo tàng Chứng tích Chiến tranh trực thuộc Sở Văn hóa và Thể thao Thành phố Hồ Chí Minh, là thành viên của hệ thống Bảo tàng vì hòa bình thế giới và Hội đồng các bảo tàng thế giới (ICOM). Bảo tàng Chứng tích Chiến tranh là Bảo tàng ch"
+      }
+    },
+    {
+      "id": "hcmc:bao_tang_lich_su",
+      "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "name_en": "History Museum of Ho Chi Minh City",
+      "aliases": [
+        "Bảo tàng Lịch sử TP.HCM",
+        "Bảo tàng Lịch sử Thành phố Hồ Chí Minh"
+      ],
+      "category": "museum",
+      "osm_type": "relation",
+      "osm_id": 17758150,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.787962,
+        "lon": 106.704918,
+        "wkt": "POINT (106.704918 10.787962)"
+      },
+      "osm_tags": {
+        "tourism": "museum",
+        "building": "yes",
+        "addr:street": "Nguyễn Bỉnh Khiêm",
+        "website": "http://www.baotanglichsutphcm.com.vn/en-US/sightseeing/policy"
+      },
+      "wikidata_id": "Q6941045",
+      "wikipedia_tag": "vi:Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+      "semantic_attributes": {
+        "inception_year": 1929,
+        "wikidata_description_vi": "bảo tàng lịch sử ở Thành phố Hồ Chí Minh, Việt Nam",
+        "wikipedia_vi_title": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "wikipedia_summary_vi": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh tọa lạc tại số 2 đường Nguyễn Bỉnh Khiêm, phường Sài Gòn, trong khuôn viên Thảo Cầm Viên Sài Gòn. Đây là nơi bảo tồn và trưng bày hàng chục ngàn hiện vật quý được sưu tầm trong và ngoài nước Việt Nam."
+      }
+    },
+    {
+      "id": "hcmc:bao_tang_my_thuat",
+      "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+      "name_en": "Ho Chi Minh City Fine Arts Museum",
+      "aliases": [
+        "Bảo tàng Mỹ thuật TP.HCM",
+        "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
+      ],
+      "category": "museum",
+      "osm_type": "way",
+      "osm_id": 802157425,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.769646,
+        "lon": 106.699247,
+        "wkt": "POINT (106.699247 10.769646)"
+      },
+      "osm_tags": {
+        "tourism": "museum",
+        "addr:street": "Phó Ðức Chính",
+        "website": "http://baotangmythuattphcm.com.vn"
+      },
+      "wikidata_id": "Q2756351",
+      "wikipedia_tag": "en:Ho Chi Minh City Museum of Fine Arts",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "",
+        "wikipedia_vi_title": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+        "wikipedia_summary_vi": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh tọa lạc tại số 97 Phó Đức Chính, phường Bến Thành, Thành phố Hồ Chí Minh, Việt Nam; được thành lập năm 1987 và đi vào hoạt động năm 1991. Tòa nhà bao gồm 3 tầng, trưng bày các tác phẩm hội họa, điêu khắc, cổ vật có giá trị mỹ thuật cao. Đây là một trong những trung tâm mỹ thuật lớn nhất cả nước."
+      }
+    },
+    {
+      "id": "hcmc:bitexco",
+      "name": "Tháp Tài chính Bitexco",
+      "name_en": "Bitexco Financial Tower",
+      "aliases": [
+        "Bitexco",
+        "Tòa nhà Bitexco",
+        "Bitexco Financial Tower"
+      ],
+      "category": "landmark",
+      "osm_type": "way",
+      "osm_id": 804073951,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.771863,
+        "lon": 106.704463,
+        "wkt": "POINT (106.704463 10.771863)"
+      },
+      "osm_tags": {
+        "building": "commercial",
+        "addr:street": "Hải Triều",
+        "website": "http://www.bitexcofinancialtower.com/"
+      },
+      "wikidata_id": "Q638512",
+      "wikipedia_tag": "en:Bitexco Financial Tower",
+      "semantic_attributes": {
+        "inception_year": 2010,
+        "wikidata_description_vi": "Toà nhà chọc trời tại Thành phố Hồ Chí Minh",
+        "wikipedia_vi_title": "Bitexco Financial Tower",
+        "wikipedia_summary_vi": "Bitexco Financial Tower hay Tháp Tài chính Bitexco là một tòa nhà chọc trời được xây dựng tại phường Sài Gòn, Thành phố Hồ Chí Minh. Tòa nhà được xây dựng trên diện tích gần 6.100 m². Tổng vốn đầu tư ước tính khoảng 220 triệu USD, được tập đoàn Bitexco Group có trụ sở tại Hà Nội đầu tư xây dựng."
+      }
+    },
+    {
+      "id": "hcmc:bv_tu_du",
+      "name": "Bệnh viện Từ Dũ",
+      "name_en": "",
+      "aliases": [
+        "Bệnh viện Từ Dũ",
+        "BV Từ Dũ"
+      ],
+      "category": "hospital",
+      "osm_type": "way",
+      "osm_id": 263453587,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.768894,
+        "lon": 106.68601,
+        "wkt": "POINT (106.686010 10.768894)"
+      },
+      "osm_tags": {
+        "amenity": "hospital",
+        "addr:street": "Cống Quỳnh"
+      },
+      "wikidata_id": "Q10743511",
+      "wikipedia_tag": "vi:Bệnh viện Từ Dũ",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "",
+        "wikipedia_vi_title": "Bệnh viện Từ Dũ",
+        "wikipedia_summary_vi": "Bệnh viện Từ Dũ là một bệnh viện phụ sản ở Thành phố Hồ Chí Minh, Việt Nam. Với hơn 100 năm làm việc và phát triển, Bệnh viện Từ Dũ là nơi ra đời của rất nhiều thế hệ em bé sinh ra ở tại Thành phố Hồ Chí Minh. Bệnh viện Từ Dũ cũng là một trong bệnh viện hàng đầu ở Việt Nam trong vấn đề về hiếm muộn và thụ tinh nhân tạo. Hiện nay, bác sĩ Trần Ngọc Hải là Giám"
+      }
+    },
+    {
+      "id": "hcmc:bv_cho_ray",
+      "name": "Bệnh viện Chợ Rẫy",
+      "name_en": "",
+      "aliases": [
+        "Bệnh viện Chợ Rẫy",
+        "BV Chợ Rẫy"
+      ],
+      "category": "hospital",
+      "osm_type": "way",
+      "osm_id": 463034285,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.75695,
+        "lon": 106.659733,
+        "wkt": "POINT (106.659733 10.756950)"
+      },
+      "osm_tags": {
+        "amenity": "hospital",
+        "addr:street": "Nguyễn Chí Thanh"
+      },
+      "wikidata_id": "Q5103381",
+      "wikipedia_tag": "vi:Bệnh viện Chợ Rẫy",
+      "semantic_attributes": {
+        "inception_year": 1900,
+        "wikidata_description_vi": "bệnh viện ở Thành phố Hồ Chí Minh, Việt Nam",
+        "wikipedia_vi_title": "Bệnh viện Chợ Rẫy",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:bv_nhi_dong_2",
+      "name": "Bệnh viện Nhi đồng 2",
+      "name_en": "Children's Hospital No 2",
+      "aliases": [
+        "Bệnh viện Nhi đồng 2",
+        "BV Nhi đồng 2"
+      ],
+      "category": "hospital",
+      "osm_type": "way",
+      "osm_id": 187895176,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.781429,
+        "lon": 106.702821,
+        "wkt": "POINT (106.702821 10.781429)"
+      },
+      "osm_tags": {
+        "amenity": "hospital",
+        "addr:street": "Lý Tự Trọng",
+        "website": "http://www.benhviennhi.org.vn"
+      },
+      "wikidata_id": "Q30293454",
+      "wikipedia_tag": "vi:Bệnh viện Nhi đồng 2",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "bệnh viện Nhi trực thuộc Sở Y tế Thành phố Hồ Chí Minh",
+        "wikipedia_vi_title": "Bệnh viện Nhi đồng 2",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:dh_khtn",
+      "name": "Trường Đại học Khoa học Tự nhiên - ĐHQG Thành phố Hồ Chí Minh - Cơ sở 1",
+      "name_en": "Ho Chi Minh City University of Sciences - Campus 1",
+      "aliases": [
+        "ĐH Khoa học Tự nhiên TP.HCM",
+        "HCMUS",
+        "Trường ĐH KHTN",
+        "Trường Đại học Khoa học Tự nhiên - ĐHQG Thành phố Hồ Chí Minh - Cơ sở 1"
+      ],
+      "category": "university",
+      "osm_type": "way",
+      "osm_id": 140703186,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.762627,
+        "lon": 106.681974,
+        "wkt": "POINT (106.681974 10.762627)"
+      },
+      "osm_tags": {
+        "amenity": "university",
+        "addr:street": "Nguyễn Văn Cừ"
+      },
+      "wikidata_id": "Q5873997",
+      "wikipedia_tag": "vi:Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "semantic_attributes": {
+        "inception_year": 1942,
+        "wikidata_description_vi": "trường đại học công lập tại Thành phố Hồ Chí Minh, Việt Nam",
+        "wikipedia_vi_title": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:dh_khxhnv",
+      "name": "Trường Đại học Khoa học xã hội và Nhân văn",
+      "name_en": "University of Social Sciences and Humanities - HCMC",
+      "aliases": [
+        "ĐH KHXH&NV TP.HCM",
+        "USSH",
+        "Trường Đại học Khoa học xã hội và Nhân văn"
+      ],
+      "category": "university",
+      "osm_type": "way",
+      "osm_id": 165420599,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.786026,
+        "lon": 106.703178,
+        "wkt": "POINT (106.703178 10.786026)"
+      },
+      "osm_tags": {
+        "amenity": "university",
+        "addr:street": "Đinh Tiên Hoàng"
+      },
+      "wikidata_id": "",
+      "wikipedia_tag": "",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "",
+        "wikipedia_vi_title": "",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:dh_bach_khoa",
+      "name": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "name_en": "",
+      "aliases": [
+        "ĐH Bách khoa TP.HCM",
+        "HCMUT",
+        "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh"
+      ],
+      "category": "university",
+      "osm_type": "way",
+      "osm_id": 237665212,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.773424,
+        "lon": 106.659661,
+        "wkt": "POINT (106.659661 10.773424)"
+      },
+      "osm_tags": {
+        "amenity": "university",
+        "addr:street": "Lý Thường Kiệt"
+      },
+      "wikidata_id": "Q3101701",
+      "wikipedia_tag": "vi:Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+      "semantic_attributes": {
+        "inception_year": 1957,
+        "wikidata_description_vi": "trường đại học chuyên ngành kỹ thuật đầu ngành tại Việt Nam",
+        "wikipedia_vi_title": "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:dh_kinh_te",
+      "name": "Trường Đại học Kinh tế Thành phố Hồ Chí Minh - cơ sở A",
+      "name_en": "University of Economics Ho Chi Minh City - Campus A",
+      "aliases": [
+        "UEH",
+        "ĐH Kinh tế TP.HCM",
+        "Đại học Kinh tế Thành phố Hồ Chí Minh - Cơ sở A"
+      ],
+      "category": "university",
+      "osm_type": "way",
+      "osm_id": 263170654,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.783026,
+        "lon": 106.694872,
+        "wkt": "POINT (106.694872 10.783026)"
+      },
+      "osm_tags": {
+        "amenity": "university",
+        "addr:street": "Nguyễn Ðình Chiểu"
+      },
+      "wikidata_id": "Q2562140",
+      "wikipedia_tag": "vi:Trường Đại học Kinh tế Thành phố Hồ Chí Minh",
+      "semantic_attributes": {
+        "inception_year": 1976,
+        "wikidata_description_vi": "đại học công lập tại Việt Nam",
+        "wikipedia_vi_title": "Đại học Kinh tế Thành phố Hồ Chí Minh",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:cv_tao_dan",
+      "name": "Công viên Tao Đàn",
+      "name_en": "Tao Dan Park",
+      "aliases": [
+        "Công viên Tao Đàn",
+        "CV Tao Đàn"
+      ],
+      "category": "park",
+      "osm_type": "way",
+      "osm_id": 500888743,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.774507,
+        "lon": 106.692653,
+        "wkt": "POINT (106.692653 10.774507)"
+      },
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "wikidata_id": "Q10752055",
+      "wikipedia_tag": "en:Tao Đàn Park",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "",
+        "wikipedia_vi_title": "Công viên Tao Đàn",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:thao_cam_vien",
+      "name": "Thảo Cầm Viên Sài Gòn",
+      "name_en": "Saigon Zoo and Botanical Gardens",
+      "aliases": [
+        "Thảo Cầm Viên",
+        "Thảo Cầm Viên Sài Gòn"
+      ],
+      "category": "park",
+      "osm_type": "way",
+      "osm_id": 32735038,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.787808,
+        "lon": 106.706457,
+        "wkt": "POINT (106.706457 10.787808)"
+      },
+      "osm_tags": {
+        "leisure": "park",
+        "addr:street": "Nguyễn Bỉnh Khiêm",
+        "addr:district": "Quận 1",
+        "website": "https://www.saigonzoo.net/"
+      },
+      "wikidata_id": "Q3162430",
+      "wikipedia_tag": "vi:Thảo Cầm Viên Sài Gòn",
+      "semantic_attributes": {
+        "inception_year": 1865,
+        "wikidata_description_vi": "vườn thú, vườn bách thảo lớn nhất Việt Nam",
+        "wikipedia_vi_title": "Thảo Cầm Viên Sài Gòn",
+        "wikipedia_summary_vi": ""
+      }
+    },
+    {
+      "id": "hcmc:cv_23_9",
+      "name": "Công viên 23 tháng 9",
+      "name_en": "September 23 Park",
+      "aliases": [
+        "Công viên 23/9",
+        "Công viên 23 tháng 9"
+      ],
+      "category": "park",
+      "osm_type": "relation",
+      "osm_id": 14939719,
+      "geometry": {
+        "type": "Point",
+        "lat": 10.769568,
+        "lon": 106.693941,
+        "wkt": "POINT (106.693941 10.769568)"
+      },
+      "osm_tags": {
+        "leisure": "park",
+        "addr:district": "District 1"
+      },
+      "wikidata_id": "Q10752046",
+      "wikipedia_tag": "vi:Công viên 23 tháng 9",
+      "semantic_attributes": {
+        "inception_year": null,
+        "wikidata_description_vi": "Công viên ở trung tâm Thành phố Hồ Chí Minh, Việt Nam",
+        "wikipedia_vi_title": "Công viên 23 tháng 9",
+        "wikipedia_summary_vi": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.571,
+      "bearing_deg": 330.0,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.805,
+      "bearing_deg": 8.1,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.853,
+      "bearing_deg": 14.9,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.989,
+      "bearing_deg": 320.0,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 0.352,
+      "bearing_deg": 157.6,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 0.709,
+      "bearing_deg": 96.4,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 1.374,
+      "bearing_deg": 252.7,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 1.116,
+      "bearing_deg": 28.0,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 1.212,
+      "bearing_deg": 343.5,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.624,
+      "bearing_deg": 290.2,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:ben_thanh",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 0.557,
+      "bearing_deg": 233.1,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.571,
+      "bearing_deg": 150.0,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.5,
+      "bearing_deg": 52.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.603,
+      "bearing_deg": 56.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.438,
+      "bearing_deg": 306.8,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 0.921,
+      "bearing_deg": 152.9,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.144,
+      "bearing_deg": 120.1,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 1.367,
+      "bearing_deg": 228.6,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.947,
+      "bearing_deg": 58.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 1.313,
+      "bearing_deg": 40.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.671,
+      "bearing_deg": 355.0,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.41,
+      "bearing_deg": 227.1,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dinh_doc_lap",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 0.844,
+      "bearing_deg": 190.9,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.805,
+      "bearing_deg": 188.1,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.5,
+      "bearing_deg": 232.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.109,
+      "bearing_deg": 75.5,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.751,
+      "bearing_deg": 267.0,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 1.117,
+      "bearing_deg": 35.0,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 1.122,
+      "bearing_deg": 178.9,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.056,
+      "bearing_deg": 146.0,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.453,
+      "bearing_deg": 65.4,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.832,
+      "bearing_deg": 32.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.585,
+      "bearing_deg": 308.7,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.909,
+      "bearing_deg": 230.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 1.208,
+      "bearing_deg": 42.0,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:nha_tho_duc_ba",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 1.261,
+      "bearing_deg": 206.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.853,
+      "bearing_deg": 194.9,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.603,
+      "bearing_deg": 236.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.109,
+      "bearing_deg": 255.5,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.858,
+      "bearing_deg": 265.5,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 1.036,
+      "bearing_deg": 31.1,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 1.152,
+      "bearing_deg": 184.2,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.025,
+      "bearing_deg": 151.7,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.346,
+      "bearing_deg": 62.2,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.755,
+      "bearing_deg": 27.2,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.656,
+      "bearing_deg": 301.0,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 1.009,
+      "bearing_deg": 232.9,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 1.119,
+      "bearing_deg": 38.9,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:buu_dien_trung_tam",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 1.335,
+      "bearing_deg": 209.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.989,
+      "bearing_deg": 140.0,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.438,
+      "bearing_deg": 126.8,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.751,
+      "bearing_deg": 87.0,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.858,
+      "bearing_deg": 85.5,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 1.329,
+      "bearing_deg": 144.5,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 1.347,
+      "bearing_deg": 210.1,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 1.183,
+      "bearing_deg": 78.9,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 1.409,
+      "bearing_deg": 58.4,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.5,
+      "bearing_deg": 35.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.544,
+      "bearing_deg": 174.7,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:bao_tang_chung_tich",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 1.108,
+      "bearing_deg": 170.1,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 1.117,
+      "bearing_deg": 215.0,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.036,
+      "bearing_deg": 211.1,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.762,
+      "bearing_deg": 197.5,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.287,
+      "bearing_deg": 221.4,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 1.227,
+      "bearing_deg": 243.4,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bao_tang_lich_su",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 0.169,
+      "bearing_deg": 95.8,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.352,
+      "bearing_deg": 337.6,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.921,
+      "bearing_deg": 332.9,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 1.122,
+      "bearing_deg": 358.9,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.152,
+      "bearing_deg": 4.2,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 1.329,
+      "bearing_deg": 324.5,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 0.621,
+      "bearing_deg": 66.6,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 1.448,
+      "bearing_deg": 266.7,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 1.367,
+      "bearing_deg": 16.6,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.901,
+      "bearing_deg": 306.9,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bao_tang_my_thuat",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 0.58,
+      "bearing_deg": 269.1,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.709,
+      "bearing_deg": 276.4,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 1.144,
+      "bearing_deg": 300.1,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 1.056,
+      "bearing_deg": 326.0,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.025,
+      "bearing_deg": 331.7,
+      "direction_vi": "Tây Bắc",
+      "direction_en": "northwest"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 0.621,
+      "bearing_deg": 246.6,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 1.079,
+      "bearing_deg": 350.4,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 1.323,
+      "bearing_deg": 282.8,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bitexco",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 1.177,
+      "bearing_deg": 257.5,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 1.374,
+      "bearing_deg": 72.7,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 1.367,
+      "bearing_deg": 48.6,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 1.347,
+      "bearing_deg": 30.1,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 1.448,
+      "bearing_deg": 86.7,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:dh_khtn",
+      "relation": "near",
+      "distance_km": 0.825,
+      "bearing_deg": 212.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.957,
+      "bearing_deg": 49.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:bv_tu_du",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 0.87,
+      "bearing_deg": 85.1,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 1.116,
+      "bearing_deg": 208.0,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.947,
+      "bearing_deg": 238.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.453,
+      "bearing_deg": 245.4,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.346,
+      "bearing_deg": 242.2,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 1.183,
+      "bearing_deg": 258.9,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 0.762,
+      "bearing_deg": 17.5,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 1.367,
+      "bearing_deg": 196.6,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.079,
+      "bearing_deg": 170.4,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.513,
+      "bearing_deg": 4.4,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.886,
+      "bearing_deg": 281.6,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 1.351,
+      "bearing_deg": 235.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:bv_nhi_dong_2",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 0.813,
+      "bearing_deg": 29.2,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_khtn",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 0.825,
+      "bearing_deg": 32.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 1.313,
+      "bearing_deg": 220.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.832,
+      "bearing_deg": 212.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.755,
+      "bearing_deg": 207.2,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 1.409,
+      "bearing_deg": 238.4,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 0.287,
+      "bearing_deg": 41.4,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.513,
+      "bearing_deg": 184.4,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.967,
+      "bearing_deg": 249.8,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:dh_khxhnv",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 0.409,
+      "bearing_deg": 61.0,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 1.212,
+      "bearing_deg": 163.5,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.671,
+      "bearing_deg": 175.0,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.585,
+      "bearing_deg": 128.7,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 0.656,
+      "bearing_deg": 121.0,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.5,
+      "bearing_deg": 215.8,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 1.227,
+      "bearing_deg": 63.4,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.886,
+      "bearing_deg": 101.6,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.967,
+      "bearing_deg": 69.8,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.978,
+      "bearing_deg": 194.4,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:thao_cam_vien",
+      "relation": "near",
+      "distance_km": 1.373,
+      "bearing_deg": 67.2,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:dh_kinh_te",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 1.5,
+      "bearing_deg": 183.9,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.624,
+      "bearing_deg": 110.2,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.41,
+      "bearing_deg": 47.1,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 0.909,
+      "bearing_deg": 50.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.009,
+      "bearing_deg": 52.9,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 0.544,
+      "bearing_deg": 354.7,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 0.901,
+      "bearing_deg": 126.9,
+      "direction_vi": "Đông Nam",
+      "direction_en": "southeast"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.323,
+      "bearing_deg": 102.8,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 0.957,
+      "bearing_deg": 229.3,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 1.351,
+      "bearing_deg": 55.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 0.978,
+      "bearing_deg": 14.4,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:cv_tao_dan",
+      "target": "hcmc:cv_23_9",
+      "relation": "near",
+      "distance_km": 0.567,
+      "bearing_deg": 165.6,
+      "direction_vi": "Nam",
+      "direction_en": "south"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 1.208,
+      "bearing_deg": 222.0,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.119,
+      "bearing_deg": 218.9,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:bao_tang_lich_su",
+      "relation": "near",
+      "distance_km": 0.169,
+      "bearing_deg": 275.8,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:bv_nhi_dong_2",
+      "relation": "near",
+      "distance_km": 0.813,
+      "bearing_deg": 209.2,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:dh_khxhnv",
+      "relation": "near",
+      "distance_km": 0.409,
+      "bearing_deg": 241.0,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:thao_cam_vien",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 1.373,
+      "bearing_deg": 247.2,
+      "direction_vi": "Tây Nam",
+      "direction_en": "southwest"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:ben_thanh",
+      "relation": "near",
+      "distance_km": 0.557,
+      "bearing_deg": 53.1,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:dinh_doc_lap",
+      "relation": "near",
+      "distance_km": 0.844,
+      "bearing_deg": 10.9,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:nha_tho_duc_ba",
+      "relation": "near",
+      "distance_km": 1.261,
+      "bearing_deg": 26.3,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:buu_dien_trung_tam",
+      "relation": "near",
+      "distance_km": 1.335,
+      "bearing_deg": 29.8,
+      "direction_vi": "Đông Bắc",
+      "direction_en": "northeast"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:bao_tang_chung_tich",
+      "relation": "near",
+      "distance_km": 1.108,
+      "bearing_deg": 350.1,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:bao_tang_my_thuat",
+      "relation": "near",
+      "distance_km": 0.58,
+      "bearing_deg": 89.1,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:bitexco",
+      "relation": "near",
+      "distance_km": 1.177,
+      "bearing_deg": 77.5,
+      "direction_vi": "Đông",
+      "direction_en": "east"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:bv_tu_du",
+      "relation": "near",
+      "distance_km": 0.87,
+      "bearing_deg": 265.1,
+      "direction_vi": "Tây",
+      "direction_en": "west"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:dh_kinh_te",
+      "relation": "near",
+      "distance_km": 1.5,
+      "bearing_deg": 3.9,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    },
+    {
+      "source": "hcmc:cv_23_9",
+      "target": "hcmc:cv_tao_dan",
+      "relation": "near",
+      "distance_km": 0.567,
+      "bearing_deg": 345.6,
+      "direction_vi": "Bắc",
+      "direction_en": "north"
+    }
+  ]
+}

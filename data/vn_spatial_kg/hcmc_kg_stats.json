@@ -1,0 +1,27 @@
+{
+  "region_id": "vn_hcmc",
+  "region_name_vi": "Thành phố Hồ Chí Minh",
+  "num_pois": 112,
+  "pois_by_category": {
+    "hospital": 29,
+    "university": 22,
+    "museum": 9,
+    "park": 16,
+    "landmark": 36
+  },
+  "num_regions": 13,
+  "num_lines": 10,
+  "lines_by_category": {
+    "waterway": 4,
+    "road": 6
+  },
+  "num_entities_total": 135,
+  "num_with_wikidata": 112,
+  "num_with_inception_year": 46,
+  "num_with_wiki_summary_vi": 50,
+  "edges_by_relation": {
+    "within": 101,
+    "intersects": 21,
+    "near": 1488
+  }
+}

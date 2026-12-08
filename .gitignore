@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+
+# Third-party reference repository (clone separately if needed)
+data/gsqa/repo/
+
+# Local API response cache (regenerated automatically when running crawler)
+data/vn_spatial_kg/cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
