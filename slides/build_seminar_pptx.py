@@ -309,19 +309,25 @@ def build_deck() -> None:
 
     # 3 KPI cards
     kpis = [
-        ("88% – 98%", "Sai số tương đối (RelErr) của GPT-4o Direct trên khoảng cách, diện tích, chiều dài (GS-QA)", C_CORAL, C_RED_BG),
-        ("49.7% lỗi", "Tỷ lệ truy vấn SQL thất bại trên model 14B (Ministral-3) do ảo giác tên cột & hàm PostGIS", C_AMBER, C_AMBER_BG),
-        ("F1 = 0.15", "Điểm cao nhất (Sonnet 4.6 Text2SQL) trên câu hỏi đa nguồn OSM + Wikipedia (T7)", C_PURPLE, C_PURPLE_BG),
+        ("88% – 98%", "Sai số tương đối (RelErr) của GPT-4o Direct trên khoảng cách, diện tích, chiều dài (GS-QA, 2026)", C_CORAL, C_RED_BG),
+        ("49.7% lỗi", "Tỷ lệ SQL thất bại trên model 14B (Ministral-3) do ảo giác cột & hàm PostGIS (GS-QA, 2026)", C_AMBER, C_AMBER_BG),
+        ("F1 = 0.15", "Điểm cao nhất (Sonnet 4.6 Text2SQL) trên câu hỏi đa nguồn OSM + Wikipedia T7 (GS-QA, 2026)", C_PURPLE, C_PURPLE_BG),
     ]
     for i, (num, desc, col, bgc) in enumerate(kpis):
         xx = 0.55 + i * 4.18
-        add_rect(s2, xx, 1.38, 3.88, 1.55, bgc, line_color=col, line_pt=1.3, rounded=True)
-        add_text_box(s2, xx + 0.15, 1.48, 3.58, 0.55, num, font_size=28, bold=True, color=col)
-        add_text_box(s2, xx + 0.15, 2.06, 3.58, 0.78, desc, font_size=11.5, color=C_TEXT, line_spacing=1.22)
+        add_rect(s2, xx, 1.34, 3.88, 1.48, bgc, line_color=col, line_pt=1.3, rounded=True)
+        add_text_box(s2, xx + 0.15, 1.42, 3.58, 0.52, num, font_size=27, bold=True, color=col)
+        add_text_box(s2, xx + 0.15, 1.98, 3.58, 0.78, desc, font_size=11.0, color=C_TEXT, line_spacing=1.2)
+
+    add_text_box(
+        s2, 0.55, 2.86, 12.23, 0.24,
+        "Nguồn số liệu: Saeedan et al., GS-QA (arXiv:2605.22811v1, 2026) — parsed_eval_by_output_type.csv, name_parsed_scores.csv & sql_error_summary.csv.",
+        font_size=9.2, italic=True, color=C_MUTED,
+    )
 
     # 2 comparison columns below
     add_card(
-        s2, 0.55, 3.20, 5.95, 3.60,
+        s2, 0.55, 3.18, 5.95, 3.68,
         "Hạn chế của LLM & Tìm kiếm truyền thống",
         [
             ("Ảo giác không gian (Spatial Hallucination): ", "LLM không lưu tọa độ chính xác; dễ đoán sai khoảng cách, hướng Đông/Tây hay quan hệ nằm trong quận/huyện."),
@@ -329,11 +335,11 @@ def build_deck() -> None:
             ("Rào cản truy vấn: ", "Người dùng phổ thông không thể tự viết truy vấn PostGIS SQL hay GeoSPARQL phức tạp."),
             ("Thiếu dữ liệu tiếng Việt: ", "Hầu hết benchmark hiện tại (GS-QA, GeoQuestions1089) chỉ có tiếng Anh tại Mỹ/châu Âu."),
         ],
-        accent=C_CORAL, bg_color=C_WHITE, body_size=12.3, space_after=8,
+        accent=C_CORAL, bg_color=C_WHITE, body_size=12.2, space_after=8,
     )
 
     add_card(
-        s2, 6.83, 3.20, 5.95, 3.60,
+        s2, 6.83, 3.18, 5.95, 3.68,
         "Giải pháp: Hỏi đáp trên Đồ thị Tri thức Không gian (Spatial KGQA)",
         [
             ("Hợp nhất cấu trúc: ", "Biểu diễn địa điểm kèm hình học chuẩn (Point, Line, Polygon), quan hệ không gian và thuộc tính Wikipedia/Wikidata."),
@@ -341,7 +347,7 @@ def build_deck() -> None:
             ("Suy luận có căn cứ: ", "Bước 1 (Không gian): tìm bảo tàng gần nhất bằng tọa độ → Bảo tàng Chứng tích Chiến tranh (0.75 km)."),
             ("Kết hợp ngữ nghĩa: ", "Bước 2 (Tri thức): tra Wikidata (Q703871) → năm thành lập 1975 (chính xác, không ảo giác)."),
         ],
-        accent=C_TEAL, bg_color=C_TEAL_BG, body_size=12.3, space_after=8,
+        accent=C_TEAL, bg_color=C_TEAL_BG, body_size=12.2, space_after=8,
     )
 
     # =========================================================================
@@ -603,31 +609,36 @@ def build_deck() -> None:
     )
 
     add_card(
-        s9, 0.55, 1.35, 4.75, 5.52,
-        "Đặc điểm & Chiến lược sử dụng GS-QA",
+        s9, 0.55, 1.32, 4.75, 5.42,
+        "Đặc điểm & Chiến lược chia tập GS-QA",
         [
-            ("Nguồn dữ liệu: ", "OpenStreetMap (Mỹ: 5 bảng pois, regions, roads, parks, lakes) + Wikipedia/Wikidata (repo MajidSas/GS-QA)."),
-            ("Quy mô: ", "2.800 cặp hỏi–đáp chia đều cho 28 templates (T1–T28, 100 câu/template)."),
-            ("Cấu trúc question.json: ", "question, sql chuẩn, answer_type, answers (kèm WKT & thuộc tính), question_entities (tọa độ neo)."),
-            ("Hạn chế thực tế: ", "Chỉ có tiếng Anh tại Hoa Kỳ; đòi hỏi PostgreSQL + PostGIS cục bộ nặng cho toàn nước Mỹ."),
-            ("Cách nhóm sử dụng (100% Free): ", "Trích tập con phân tầng 8–10 câu/template (224–280 câu, chia dev/test) đại diện đủ 28 loại để so sánh chuẩn quốc tế."),
+            ("Nguồn dữ liệu: ", "OpenStreetMap (Mỹ: 5 bảng pois, regions, roads, parks, lakes) + Wikipedia/Wikidata (MajidSas/GS-QA)."),
+            ("Quy mô & Split gốc: ", "2.800 cặp QA / 28 templates (100 câu/template). Gốc KHÔNG chia train/dev/test (benchmark zero/few-shot)."),
+            ("Cấu trúc question.json: ", "question, sql chuẩn, answer_type, answers (WKT & thuộc tính), question_entities (tọa độ neo)."),
+            ("Hạn chế thực tế: ", "Chỉ có tiếng Anh tại Mỹ; đòi hỏi PostgreSQL + PostGIS cục bộ nặng cho toàn nước Mỹ."),
+            ("Tập con & Chia dev/test (Seed=42): ", "Trích phân tầng 10 câu/template = 280 câu → Dev 20% (56 câu, chỉ tune prompt) / Test 80% (224 câu, đánh giá kín)."),
         ],
-        accent=C_NAVY, bg_color=C_WHITE, body_size=11.6, space_after=7,
+        accent=C_NAVY, bg_color=C_WHITE, body_size=11.2, space_after=6,
     )
 
-    add_text_box(s9, 5.55, 1.35, 7.2, 0.34, "Phân loại 28 Templates trong GS-QA (Trích từ dữ liệu thực tế)", font_size=13.5, bold=True, color=C_NAVY)
+    add_text_box(s9, 5.55, 1.32, 7.2, 0.34, "Phân loại 28 Templates trong GS-QA (Ví dụ Input → Đáp án thật)", font_size=13.2, bold=True, color=C_NAVY)
     add_styled_table(
-        s9, 5.55, 1.74, 7.23, 5.13,
-        headers=["Nhóm đầu ra", "Templates", "Vị từ nổi bật", "Ví dụ câu hỏi thật trong GS-QA"],
+        s9, 5.55, 1.70, 7.23, 5.04,
+        headers=["Nhóm đầu ra", "Templates", "Vị từ nổi bật", "Ví dụ Câu hỏi → Đáp án chuẩn (GT)"],
         rows=[
-            ["Entity Name\n(12 templates)", "T1 – T12", "range, knn, direction,\ntowards, area/len max", "T10: Which café is closest while moving toward National Electronics Museum from...?"],
-            ["Multi-Source\n(2 templates)", "T7, T8", "OSM Spatial +\nWikipedia/Wikidata", "T7: When was the nearest museum from Hickory Grove Riverfront established?"],
-            ["Location\n(8 templates)", "T13 – T20", "range / knn +\ndirection / towards", "T19: Where's the nearest hotel that lies northeast of Cox Science Center?"],
-            ["Direction\n(2 templates)", "T21 – T22", "range+angle,\nknn+angle", "T22: What's the direction of travel to reach the nearest university from...?"],
-            ["Count & Dist\n(4 templates)", "T23 – T26", "range/intersects+count,\nknn/range+distance", "T26: How far away is the nearest golf course with respect to Golden Gate Bridge?"],
-            ["Area & Length\n(2 templates)", "T27 – T28", "intersects:area_total,\nlength_total", "T27: What's the overall area covered by parks in Ohio?"],
+            ["Entity Name\n(12 templates)", "T1 – T12", "range, knn, dir,\ntowards, max", "T10: Closest café moving toward National Electronics Museum from...? → [Tên quán]"],
+            ["Multi-Source\n(2 templates)", "T7, T8", "OSM Spatial +\nWikipedia/Wikidata", "T7: When was the nearest museum from Hickory Grove Riverfront established? → 1976"],
+            ["Location\n(8 templates)", "T13 – T20", "range / knn +\ndir / towards", "T19: Nearest hotel northeast of Cox Science Center? → POINT(lon lat) / địa chỉ"],
+            ["Direction\n(2 templates)", "T21 – T22", "range+angle,\nknn+angle", "T22: Direction to reach nearest university from Hershey? → Hướng (0°–360°)"],
+            ["Count & Dist\n(4 templates)", "T23 – T26", "count, knn/range\n+distance", "T26: How far is the nearest golf course from Golden Gate Lookout? → 27.12 km"],
+            ["Area & Length\n(2 templates)", "T27 – T28", "area_total,\nlength_total", "T27: Overall area covered by parks in Ohio? → Tổng diện tích (m² / km²)"],
         ],
-        col_widths=[1.42, 1.05, 1.72, 3.04], font_size=10.3, header_bg=C_TEAL,
+        col_widths=[1.35, 0.98, 1.55, 3.35], font_size=10.1, header_bg=C_TEAL,
+    )
+    add_text_box(
+        s9, 0.55, 6.78, 12.23, 0.24,
+        "Nguồn: Saeedan et al., GS-QA (arXiv:2605.22811v1, 2026) — github.com/MajidSas/GS-QA (benchmark/T1..T28/question.json).",
+        font_size=9.2, italic=True, color=C_MUTED,
     )
 
     # =========================================================================
@@ -655,7 +666,16 @@ def build_deck() -> None:
         add_text_box(s10, xx + 0.10, 1.66, 2.75, 0.38, t2, font_size=9.8, color=C_SLATE)
 
     # Embed real breakdown chart
-    add_picture_fit(s10, FIG_DIR / "fig3_vn_dataset_breakdown.png", 0.45, 2.22, 12.43, 4.74)
+    add_picture_fit(s10, FIG_DIR / "fig3_vn_dataset_breakdown.png", 0.45, 2.18, 12.43, 4.10)
+
+    # Compact real Spatial KG JSON snippet bar at bottom
+    add_rect(s10, 0.55, 6.32, 12.23, 0.68, C_NAVY_DARK, line_color=C_TEAL, line_pt=1.0, rounded=True)
+    add_text_box(
+        s10, 0.70, 6.36, 11.95, 0.60,
+        'Mẫu Node JSON thật: {"id":"poi:dinh_doc_lap", "aliases":["Dinh Độc Lập","Hội trường Thống Nhất"], "wkt":"POINT(106.6954 10.7770)", "inception_year":1955}\n'
+        'Mẫu Edge KG thật:   (poi:dinh_doc_lap) -[within]-> (region:quan_1)   |   (poi:dinh_doc_lap) -[near: 0.57 km, 150.1° Đông Nam]-> (poi:cho_ben_thanh)',
+        font_size=9.5, color=C_WHITE, line_spacing=1.28,
+    )
 
     # =========================================================================
     # SLIDE 11: THÁCH THỨC CHẤT LƯỢNG DỮ LIỆU & TIỀN XỬ LÝ (3/3)
@@ -747,7 +767,27 @@ def build_deck() -> None:
         font_size=12.0, italic=True, color=C_SLATE,
     )
 
-    add_picture_fit(s13, FIG_DIR / "fig4_proposed_architecture.png", 0.45, 1.62, 12.43, 5.32)
+    add_picture_fit(s13, FIG_DIR / "fig4_proposed_architecture.png", 0.45, 1.56, 12.43, 4.22)
+
+    # Bottom 2-column concrete JSON plan + T7/T8 bidirectional multi-source strip
+    add_rect(s13, 0.55, 5.84, 6.12, 1.15, C_NAVY_DARK, line_color=C_AMBER, line_pt=1.1, rounded=True)
+    add_text_box(s13, 0.70, 5.88, 5.85, 0.26, "Ví dụ JSON kế hoạch từ Bước 1 (Câu đa nguồn T7):", font_size=10.2, bold=True, color=C_AMBER)
+    add_text_box(
+        s13, 0.70, 6.14, 5.85, 0.80,
+        '{"spatial_op": "knn", "anchor": "Nhà thờ Đức Bà Sài Gòn",\n'
+        ' "target_category": "museum", "semantic_attr": "inception_year"}\n'
+        '→ 3a tìm BT Chứng tích CT (0.75 km) → 3b tra Wikidata → 1975',
+        font_size=9.6, color=C_WHITE, line_spacing=1.22,
+    )
+
+    add_rect(s13, 6.82, 5.84, 5.96, 1.15, C_PURPLE_BG, line_color=C_PURPLE, line_pt=1.1, rounded=True)
+    add_text_box(s13, 6.96, 5.88, 5.68, 0.26, "Xử lý Đa nguồn 2 chiều (T7 & T8 trong GS-QA):", font_size=10.2, bold=True, color=C_PURPLE)
+    add_text_box(
+        s13, 6.96, 6.14, 5.68, 0.80,
+        "• Chiều T7 (OSM → Wiki): 3a tìm thực thể không gian trước → 3b tra thuộc tính Wiki.\n"
+        "• Chiều T8 (Wiki → OSM): 3b giải mã thực thể neo từ mô tả Wiki trước (anchor_semantic_query) → 3a thực thi kNN/range trên Spatial KG.",
+        font_size=9.8, color=C_TEXT, line_spacing=1.22,
+    )
 
     # =========================================================================
     # SLIDE 14: ĐIỂM KHÁC BIỆT & 3 PHƯƠNG ÁN CÂN NHẮC (3/3)
@@ -799,7 +839,7 @@ def build_deck() -> None:
         headers=["Kiểu đầu ra", "Độ đo tự động đề xuất", "Khía cạnh phản ánh & Lý do lựa chọn"],
         rows=[
             ["Tên / Danh sách thực thể\n(name, multi_source)", "Exact Match (EM),\nToken F1 & Set F1", "Đo độ chính xác tuyệt đối và mức độ đầy đủ khi câu trả lời gồm nhiều địa danh (range+name); tương thích trực tiếp GS-QA."],
-            ["Số học không gian\n(distance, area, length, count)", "Relative Error (MAPE ↓) &\nAccuracy@5% / @10% (↑)", "Khoảng cách/diện tích thực tế khó khớp tuyệt đối từng chữ số thập phân; RelErr = |y − ŷ| / y phản ánh độ lệch thực tế chính xác hơn EM."],
+            ["Số học không gian\n(distance, area, length, count)", "Relative Error (MAPE ↓, cap=1.0),\nAcc@5% / @10% (↑), Attempted%", "Đo độ lệch thực tế |y−ŷ|/y; kẹp tối đa 1.0 tránh outlier (y=0 chấm EM riêng) và báo cáo song song tỷ lệ Attempted Rate như GS-QA."],
             ["Phương hướng / Góc\n(angle)", "8-Direction Accuracy (↑) &\nNormalized Angular Error (↓)", "Đo đồng thời phân loại 8 hướng chính (Bắc, Đông Bắc...) và độ lệch góc vòng tròn min(|Δθ|, 360°−|Δθ|)/180° ∈ [0,1] theo GS-QA."],
             ["Vị trí / Tọa độ\n(loc)", "Geodesic Distance Error (km ↓)\n& Address F1 (↑)", "Đo sai số khoảng cách thực tế trên mặt cầu WGS84 giữa tọa độ dự đoán và ground truth (kế thừa evaluate.py của GS-QA)."],
         ],
@@ -812,7 +852,7 @@ def build_deck() -> None:
         "Ma trận So sánh Thực nghiệm",
         [
             ("4 Phương pháp: ", "Direct LLM • Text KG-RAG • Text-to-Query • Neuro-Symbolic (Đề xuất)."),
-            ("2 Bộ dữ liệu: ", "GS-QA stratified subset (~224–280 câu EN) & VN-SpatialKGQA v1.1 (175 câu test VI)."),
+            ("2 Bộ dữ liệu: ", "GS-QA subset (280 câu: 56 dev / 224 test EN) & VN-SpatialKGQA v1.1 (57 dev / 175 test VI)."),
             ("2 Backbone LLM miễn phí: ", "Gemini Flash vs. Llama-3.3-70B / Qwen (Groq)."),
         ],
         accent=C_TEAL, bg_color=C_TEAL_BG, body_size=11.0, space_after=4,
@@ -822,11 +862,11 @@ def build_deck() -> None:
         s15, 6.76, 5.18, 6.02, 1.72,
         "Đánh giá Bổ sung (Human & LLM-as-a-Judge)",
         [
-            ("Khi nào dùng: ", "Câu trả lời mở hoặc câu tiếng Việt có cách diễn đạt tương đương về ngữ nghĩa."),
-            ("Rubric 3 mức rõ ràng: ", "2 = Đúng hoàn toàn & đúng đơn vị; 1 = Đúng thực thể nhưng sai nhẹ số/hướng; 0 = Sai / ảo giác."),
-            ("Kiểm chứng chéo: ", "2 thành viên chấm thủ công 50 mẫu ngẫu nhiên để kiểm tra độ đồng thuận với judge."),
+            ("Rubric 3 mức (temp=0): ", "2 = Đúng hoàn toàn & đúng đơn vị; 1 = Đúng thực thể nhưng lệch nhẹ số/hướng; 0 = Sai / ảo giác."),
+            ("Chống self-preference bias: ", "Chấm chéo khác họ model (Gemini chấm Llama/Qwen và ngược lại), chỉ làm kênh bổ trợ cho câu mở."),
+            ("Đo đồng thuận (Inter-rater): ", "2 thành viên chấm mù 50 mẫu ngẫu nhiên → tính Cohen's Kappa (κ) & % đồng thuận với Judge."),
         ],
-        accent=C_PURPLE, bg_color=C_PURPLE_BG, body_size=11.0, space_after=4,
+        accent=C_PURPLE, bg_color=C_PURPLE_BG, body_size=10.7, space_after=4,
     )
 
     # =========================================================================
